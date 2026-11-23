@@ -34,6 +34,8 @@ def main():
     stat = {a: {"G": 0, "N": 0, "fp": 0, "runs": 0, "graded": 0, "no_skill_call": 0, "low": 0,
                 "G_called": 0, "N_called": 0, "fp_called": 0, "graded_called": {"planted": 0, "clean": 0}} for a in ARMS}
     per = {}  # (case, aid, arm) -> passes
+    nrun = {}  # (case, aid, arm) -> 評過幾次
+    kind = {}  # (case, aid) -> detect / false_positive
     for meta_f in sorted(CASES.glob("*/eval_metadata.json")):
         case = meta_f.parent.name
         meta = json.loads(meta_f.read_text(encoding="utf-8"))
@@ -57,6 +59,8 @@ def main():
                     s["low"] += v.get("confidence") == "low"
                     ok = bool(v["passed"])
                     per[(case, aid, arm)] = per.get((case, aid, arm), 0) + ok
+                    nrun[(case, aid, arm)] = nrun.get((case, aid, arm), 0) + 1
+                    kind[(case, aid)] = role
                     if role == "detect" and ok:
                         s[cls] += 1
                         if called:
@@ -101,8 +105,32 @@ def main():
         q2 = "看不出效果"
     L += ["", f"問題一：0.5.2 偵測率 {rate:.3f}，grep {grate:.3f}，G 類 {v['G']}/18 → **{q1}**",
           f"問題二：0.5.2 比沒裝多 {diff} 條（G {v['G'] - w['G']:+d}、N {v['N'] - w['N']:+d}），誤報 {v['fp']} vs {w['fp']} → **{q2}**"]
+    # 穩定度（2026-11-23 補，不進決策規則）：同一條斷言重跑時結果翻轉幾條、每次都過的比例
+    stability = {}
+    for a in ARMS:
+        keys = [(c, i) for (c, i, arm) in nrun if arm == a]
+        all_pass = {k: per.get((*k, a), 0) == nrun[(*k, a)] for k in keys}
+        det = [k for k in keys if kind[k] == "detect"]
+        fp = [k for k in keys if kind[k] == "false_positive"]
+        stability[a] = {
+            "assertions": len(keys),
+            "flips": sorted(f"{c}|{i}" for c, i in keys if 0 < per.get((c, i, a), 0) < nrun[(c, i, a)]),
+            "detect_all_pass": sum(all_pass[k] for k in det), "detect_total": len(det),
+            "fp_all_pass": sum(all_pass[k] for k in fp), "fp_total": len(fp),
+        }
+    L += ["", "## 穩定度（不進決策規則）", "",
+          "翻轉：同一條斷言重跑時有過有不過。每次都過：該斷言每次執行都通過（pass^k，k 為執行次數）。", "",
+          "| 方 | 翻轉的斷言 | 偵測斷言每次都過 | 誤報斷言每次都過 |", "|---|---|---|---|"]
+    for a in ARMS:
+        st = stability[a]
+        L.append(f"| {a} | {len(st['flips'])}/{st['assertions']} | {st['detect_all_pass']}/{st['detect_total']} | "
+                 f"{st['fp_all_pass']}/{st['fp_total']} |")
+    for a in ARMS:
+        if stability[a]["flips"]:
+            L += ["", f"{a} 翻轉的斷言：" + "、".join(stability[a]["flips"])]
     (IT / "results.md").write_text("\n".join(L) + "\n", encoding="utf-8")
-    (IT / "results.json").write_text(json.dumps({"stat": stat, "per": {"|".join(k): x for k, x in per.items()}, "q1": q1, "q2": q2},
+    (IT / "results.json").write_text(json.dumps({"stat": stat, "per": {"|".join(k): x for k, x in per.items()},
+                                                 "stability": stability, "q1": q1, "q2": q2},
                                                 ensure_ascii=False, indent=2), encoding="utf-8")
     print("\n".join(L))
 
