@@ -30,8 +30,9 @@ WORK = Path(os.environ["IT11_WORK"])
 CWD = WORK / "workdir"
 PROMPTS = WORK / "prompts"
 WT = {"v0.5.6": WORK / "wt" / "v056", "v0.5.7": WORK / "wt" / "v057",
-      "v0.5.7-2": WORK / "wt" / "v057-2",  # 第一輪沒達標、修過 SKILL.md
-      "v0.5.7-3": WORK / "wt" / "v057-3"}  # -2 的例子用了題目植入的詞，換掉後只重跑有用語錯誤的兩題
+      "v0.5.7-2": WORK / "wt" / "v057-2",  # 第一輪沒達標，修過 SKILL.md
+      "v0.5.7-3": WORK / "wt" / "v057-3",  # -2 的例子用了題目植入的詞，換掉後重跑 p1、p3
+      "v0.5.7-4": WORK / "wt" / "v057-4"}  # 年份規則縮小範圍後重跑 p1
 ARMS = list(WT)
 TOOLS = "Skill,Read,Glob,Grep,Bash"
 ALLOWED = "Skill,Read,Glob,Grep"
