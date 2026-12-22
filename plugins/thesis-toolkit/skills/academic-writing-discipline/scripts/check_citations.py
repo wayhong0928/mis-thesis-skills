@@ -55,11 +55,17 @@ CUE = re.compile("^.{0,12}?(?:根據|依據|依照|按照|依|如同|如|例如|
 COMPOUND = ("歐陽", "司馬", "上官", "諸葛", "司徒", "張簡", "范姜", "夏侯", "皇甫", "東方", "尉遲")
 
 
-def norm(name):
-    """比對用的作者名：不分大小寫、重音、連字號種類與空白。"""
-    s = unicodedata.normalize("NFKD", name.replace("’", "'").replace("‘", "'"))
+def fold(text):
+    """不分大小寫、重音、引號與連字號種類，連續空白併成一個。"""
+    s = unicodedata.normalize("NFKD", text.replace("’", "'").replace("‘", "'"))
     s = "".join(c for c in s if not unicodedata.combining(c)).replace("ø", "o").replace("Ø", "O").replace("ł", "l").replace("Ł", "L")
-    s = re.sub(r"[‐‑–]", "-", s).casefold().replace("'s", "") if s.endswith("'s") else re.sub(r"[‐‑–]", "-", s).casefold()
+    return re.sub(r"\s+", " ", re.sub(r"[‐‑–]", "-", s)).casefold().strip()
+
+
+def norm(name):
+    """比對用的作者名：fold 之後再去掉所有格、the、句點；中文名去掉空白。"""
+    s = fold(name)
+    s = s.replace("'s", "") if s.endswith("'s") else s
     s = re.sub(r"^the\s+", "", s)
     return re.sub(r"[\s.]+", " ", s).strip(" ,，、&") if not re.search(f"[{ZH}]", s) else re.sub(r"\s+", "", s)
 
@@ -165,6 +171,12 @@ def parse_entry(loc, text):
 
 
 # ---------- 內文引用 ----------
+
+def loose_abbreviations(lines):
+    """比 abbreviations 寬，也收「（World Health Organization, WHO）」。模型名（…Model, TAM）也這樣寫，所以只給待核對標記用。"""
+    return {norm(m.group(2)): m.group(1).strip() for ln in lines
+            for m in re.finditer(r"([A-Z][A-Za-z\-'’&. ]{3,90}?)\s*[,，;；（(\[]\s*([A-Z][A-Z\-]{1,10})\s*[）)\]]", ln.text)}
+
 
 def abbreviations(lines):
     """文中定義過的縮寫，{縮寫: 全名}，例如 World Health Organization [WHO]、世界衛生組織（WHO）。"""
@@ -440,7 +452,7 @@ def text_citations(lines, known, abbr=()):
                         names = narrative_author(text[:start], years, known, abbr)
                     if names:
                         cites += [Cite(names, y, ln.loc, around) for y in years]
-                    elif k or not re.search(r"(?:(?:(?<![意企試])圖|(?<!量)表)\s*[\d\-–.]*|[年第於在至])\s*$", text[:start]):
+                    elif k or not re.search(r"(?:(?:(?<![企試])(?<!(?<!示)意)圖|(?<!量)表)\s*[\d\-–.]*|[年第於在至])\s*$", text[:start]):
                         odd.append((ln.loc, around))
                     continue
                 got = parse_segment(seg, known)
@@ -489,22 +501,23 @@ def compare(cites, entries, abbr):
     return missing, unused, wrong_year
 
 
-def same_sentence(entry, lines):
-    """內文有沒有哪一句同時出現這篇的作者和年份。有就回傳位置，代表引用可能存在、只是沒讀出來。"""
+def same_sentence(entry, lines, abbr):
+    """內文有沒有哪一句同時出現這篇的作者（或文中定義的縮寫）和年份。有就回傳位置，代表引用可能存在、只是沒讀出來。"""
     year = entry.year[:4]
     if not year.isdigit():
         return None
-    def plain(s):  # 跟 norm 不同，保留空白，「Baron and Kenny 於」才看得出姓到哪裡結束
-        s = unicodedata.normalize("NFKD", s.replace("’", "'"))
-        return re.sub(r"[‐‑–]", "-", "".join(c for c in s if not unicodedata.combining(c))).casefold()
-
-    names = [re.escape(plain(n)).replace("\\ ", r"\s+") for n in entry.names]
-    who = re.compile("|".join(n if re.match(f"[{ZH}]", n) else rf"(?<![a-z]){n}(?![a-z])" for n in names))
+    own = {norm(n) for n in entry.names}
+    names = list(entry.names) + [short for short, full in abbr.items() if norm(full) in own] + [full for short, full in abbr.items() if short in own]
+    names = [re.sub(r"^the ", "", fold(n)) for n in names]
+    names = [n.replace(" ", "") if re.match(f"[{ZH}]", n) else rf"(?<![a-z]){re.escape(n)}(?![a-z])" for n in names if n]
+    if not names:
+        return None
+    who = re.compile("|".join(re.escape(n) if re.match(f"[{ZH}]", n) else n for n in names))
     when = re.compile(rf"(?<!\d)(?:{year}|{int(year) - 1911})(?!\d)")
     for ln in lines:
         if when.search(ln.text):
             for s in re.split(r"[。！？!?]", ln.text):
-                if when.search(s) and who.search(plain(s)):
+                if when.search(s) and who.search(re.sub(rf"(?<=[{ZH}]) (?=[{ZH}])", "", fold(s))):
                     return ln.loc
     return None
 
@@ -550,9 +563,10 @@ def analyse(lines, is_docx=False):
     body = body if is_docx else unfold(body)
     cites, odd = text_citations(body, known, abbr)
     missing, unused, wrong_year = compare(cites, entries, abbr)
+    for_mark = {**loose_abbreviations(body), **abbr}
     return {"title": lines[ref[0] - 1], "entries": entries, "bad": [(loc, text) for e, loc, text in parsed if not e],
             "cites": cites, "odd": odd, "missing": missing, "unused": unused, "wrong": wrong_year,
-            "seen": {i: loc for i in unused if (loc := same_sentence(entries[i], body))}}
+            "seen": {i: loc for i in unused if (loc := same_sentence(entries[i], body, for_mark))}}
 
 
 def short(e, n=90):
