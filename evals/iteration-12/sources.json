@@ -1,0 +1,98 @@
+{
+  "ajzen-1991-pbc": {
+    "citation": "Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179–211.",
+    "doi": "10.1016/0749-5978(91)90020-T",
+    "quote": "The theory of planned behavior is an extension of the theory of reasoned action (Ajzen & Fishbein, 1980; Fishbein & Ajzen, 1975) made necessary by the original model's limitations in dealing with behaviors over which people have incomplete volitional control.",
+    "page": "181",
+    "read": "全文",
+    "supports": "計畫行為理論和理性行動理論的差別，就在處理個人不能完全自主控制的行為。拿掉知覺行為控制，剩下的是理性行動理論的模型。"
+  },
+  "ajzen-1991-three": {
+    "citation": "Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179–211.",
+    "doi": "10.1016/0749-5978(91)90020-T",
+    "quote": "The theory of planned behavior postulates three conceptually independent determinants of intention.",
+    "page": "188",
+    "read": "全文",
+    "supports": "意圖的前因有三個：態度、主觀規範、知覺行為控制。只測前兩個，不能說檢驗了這個理論。"
+  },
+  "bohl-2012-sor": {
+    "citation": "Bohl, P. (2012). The effects of store atmosphere on shopping behaviour – A literature review. Corvinus Marketing Studies, 2012-1.",
+    "url": "https://unipub.lib.uni-corvinus.hu/669/1/CMT_2012-1.pdf",
+    "quote": "The three emotional states determine and mediate the environment's effect onto the response which can be either approach or avoidance type behaviours.",
+    "page": "3",
+    "read": "全文（文獻回顧，轉述 Mehrabian 與 Russell 1974；1974 年原書沒有取得）",
+    "supports": "S-O-R 主張刺激經由個人的內在狀態影響反應。「沒有測量內在狀態，就沒有檢驗到這個架構的核心」是本評測依這句話的延伸。"
+  },
+  "kraemer-2000": {
+    "citation": "Kraemer, H. C., Yesavage, J. A., Taylor, J. L., & Kupfer, D. (2000). How can we learn about developmental processes from cross-sectional studies, or can we? American Journal of Psychiatry, 157(2), 163–171.",
+    "doi": "10.1176/appi.ajp.157.2.163",
+    "quote": "one must always use the results of cross-sectional studies to draw inferences about longitudinal processes with trepidation",
+    "page": "摘要",
+    "read": "摘要",
+    "supports": "拿單一時間點的資料推論隨時間發展的歷程要非常謹慎，常會誤導。「比較不同年資的人，不等於看到同一群人的變化」是本評測把這個原則用到案例的延伸。"
+  },
+  "maxwell-cole-2007": {
+    "citation": "Maxwell, S. E., & Cole, D. A. (2007). Bias in cross-sectional analyses of longitudinal mediation. Psychological Methods, 12(1), 23–44.",
+    "doi": "10.1037/1082-989X.12.1.23",
+    "quote": "Most empirical tests of mediation utilize cross-sectional data despite the fact that mediation consists of causal processes that unfold over time.",
+    "page": "23",
+    "read": "全文",
+    "supports": "中介是隨時間展開的過程，橫斷面的中介估計對縱貫參數通常有明顯偏誤。「不能用來確認先後階段」是本評測的延伸。"
+  },
+  "mackenzie-2011-items": {
+    "citation": "MacKenzie, S. B., Podsakoff, P. M., & Podsakoff, N. P. (2011). Construct measurement and validation procedures in MIS and behavioral research: Integrating new and existing techniques. MIS Quarterly, 35(2), 293–334.",
+    "doi": "10.2307/23044045",
+    "quote": "fully captures all of the essential aspects of the domain of the focal construct, while minimizing the extent to which the items tap concepts outside of the domain of the focal construct",
+    "page": "304",
+    "read": "全文",
+    "supports": "題項要涵蓋構念的必要內容，也要避免測到構念以外的東西。漏掉必要內容，或測到別的概念，分數就不能代表這個構念。"
+  },
+  "schaufeli-2009-def": {
+    "citation": "Schaufeli, W. B., Shimazu, A., & Taris, T. W. (2009). Being driven to work excessively hard: The evaluation of a two-factor measure of workaholism in the Netherlands and Japan. Cross-Cultural Research, 43(4), 320–348.",
+    "doi": "10.1177/1069397109337239",
+    "quote": "we define workaholism as the tendency to work excessively hard (the behavioral dimension) and being obsessed with work (the cognitive dimension), which manifests itself in working compulsively",
+    "page": "322",
+    "read": "全文",
+    "supports": "工作狂要同時包含過度工作和強迫性的內在驅力。"
+  },
+  "schaufeli-2009-engaged": {
+    "citation": "Schaufeli, W. B., Shimazu, A., & Taris, T. W. (2009). Being driven to work excessively hard: The evaluation of a two-factor measure of workaholism in the Netherlands and Japan. Cross-Cultural Research, 43(4), 320–348.",
+    "doi": "10.1177/1069397109337239",
+    "quote": "in contrast to workaholics, engaged workers lack the typical compulsive drive",
+    "page": "325",
+    "read": "全文",
+    "supports": "高度投入的人也努力、也全神貫注，差別在有沒有強迫性的驅力。題項沒問驅力就分不開兩者。"
+  },
+  "rook-1987-def": {
+    "citation": "Rook, D. W. (1987). The buying impulse. Journal of Consumer Research, 14(2), 189–199.",
+    "doi": "10.1086/209105",
+    "quote": "a consumer experiences a sudden, often powerful and persistent urge to buy something immediately",
+    "page": "191",
+    "read": "轉引自 Iyer, G. R., Blut, M., Xiao, S. H., & Grewal, D. (2020). Impulse buying: A meta-analytic review. Journal of the Academy of Marketing Science, 48, 384–404（p. 384，開放取用）",
+    "supports": "衝動購買的核心是突然、想立刻買的衝動。次數與金額看不出購買前有沒有這種衝動。"
+  },
+  "newman-covrig-2013": {
+    "citation": "Newman, I., & Covrig, D. M. (2013). Building consistency between title, problem statement, purpose, & research questions to improve the quality of research plans and reports. New Horizons in Adult Education and Human Resource Development, 25(1), 70–79.",
+    "doi": "10.1002/nha.20009",
+    "quote": "When these components of research are aligned research design and planning are more coherent and research reports are more readable.",
+    "page": "摘要",
+    "read": "摘要",
+    "supports": "題目、問題陳述、目的與研究問題要一致。這篇談的是這四項；假說、測量與分析也要接得上研究問題，是本評測依同一原則的延伸。"
+  },
+  "garbarino-johnson-1999": {
+    "citation": "Garbarino, E., & Johnson, M. S. (1999). The different roles of satisfaction, trust, and commitment in customer relationships. Journal of Marketing, 63(2), 70–87.",
+    "doi": "10.1177/002224299906300205",
+    "quote": "For the high relational customers (consistent subscribers), trust and commitment, rather than satisfaction, are the mediators between component attitudes and future intentions",
+    "page": "摘要",
+    "read": "摘要",
+    "supports": "滿意度和信任是不同的構念，在顧客關係裡的角色也不同（引句說的是高關係顧客，低關係顧客以整體滿意度為主要中介）。「不能拿滿意度的題項當信任」是本評測的延伸。"
+  },
+  "connelly-2012": {
+    "citation": "Connelly, C. E., Zweig, D., Webster, J., & Trougakos, J. P. (2012). Knowledge hiding in organizations. Journal of Organizational Behavior, 33(1), 64–88.",
+    "doi": "10.1002/job.737",
+    "quote": "we distinguish knowledge hiding from related concepts (knowledge hoarding and knowledge sharing)",
+    "page": "摘要",
+    "read": "摘要",
+    "supports": "知識隱藏和知識分享可以區分，乾淨案例的定義與題項依這個區分編寫。"
+  }
+}

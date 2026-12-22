@@ -31,6 +31,10 @@
 
 [`iteration-11/`](iteration-11/) 沿用 iteration-10 的 5 段，看 0.5.7 改成先跑檢查腳本之後，字面錯誤有沒有補齊。Sonnet 每題 3 次，和 0.5.6 比。第一輪沒達標：腳本該抓的錯 12/15、抓不到的 15/18，原因都在 `SKILL.md` 的指示。修過之後是 15/15 與 18/18（0.5.6 是 9/15 與 15/18），乾淨段落 0 誤報，每次都有腳本輸出；觸發 51/51。之後又改了用語例子和年份規則，最後版本全部重跑，數字相同。進步有一部分來自新補的規則，不全是先跑腳本帶來的；修正是看了失敗才寫的，又用同一批題目重測，數字偏樂觀。做法與限制見該資料夾的 SPEC 與 VERDICT。
 
+## iteration-12（2026-12-22，根本問題的案例，還沒跑評測）
+
+[`iteration-12/`](iteration-12/) 有 11 份虛構的問卷研究計畫書，8 份各藏一個會動搖整篇研究的問題，3 份沒有。要量的是 SKILL 說不說得出這種問題，以及會不會對沒問題的計畫書誤報。目前只建好案例、斷言與方法學出處，還沒有分數。計分方式見 [`RUBRIC.md`](RUBRIC.md) 第 9 到 11 節。
+
 ## iteration-5 以前
 
 [`iteration-5/`](iteration-5/) 量的是 0.2.0。iteration-6 發現當時沒裝 SKILL 的一臂很可能讀到了維護者本機的全域設定，那批數字要保守看待，細節見 [`iteration-6/README.md`](iteration-6/README.md)。academic-writing-discipline 在 0.3.0 移除論證鏈檢查，依據的就是 iteration-5 的數字，見 [`iteration-5/README.md`](iteration-5/README.md) 與 [CHANGELOG](../plugins/thesis-toolkit/CHANGELOG.md)。
