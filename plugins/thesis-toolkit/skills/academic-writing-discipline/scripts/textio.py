@@ -1,0 +1,172 @@
+# -*- coding: utf-8 -*-
+"""check_text.py 與 check_citations.py 共用的讀檔程式。只用 Python 標準函式庫。
+
+讀進來的稿件一律是 Line 的清單：
+  loc   給人看的位置，例如「第 12 行」「第 12 段」「註腳 3」
+  text  那一行（docx 是那一段）的文字
+  body  True 是正文（含表格），False 是註腳與章節附註
+"""
+import errno
+import io
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+import zipfile
+from collections import namedtuple
+from pathlib import Path
+
+Line = namedtuple("Line", "loc text body")
+
+W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+MC_FALLBACK = "{http://schemas.openxmlformats.org/markup-compatibility/2006}Fallback"
+
+MAX_XML = 200 * 1024 * 1024
+
+
+class ReadError(Exception):
+    """讀不到或讀不懂檔案。"""
+
+
+def use_utf8():
+    """標準輸入輸出固定用 UTF-8。繁中 Windows 的預設是 cp950，沒指定時會漏抓中文又不報錯。"""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
+
+def run(main):
+    """執行 main。輸出接到 head 這類提早關閉的指令時安靜結束，不印錯誤。"""
+    try:
+        code = main()
+        sys.stdout.flush()
+    except OSError as e:
+        if e.errno not in (errno.EPIPE, errno.EINVAL):
+            raise
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
+        code = 0
+    sys.exit(code)
+
+
+def _decode(raw, name):
+    if raw.startswith((b"\xff\xfe", b"\xfe\xff")):
+        return raw.decode("utf-16")
+    for enc in ("utf-8-sig", "cp950"):
+        try:
+            text = raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+        if enc == "cp950":
+            print(f"注意：{name} 不是 UTF-8，改用 Big5（cp950）讀取，請確認下面的中文沒有亂碼。", file=sys.stderr)
+        return text
+    raise ReadError(f"{name} 不是 UTF-8 也不是 Big5，請另存成 UTF-8 再跑")
+
+
+def _plain_lines(text):
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    return [Line(f"第 {i} 行", t, True) for i, t in enumerate(text.split("\n"), 1)]
+
+
+def _para_text(p):
+    """一個 w:p 的文字。略過文字方塊裡的段落（另外算一段）與已刪除、已移走的追蹤修訂。"""
+    out = []
+
+    def walk(node):
+        for child in node:
+            tag = child.tag
+            if tag in (W + "p", W + "del", W + "moveFrom", W + "pPr", MC_FALLBACK):
+                continue
+            if tag == W + "t":
+                out.append(child.text or "")
+            elif tag in (W + "tab", W + "br", W + "cr"):
+                out.append(" ")
+            elif tag == W + "noBreakHyphen":
+                out.append("-")
+            else:
+                walk(child)
+
+    walk(p)
+    return "".join(out)
+
+
+def _iter_paras(root):
+    for child in root:
+        if child.tag in (MC_FALLBACK, W + "del", W + "moveFrom"):
+            continue
+        if child.tag == W + "p":
+            yield child
+        yield from _iter_paras(child)
+
+
+def _xml(z, part, name):
+    """讀 docx 裡的一個 XML。標準函式庫的解析器不防實體展開，Word 的檔案也不會有 DTD，看到就不讀。"""
+    if z.getinfo(part).file_size > MAX_XML:
+        raise ReadError(f"{name} 解壓後太大，不讀")
+    data = z.read(part)
+    if b"<!DOCTYPE" in data.replace(b"\0", b""):
+        raise ReadError(f"{name} 含有 DTD，不是一般的 Word 檔，不讀")
+    return ET.fromstring(data)
+
+
+def _docx_lines(raw, name):
+    try:
+        z = zipfile.ZipFile(io.BytesIO(raw))
+        names = set(z.namelist())
+        if "word/document.xml" not in names:
+            raise ReadError(f"{name} 不是 Word 的 docx 檔")
+        lines = [Line(f"第 {i} 段", _para_text(p), True)
+                 for i, p in enumerate(_iter_paras(_xml(z, "word/document.xml", name)), 1)]
+        for part, tag, label in (("word/footnotes.xml", "footnote", "註腳"), ("word/endnotes.xml", "endnote", "章節附註")):
+            if part not in names:
+                continue
+            notes = [n for n in _xml(z, part, name).iter(W + tag) if n.get(W + "type") in (None, "normal")]
+            for i, note in enumerate(notes, 1):
+                lines += [Line(f"{label} {i}", _para_text(p), False) for p in _iter_paras(note)]
+        return lines
+    except (zipfile.BadZipFile, ET.ParseError, KeyError) as e:
+        raise ReadError(f"{name} 打不開：{e}") from e
+
+
+def read_lines(path):
+    """讀 md、txt、docx；path 是 - 時從標準輸入讀純文字。"""
+    if path == "-":
+        return _plain_lines(_decode(sys.stdin.buffer.read(), "標準輸入"))
+    p = Path(path)
+    suffix = p.suffix.lower()
+    if suffix not in (".md", ".txt", ".docx", ".markdown", ""):
+        raise ReadError(f"只讀 md、txt、docx，不讀 {suffix}：{path}")
+    try:
+        raw = p.read_bytes()
+    except OSError as e:
+        raise ReadError(f"讀不到檔案：{path}（{e.strerror}）") from e
+    return _docx_lines(raw, p.name) if suffix == ".docx" else _plain_lines(_decode(raw, p.name))
+
+
+REF_HEAD = re.compile(
+    r"^(?:第?[一二三四五六七八九十壹貳參肆伍陸柒捌玖拾\d]+[章節、.．]?\s*)?"
+    r"(?:參考文獻|參考書目|參考資料|引用文獻|references?|bibliography|works cited)$", re.I)
+REF_END = re.compile(r"^(?:附錄|附件|appendix|appendices|作者簡介|個人簡歷|簡歷|自傳|致謝|誌謝)", re.I)
+MD_HEAD = re.compile(r"^\s{0,3}#{1,6}\s")
+
+
+def bare(text):
+    """去掉 Markdown 的標題、粗體、引用、清單符號，方便比對標題與圖表名稱。"""
+    return re.sub(r"[*_`#]+", "", re.sub(r"^[\s>#*\-+!\[]+", "", text)).strip(" 　:：\t]")
+
+
+def reference_range(lines):
+    """參考文獻一節在 lines 裡的範圍 (標題的下一行, 結尾)。找不到回傳 None。
+
+    標題要整行相符，目錄裡帶頁碼的那一行不算；有好幾個就取最後一個。
+    """
+    heads = [i for i, ln in enumerate(lines) if ln.body and REF_HEAD.match(bare(ln.text))]
+    if not heads:
+        return None
+    start = heads[-1] + 1
+    end = start
+    while end < len(lines) and lines[end].body:
+        t = bare(lines[end].text)
+        if len(t) <= 40 and REF_END.match(t):
+            break
+        end += 1
+    return start, end

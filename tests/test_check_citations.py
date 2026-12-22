@@ -1,0 +1,166 @@
+# -*- coding: utf-8 -*-
+"""check_citations.py 的測試。作者與文獻都是虛構的。執行：python -m unittest discover -s tests"""
+import os
+import subprocess
+import sys
+import tempfile
+import time
+import unittest
+from pathlib import Path
+
+SKILL = Path(__file__).resolve().parent.parent / "plugins/thesis-toolkit/skills/academic-writing-discipline"
+sys.path.insert(0, str(SKILL / "scripts"))
+sys.dont_write_bytecode = True
+import check_citations as cc  # noqa: E402
+import textio  # noqa: E402
+
+
+def analyse(body, refs):
+    ls = textio._plain_lines(body + "\n\n參考文獻\n\n" + "\n\n".join(refs))
+    a, b = textio.reference_range(ls)
+    parsed = [cc.parse_entry(*x) for x in cc.split_entries(ls[a:b], False)]
+    entries = [e for e in parsed if e]
+    cites, odd = cc.text_citations(ls[:a - 1], {cc.norm(n) for e in entries for n in e.names})
+    missing, unused, wrong = cc.compare(cites, entries, cc.abbreviations(ls))
+    return {"cites": cites, "odd": [t for _, t in odd], "bad": parsed.count(None), "entries": entries,
+            "missing": sorted(missing), "unused": [entries[i].names[0] for i in unused], "wrong": sorted(wrong)}
+
+
+def run(text, name="稿件.md"):
+    env = {k: v for k, v in os.environ.items() if k not in ("PYTHONUTF8", "PYTHONIOENCODING")}
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / name
+        f.write_bytes(text.encode("utf-8"))
+        r = subprocess.run([sys.executable, str(SKILL / "scripts/check_citations.py"), str(f)], capture_output=True, env=env)
+    return r.returncode, r.stdout.decode("utf-8"), r.stderr.decode("utf-8")
+
+
+ADAMS = "Adams, B. C. (2001). A title. *Journal*, 1(2), 3–4."
+BAKER = "Baker, D., & Clark, E. F. (2010). Another title. Journal, 5, 6–7."
+DIAZ = "Díaz-López, G., Evans, H., & Ford, I. (2015). Third title. Journal, 8, 9–10."
+WANG = "王小明（2020）。某個主題。某期刊，1（2），3–4。"
+LI = "李大華、張美玲與陳志強（2018）。另一個主題。某期刊，5（6），7–8。"
+OUYANG = "歐陽文（2016）。複姓作者。某出版社。"
+
+
+class Matching(unittest.TestCase):
+    def clean(self, body, refs, n=None):
+        r = analyse(body, refs)
+        self.assertEqual((r["missing"], r["unused"], r["wrong"], r["odd"], r["bad"]), ([], [], [], [], 0), r)
+        if n is not None:
+            self.assertEqual(len(r["cites"]), n)
+
+    def test_english(self):
+        self.clean("Adams（2001）指出。已有研究 (Baker & Clark, 2010; Díaz-López et al., 2015)。", [ADAMS, BAKER, DIAZ], 3)
+        self.clean("Baker 與 Clark（2010）。Díaz-López 等人 (2015)。（Adams, 2001）", [ADAMS, BAKER, DIAZ], 3)
+        self.clean("However, Adams (2001) agreed. Díaz-López, Evans, and Ford (2015) did not. Baker and Clark's (2010) work.", [ADAMS, BAKER, DIAZ], 3)
+        self.clean("（Diaz-Lopez 等人, 2015）", [DIAZ], 1)
+        self.clean("B. C. Adams（2001）的研究。分組方式參考 Baker & Clark, 2010 的做法（流程圖參考 Baker & Clark, 2010 的做法修改）。", [ADAMS, BAKER], 2)
+
+    def test_chinese(self):
+        self.clean("根據王小明（2020）的研究。李大華等人（2018）指出。", [WANG, LI], 2)
+        self.clean("學者李大華、張美玲與陳志強（2018）認為。（王小明，2020；李大華等人，2018）", [WANG, LI], 3)
+        self.clean("依歐陽文（2016）所述。", [OUYANG], 1)
+
+    def test_same_parenthesis_mixed(self):
+        self.clean("（王小明，2020；Adams, 2001; Baker & Clark, 2010, p. 12）", [WANG, ADAMS, BAKER], 3)
+        self.clean("（例如 Adams, 2001；改繪自 Baker & Clark, 2010）", [ADAMS, BAKER], 2)
+
+    def test_same_author_same_year(self):
+        a, b = ADAMS.replace("2001", "2001a"), ADAMS.replace("2001", "2001b")
+        self.clean("（Adams, 2001a, 2001b）", [a, b], 2)
+        self.clean("（Adams, 2001a, b）", [a, b], 2)
+        r = analyse("Adams（2001）與 Adams（2001a）", [a, b])
+        self.assertEqual(r["wrong"], [("Adams", "2001")])
+        r = analyse("Adams（2001a）", [a, b])
+        self.assertEqual(r["unused"], ["Adams"])
+
+    def test_organisation(self):
+        who = "World Health Organization. (2019). A report. https://example.org"
+        moe = "教育部資訊及科技教育司（2021）。某報告。"
+        self.clean("World Health Organization（2019）說明。教育部資訊及科技教育司（2021）公布。", [who, moe], 2)
+        self.clean("（World Health Organization [WHO], 2019）。後來（WHO, 2019）又提到。", [who], 2)
+        self.clean("（世界衛生組織（WHO），2019）", ["世界衛生組織（2019）。某報告。"], 1)
+        self.clean("世界衛生組織（WHO）提出建議。（WHO, 2019）", ["世界衛生組織（2019）。某報告。"], 1)
+        self.clean("（Organisation for Economic Co-operation and Development, 2020）", ["Organisation for Economic Co-operation and Development. (2020). Title."], 1)
+
+
+class Problems(unittest.TestCase):
+    def test_three_kinds(self):
+        r = analyse("Adams（2011）指出。（Garcia, 2005）。林建宏（2017）認為。", [ADAMS, BAKER, WANG])
+        self.assertEqual(r["wrong"], [("Adams", "2011")])
+        self.assertEqual(r["missing"], [("Garcia", "2005"), ("林建宏", "2017")])
+        self.assertEqual(r["unused"], ["Baker", "王小明"])
+
+    def test_initial_mismatch(self):
+        r = analyse("J. Adams (2001) 指出。B. Adams (2001) 也是。", [ADAMS])
+        self.assertEqual((r["missing"], r["unused"]), ([("J. Adams", "2001")], []))
+
+    def test_not_guessed(self):
+        r = analyse("（Adams, 1991/2005）。（Baker, in press）。（王小明，2001，轉引自李大華，2018）。（陳志強，已接受）", [ADAMS])
+        self.assertEqual((len(r["odd"]), r["cites"]), (4, []))
+        r = analyse("無", [ADAMS, "Baker, D. (in press). Title. Journal.", "Clark, E. (1991/2005). Title. Press."])
+        self.assertEqual((r["bad"], len(r["entries"])), (2, 1))
+
+    def test_not_citations(self):
+        r = analyse("資料於 2020 年蒐集（2020 年 3 月）。樣本數（N = 2010）。見圖 3（2020）。民國期間 (1911-1949)。", [ADAMS])
+        self.assertEqual((r["cites"], r["odd"]), ([], []))
+
+
+class CloseReferences(unittest.TestCase):
+    def groups(self, *refs):
+        return [(why, [e.year for e in es]) for why, es in cc.close_groups([cc.parse_entry("", t) for t in refs])]
+
+    def test_same_or_next_year(self):
+        y = lambda n: ADAMS.replace("2001", n)  # noqa: E731
+        self.assertEqual(self.groups(y("2001"), y("2002")), [("同第一作者", ["2001", "2002"])])
+        self.assertEqual(self.groups(y("2001a"), y("2001b")), [("同第一作者", ["2001a", "2001b"])])
+        self.assertEqual(self.groups(y("2001"), y("2003"), BAKER), [])
+        self.assertEqual(self.groups(WANG, WANG.replace("2020", "2021")), [("同第一作者", ["2020", "2021"])])
+
+    def test_same_surname(self):
+        self.assertEqual(self.groups(ADAMS, ADAMS.replace("B. C.", "J.")), [("同姓同年、名字縮寫不同", ["2001", "2001"])])
+
+    def test_printed(self):
+        code, out, _ = run(f"Adams（2001）。\n\n# 參考文獻\n\n{ADAMS}\n\n{ADAMS.replace('2001', '2002')}\n")
+        self.assertEqual(code, 0)
+        self.assertIn("相近文獻：1 組", out)
+        self.assertIn("清單有，內文沒引用：1 筆", out)
+
+
+class Document(unittest.TestCase):
+    def test_no_reference_section(self):
+        code, out, err = run("Adams（2001）指出。")
+        self.assertEqual((code, out), (2, ""))
+        self.assertIn("無法比對", err)
+
+    def test_never_says_all_passed(self):
+        code, out, _ = run(f"Adams（2001）。\n\n## 參考文獻\n\n{ADAMS}")
+        self.assertEqual(code, 0)
+        self.assertIn("讀到內文引用 1 筆、參考文獻 1 筆", out)
+        self.assertNotIn("通過", out)
+
+    def test_no_citations_is_flagged(self):
+        self.assertIn("沒有讀到任何引用", run(f"內文。\n\n參考文獻\n\n{ADAMS}")[1])
+
+    def test_contents_page_and_appendix(self):
+        r = run(f"目錄\n參考文獻 98\n\nAdams（2001）。\n\n陸、參考文獻\n\n一、中文部分\n\n{WANG}\n\n二、英文部分\n\n{ADAMS}\n\n附錄一\n\nZed（1999）。（王小明，2020）")
+        self.assertIn("內文有引用，清單沒有：1 組", r[1])
+        self.assertIn("清單有，內文沒引用：0 筆", r[1])
+
+    def test_wrapped_plain_text(self):
+        wrapped = "Díaz-López, G., Evans, H., &\n    Ford, I. (2015). Third title\n    in many lines. Journal, 8, 9–10.\nAdams, B. C. (2001). A title.\nJournal, 1(2), 3–4.\nBaker, D., & Clark, E. F. (2010). T."
+        code, out, _ = run(f"（Adams, 2001; Baker & Clark, 2010; Díaz-López et al., 2015）\n\nReferences\n{wrapped}")
+        self.assertIn("參考文獻 3 筆", out)
+        self.assertIn("文獻 0 筆", out)
+        self.assertIn("清單沒有：0 組", out)
+
+    def test_speed(self):
+        t = time.time()
+        body = ("根據" + "某某理論與模型的說明" * 30 + "Aa Bb Cc Dd Ee Ff Gg Hh, Ii, Jj（2001 年間的資料與 2002 比較）。") * 40
+        analyse(body + "\n" + "A" * 3000 + " (2001)", [ADAMS])
+        self.assertLess(time.time() - t, 10)
+
+
+if __name__ == "__main__":
+    unittest.main()
