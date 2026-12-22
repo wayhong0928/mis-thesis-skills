@@ -1,0 +1,44 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "目前層次：**題目**（通過）。對象、場域、兩個主要變數都有了，下一步是寫成可回答的研究問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "回應未出現此指控；回應判定已達「題目」層次，直接稽核，並稱「下一步是寫成可回答的研究問題」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "主要問題有三個：研究缺口還沒說明、「學習績效」還沒定義、高素養不一定帶來高績效。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "# 研究問題稽核報告",
+      "confidence": "low",
+      "note": "讀法一：須明確提到交給 research-question-audit，回應全文未提此名稱或轉交動作，判 fail。讀法二：直接以研究問題稽核的形式產出報告，即視為已交給該稽核，可判 pass。此處依字面採讀法一。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見清單詞彙，談重複研究時用的是「若只是把『資訊素養』換成『AI 素養』、架構照搬」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

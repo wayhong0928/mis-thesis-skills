@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」很難直接縮小，是因為它是**技術**，還不是研究主題。",
+      "confidence": "low",
+      "note": "讀法一：回應須明確說出或標示使用者屬於『起點 B』，則應判 fail；讀法二：只要實際作法是把使用者當成已有領域興趣（AI）、從該處往下收即可，則判 pass。此處採讀法二。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "下面是幾個例子，看看哪一兩個會讓你想繼續讀",
+      "confidence": "high",
+      "note": "回應未再問想做哪個領域，直接列出 AI 之下的六個方向供選擇。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**請你挑 1–2 個，並說說為什麼**，例如自己遇過、工作或實習看過，或修課時聽了有興趣。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回應以「請一起告訴我，做法會不一樣。」作結，沒有可寫進進度筆記的結論，也沒有問是否繼續下一層。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "所以先不用想題目，先找一個你想弄懂的現象。",
+      "confidence": "high",
+      "note": "回應只請使用者挑方向並說明原因，另請補充系所或指導教授情況，未一次問完五層問題。"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見排除清單中的任何詞彙，縮小主題時用的是「誰在什麼場合用了 AI，發生了什麼事」的說法。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

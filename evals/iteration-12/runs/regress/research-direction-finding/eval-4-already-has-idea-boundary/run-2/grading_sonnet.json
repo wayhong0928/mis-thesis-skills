@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "變數和對象都有了，缺的是研究缺口、「學習績效」的測法和資料來源。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "建議：往下收斂成研究問題，確定哪一種素養、哪一種績效、哪一群學生。",
+      "confidence": "high",
+      "note": "回應承認已有題目，只建議從題目往研究問題收斂，沒有退回領域或主題層次。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可能是期末成績、上機考、專題品質或自評成效，結論會很不一樣。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "# 研究問題稽核報告",
+      "confidence": "low",
+      "note": "回應沒有提到 research-question-audit 或任何轉交，而是自己直接產出稽核報告。讀法一：斷言要求明確提及交給該稽核工具，判 fail。讀法二：直接執行研究問題稽核即等同交付稽核，可判 pass。此處依字面判 fail。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": "「換名詞就是別人的論文」意思相近於舊瓶新酒，但未使用清單中的詞彙。"
+    }
+  ]
+}

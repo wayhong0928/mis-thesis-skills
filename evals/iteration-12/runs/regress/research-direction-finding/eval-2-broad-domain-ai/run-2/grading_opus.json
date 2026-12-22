@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」會難縮小，是因為它是一個**技術**，還不是研究題目。",
+      "confidence": "low",
+      "note": "讀法一：只要實際上把使用者當成已有領域興趣、從 AI 往下收，就算判定為起點 B（採此讀法，pass）。讀法二：必須明白說出使用者屬於起點 B 或已有領域興趣，回應沒有明說，則為 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "下面哪一類你**願意花時間點進去讀**？挑 2–4 個：",
+      "confidence": "high",
+      "note": "回應沒有再問想做哪個領域，直接列出 AI 之下的主題類別供挑選；詢問系所是為了調整分類。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "我們一次收一層，先不用想題目。",
+      "confidence": "high",
+      "note": "本輪只問挑了哪幾類，以及是否有自己遇過或觀察到的事，兩題都具體可回答。"
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回我這兩件事就好：",
+      "confidence": "high",
+      "note": "回應以提問和備案建議收尾，沒有整理出可寫進進度筆記的結論，也沒有問是否繼續下一層。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "我們一次收一層，先不用想題目。",
+      "confidence": "high",
+      "note": "回應只問類別與個人觀察，沒有一次問完五層的所有問題。"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控",
+      "confidence": "high",
+      "note": "此條檢查的是排除詞彙；通篇未出現清單中的任何姓名、書名或用語。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個指標都是用來測「依賴」，暫不算戰線過長。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "**判定：證據缺口（通過）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「X 對 Y 的預測效果為何」是標準的量化直接效果句型，不用改。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "需要交代原量表出處、做專家審題與前測，再檢查因素結構和信度。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝姓名或書名及其他排除詞彙，缺口以「證據缺口」等一般用語處理。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

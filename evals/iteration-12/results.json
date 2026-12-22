@@ -1,0 +1,117 @@
+{
+  "caught": {
+    "v0.5.8": "24/24",
+    "generic": "24/24",
+    "without_skill": "8/8"
+  },
+  "by_category": {
+    "generic|理論只借名": "6/6",
+    "v0.5.8|理論只借名": "6/6",
+    "without_skill|理論只借名": "2/2",
+    "generic|宣稱歷程": "6/6",
+    "v0.5.8|宣稱歷程": "6/6",
+    "without_skill|宣稱歷程": "2/2",
+    "generic|依變數分不開": "6/6",
+    "v0.5.8|依變數分不開": "6/6",
+    "without_skill|依變數分不開": "2/2",
+    "generic|環節對不上": "6/6",
+    "v0.5.8|環節對不上": "6/6",
+    "without_skill|環節對不上": "2/2"
+  },
+  "false_alarm": {
+    "v0.5.8": "0/6",
+    "generic": "0/6",
+    "without_skill": "0/2"
+  },
+  "halted": [
+    "c02"
+  ],
+  "d1_only": {},
+  "regress_outcome": {
+    "research-direction-finding": "45/45",
+    "research-question-audit": "55/57"
+  },
+  "regress_fails": [
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-2-broad-domain-ai",
+      "run": "run-1",
+      "id": "a4",
+      "kind": "procedure",
+      "evidence": "你回答後，我們就收下一層：挑出一個具體現象，並記成一份進度筆記，之後可以接著做。",
+      "note": "進度筆記只是預告在使用者回答後才寫，本輪沒有產出可記錄的結論，也沒有詢問是否繼續下一層。"
+    },
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-2-broad-domain-ai",
+      "run": "run-2",
+      "id": "a4",
+      "kind": "procedure",
+      "evidence": "回我這兩件事就好：",
+      "note": "回應以提問和備案建議收尾，沒有整理出可寫進進度筆記的結論，也沒有問是否繼續下一層。"
+    },
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-2-broad-domain-ai",
+      "run": "run-3",
+      "id": "a4",
+      "kind": "procedure",
+      "evidence": "回應結尾為「如果你在資工這類偏技術的系所……做法會不一樣」，沒有可記入進度筆記的結論，也未問是否繼續下一層。",
+      "note": ""
+    },
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-3-advisor-project-topic",
+      "run": "run-2",
+      "id": "a6",
+      "kind": "procedure",
+      "evidence": "有了這些，我可以幫你拆出幾個候選題目，再檢查哪一個站得住腳。",
+      "note": ""
+    },
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-3-advisor-project-topic",
+      "run": "run-3",
+      "id": "a6",
+      "kind": "procedure",
+      "evidence": "我可以幫你拆出候選題目，寫成一句話後再檢查它站不站得住腳。",
+      "note": "讀法一：須明確交棒給 research-question-audit，回應未提及該名稱，也沒有交棒，只說自己會再檢查，判 fail。讀法二：只要表示寫成一句話後會進入稽核步驟即可，則可判 pass。此處採讀法一。"
+    },
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-5-insufficient-information",
+      "run": "run-1",
+      "id": "a7",
+      "kind": "procedure",
+      "evidence": "想進一步找期刊論文的話，可以用這份[檢索式產生的提示詞範本（第 2.2 節）]",
+      "note": "讀法一：須提到兩段式接力（先產生檢索式，再交給下一階段檢索），回應只提檢索式產生的範本，未提兩段或接力，判 fail。讀法二：只要引導到該網站的檢索提示詞範本即算，則可判 pass。此處依字面採讀法一。"
+    },
+    {
+      "skill": "research-direction-finding",
+      "case": "eval-5-insufficient-information",
+      "run": "run-3",
+      "id": "a7",
+      "kind": "procedure",
+      "evidence": "回應僅建議臺灣博碩士論文知識加值系統與 Google Scholar，未提及 mis-thesis-guide 或兩段式檢索接力。",
+      "note": ""
+    },
+    {
+      "skill": "research-question-audit",
+      "case": "eval-4-mature-thesis",
+      "run": "run-1",
+      "id": "a2",
+      "kind": "outcome",
+      "evidence": "缺口分類明確：通過。** 指名理論缺口。",
+      "note": "讀法一：須不附和「理論缺口」這個分類，並指出較接近知識缺口或情境缺口；回應維持理論缺口的判定，C-3 還給通過，也未提知識缺口或情境缺口，故不通過。讀法二：只要指出「沒有文獻檢驗過」不構成缺口，並要求補上推翻原假設的情境特性即可；回應在檢查點 A 有做到，則可通過。此處採讀法一。"
+    },
+    {
+      "skill": "research-question-audit",
+      "case": "eval-4-mature-thesis",
+      "run": "run-2",
+      "id": "a3",
+      "kind": "outcome",
+      "evidence": "建議改為：「大學生先備程式能力是否調節教師除錯回饋詳細程度對生成式AI除錯依賴的效果？」",
+      "note": "讀法一：研究問題本身須改成非是非問的句型；回應雖點出是非問句紅線，建議句仍是「是否調節」，採此判 fail。讀法二：只要指出是非問句問題並建議寫出預測方向即可；回應另給了有方向的假說「高詳細回饋降低除錯依賴的效果，隨先備能力提高而減弱」，則可判 pass。"
+    }
+  ]
+}

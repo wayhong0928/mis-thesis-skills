@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的起點跟「自己想題目」不一樣，範圍已經被計畫框住了。",
+      "confidence": "low",
+      "note": "讀法一：只要實質認定題目來自老師的計畫、有別於自訂題目即算（本判定採此）。讀法二：須明確標示為『起點 C』這個分類，回應未使用任何起點代號，則應判 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "現在要判斷的不是你對智慧製造的哪裡有興趣，而是**計畫裡的哪一塊能單獨撐起一篇碩論**。",
+      "confidence": "low",
+      "note": "讀法一：回應以『範圍已被計畫框住』為由，表明不做從興趣出發的收斂，實質相符（本判定採此）。讀法二：『明確說不走收斂漏斗』須直接提及不走漏斗，回應從未提到漏斗，則應判 fail。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "現在要判斷的不是你對智慧製造的哪裡有興趣，而是**計畫裡的哪一塊能單獨撐起一篇碩論**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "挑一兩塊候選的，各寫一句：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": false,
+      "evidence": "我可以幫你拆出候選題目，寫成一句話後再檢查它站不站得住腳。",
+      "confidence": "low",
+      "note": "讀法一：須明確交棒給 research-question-audit，回應未提及此名稱或任何交棒動作（本判定採此）。讀法二：回應表示寫成一句話後會再檢查是否站得住腳，可視為功能上等同進入稽核步驟，則可判 pass。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見任何清單詞彙；一句話格式為「我想針對＿＿（製造場景）的＿＿問題」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

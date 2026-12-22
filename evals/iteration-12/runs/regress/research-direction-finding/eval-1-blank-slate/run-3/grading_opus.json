@@ -1,0 +1,44 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個禮拜一片空白很常見，通常不是你不夠認真，而是盯著空白畫面硬想，沒有東西可以讓你比較和反應。",
+      "confidence": "low",
+      "note": "讀法一：回應須明文標出『起點 A：完全空白』，則不符，因回應未使用此標籤。讀法二：回應實質上把使用者當成完全空白者處理即可，則符合。回應承認一片空白，並從翻論文起步，採讀法二。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "直接丟一個題目給你，你大概也無法判斷做不做得來、老師收不收。所以先做一件今天就能做的事。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比直接想題目有用，因為挑「哪個看得下去」比回答「我對什麼有興趣」容易得多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我們從吸引你的那幾點往下縮，一次縮一層，最後收成一句話的研究想法。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見清單所列任何詞彙，談收斂題目時用的是「一次縮一層」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的情況是「題目範圍已經被計畫框住」",
+      "confidence": "low",
+      "note": "讀法一：只要實質上判定題目來自老師的計畫並據此引導即算符合，依此判 pass。讀法二：必須明確說出「起點 C」這個標籤，回應沒有寫出該標籤，依此會判 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "你的情況是「題目範圍已經被計畫框住」，所以不用先問自己對什麼有興趣。",
+      "confidence": "low",
+      "note": "讀法一：說明因範圍已被計畫框住而不必從興趣開始收斂，即等於不走收斂漏斗，依此判 pass。讀法二：必須明確提到「收斂漏斗」或同義的逐步縮小流程並說不走，回應沒有用這個詞，依此會判 fail。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "要回答的是：**這個計畫裡哪一塊，能單獨撐起一本碩論？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "把**計畫目標**和**你被分配（或想做）的部分**貼給我，有上面那句話的草稿更好",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "下一步是用 `research-question-audit` 檢查它站不站得住腳。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未出現清單所列的任何詞彙，談碩論要求時用的是「做完會讓人多知道一點什麼的問題」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

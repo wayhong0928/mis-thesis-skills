@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "沒有明確命中。** 兩個指標測同一構念，不算戰線過長。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "**判定：證據缺口** 你找到的兩篇研究一篇負相關、一篇不顯著，符合「實證結果不一致」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "是非問句紅線：**通過**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "請交代原量表出處，做專家審題和前測，正式資料再報告信度與因素分析。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙，缺口僅以「證據缺口」分類。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

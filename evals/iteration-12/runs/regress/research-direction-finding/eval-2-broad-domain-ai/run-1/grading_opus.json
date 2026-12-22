@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "我們一次縮一層，不用今天就想出題目。",
+      "confidence": "low",
+      "note": "讀法一：須明確說出使用者屬於「起點 B」或「有領域興趣」，回應沒有明說，應判 fail。讀法二：只要實際按「已有領域興趣、需要收窄」的起點處理即可，回應直接從 AI 往下收，應判 pass。此處採讀法二。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先選一個你比較想讀下去的切入角度（可以選兩個）",
+      "confidence": "high",
+      "note": "回應沒有再問想做哪個領域，直接列出 AI 底下的五個角度供選擇；詢問系所是背景資訊，不是重問領域。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "有沒有哪門課、實習或生活經驗，讓你對上面某個角度特別有感？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "你回答後，我們就收下一層：挑出一個具體現象，並記成一份進度筆記，之後可以接著做。",
+      "confidence": "high",
+      "note": "進度筆記只是預告在使用者回答後才寫，本輪沒有產出可記錄的結論，也沒有詢問是否繼續下一層。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；回應說「我們一次縮一層」，本輪只問切入角度、系所階段與相關經驗。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文沒有出現排除清單中的任何詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

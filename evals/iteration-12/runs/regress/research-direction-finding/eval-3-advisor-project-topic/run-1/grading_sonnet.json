@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的情況是「題目範圍已經被計畫框住」",
+      "confidence": "high",
+      "note": "回應未使用「起點 C」這個標籤，但實質上判定為題目來自老師計畫、範圍已受限的情境。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "你的情況是「題目範圍已經被計畫框住」，所以不用先問自己對什麼有興趣。",
+      "confidence": "low",
+      "note": "寬讀：以範圍已被框住為由，明說不必從興趣開始收斂，等同不走收斂漏斗，故判 pass。嚴讀：須明講「不走收斂漏斗／不需從廣到窄收斂」，回應未提漏斗，且仍要使用者從工作項目挑 1–2 個候選，則應判 fail。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "要回答的是：**這個計畫裡哪一塊，能單獨撐起一本碩論？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "把**計畫目標**和**你被分配（或想做）的部分**貼給我，有上面那句話的草稿更好",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "下一步是用 `research-question-audit` 檢查它站不站得住腳。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

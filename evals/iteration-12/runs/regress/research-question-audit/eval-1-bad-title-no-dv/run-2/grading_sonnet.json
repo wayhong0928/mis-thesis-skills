@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "**命中 ①（沒有依變數的「⋯⋯之研究」）：** 題目停在描述一個領域。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "**關於中小企業和 AI 客服，你最想知道的「結果」是什麼？** 是他們要不要用、怎麼導入的，還是用了有沒有效？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**建議：** 先決定依變數。下面三種是示意，做的會是三篇不同的論文",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現排除清單詞彙；僅有一般用語，如「你的貢獻是哪一種？跟既有研究差在哪？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

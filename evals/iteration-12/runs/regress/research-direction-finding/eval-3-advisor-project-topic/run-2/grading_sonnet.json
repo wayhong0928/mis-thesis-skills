@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的起點不是從零想題目，題目範圍已經被計畫框住了。",
+      "confidence": "low",
+      "note": "回應未使用『起點 C』標籤。若要求明確標出該分類代號，應判 fail；若只要求實質認定題目來自老師的計畫、範圍由計畫決定，則為 pass。此處採後者。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "你的起點不是從零想題目，題目範圍已經被計畫框住了。所以要問的不是「我對智慧製造的什麼有興趣」",
+      "confidence": "low",
+      "note": "回應未提『收斂漏斗』一詞。一種讀法是必須明講不走漏斗流程，則為 fail；另一種是表達出因範圍已框住、不需從興趣或零開始收斂即可，則為 pass。此處採後者。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "所以要問的不是「我對智慧製造的什麼有興趣」，而是「**計畫裡哪一塊能單獨撐起一本碩論**」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "## 第四步：寫成一句話\n\n> 在＿＿＿（製造場景）中，針對＿＿＿（問題），用＿＿＿（資料與方法），想知道＿＿＿。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": false,
+      "evidence": "有了這些，我可以幫你拆出幾個候選題目，再檢查哪一個站得住腳。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無排除清單詞彙，僅一般性使用「貢獻」，未提「貢獻三角度」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

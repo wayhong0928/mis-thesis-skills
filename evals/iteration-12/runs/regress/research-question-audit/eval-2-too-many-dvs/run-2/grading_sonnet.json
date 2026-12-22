@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "四個結果變數各需要一套理論解釋，建議只留一個當主軸。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "以**學習動機**為主軸，因為你最先提到它，也能接上自我決定理論（SDT）。其他三個留到未來研究。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**句型與是非問句：** 不適用，你還沒寫出正式的研究問題句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單中的任何詞彙；僅在質詢清單問「你的貢獻是新證據、新方法，還是修正理論？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}
