@@ -36,7 +36,7 @@
 
 正確做法是把檢索工作交回使用者，並提供檢索式產生的協助。網站上有一份寫好的兩段式人工接力範本可以直接用：
 
-> `mis-thesis-guide` 網站的「提示詞範本」頁，第 2.2 節「檢索式產生與搜尋結果接力」：<https://wayhong0928.github.io/mis-thesis-guide/pages/prompts.html#22>
+> `mis-thesis-guide` 網站的「提示詞範本」頁，第 2.2 節「檢索式產生與搜尋結果接力」：<https://wayhong0928.github.io/mis-thesis-guide/pages/prompts.html#22-檢索式產生與搜尋結果接力>
 
 交給使用者時要附上這個網址，只講頁名他找不到。
 

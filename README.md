@@ -2,11 +2,11 @@
 
 # mis-thesis-skills
 
-論文研究方法與學術寫作的稽核工具組，把 [mis-thesis-guide](https://wayhong0928.github.io/mis-thesis-guide/) 網站的部分內容做成可安裝的 Claude Code SKILL，取代同學自己複製貼上提示詞的方式。
+研究問題與學術寫作的稽核工具組，把 [mis-thesis-guide](https://wayhong0928.github.io/mis-thesis-guide/) 網站的部分內容做成可安裝的 Claude Code SKILL，取代同學自己複製貼上提示詞的方式。
 
-這是一個 [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces)，收錄一個 plugin（`thesis-toolkit`），裡面包含三個稽核 SKILL，對應論文 0→1 的三個階段，另有一個流程導覽 SKILL 幫你判斷現在該用哪一個。
+這是一個 [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces)，收錄一個 plugin（`thesis-toolkit`），裡面有三個 SKILL，分別收斂研究方向、檢查研究問題、檢查寫法，另有一個流程導覽 SKILL 幫你判斷現在該用哪一個。
 
-**論文寫到一半，想知道題目站不站得住、這段文字的寫法有沒有問題時，裝進 Claude Code，用中文說你要做什麼就會開始檢查。**
+**題目剛有雛形、想先檢查研究問題，或寫好一段、想檢查寫法時，裝進 Claude Code，貼上內容、用中文說你要做什麼，就會開始檢查。**
 
 [![academic-writing-discipline 的寫作稽核實際輸出。一段第二章草稿跑 grep-checks.sh，因果動詞紀律與主張強度兩項檢查標出「導致」「證實」「最強」所在的行號](assets/writing-audit-example.png)](assets/writing-audit-example.png)
 
@@ -60,11 +60,11 @@ Codex 也支援開放的 [Agent Skills](https://agentskills.io/) 格式，讀取
 | SKILL | 管什麼 | 不管什麼 |
 |---|---|---|
 | `research-direction-finding` | 完全沒有研究方向、或只有一個大到不能當題目的領域興趣時，用起步策略與收斂漏斗（領域→主題→子題→題目→研究問題）一次推進一層，收出一句話的研究想法；每輪寫進度筆記 | 不稽核收出來的題目站不站得住腳（那是下一個 SKILL）；不代替使用者讀文獻 |
-| `research-question-audit` | 稽核已經想出來的研究問題／研究想法，抓邏輯、方法論、可行性上的漏洞；跑完稽核後可進入逐項引導模式，一項一項幫你想清楚該怎麼回答 | 不會替你從零發想題目；不涉及問卷題項編寫、統計分析實跑等執行細節 |
-| `academic-writing-discipline` | 稽核中文學術論述在句子與用詞層級的品質：因果動詞紀律、構句原則、台灣學術用語、APA 7、去 AI 感、章節結構寫法 | 不處理研究設計邏輯（那是上面那個 SKILL 的範圍）；**不再檢查文獻回顧的論證鏈**，v0.3.0 依評測結果移除，理由見 [CHANGELOG](plugins/thesis-toolkit/CHANGELOG.md) 0.3.0 一節 |
+| `research-question-audit` | 稽核已經想出來的研究問題／研究想法，檢查缺口定位、收斂程度、句型、前後一致與可行性；跑完稽核後可進入逐項引導模式，一項一項幫你想清楚該怎麼回答 | 不會替你從零發想題目；不涉及問卷題項編寫、統計分析實跑等執行細節；研究設計沒有固定檢查，見「限制」 |
+| `academic-writing-discipline` | 稽核中文學術論述在句子與用詞層級的品質：因果動詞紀律、構句原則、台灣學術用語、APA 7、去 AI 感、章節結構寫法 | 不檢查研究問題怎麼問（那是上面那個 SKILL 的範圍），研究設計也沒有固定檢查；**不再檢查文獻回顧的論證鏈**，v0.3.0 依評測結果移除，理由見 [CHANGELOG](plugins/thesis-toolkit/CHANGELOG.md) 0.3.0 一節 |
 | `thesis-roadmap` | 不確定自己在哪個階段、不知道下一步該用哪個 SKILL 時，判斷階段並指出下一步，附開口範例；三個 SKILL 都不管的事（找文獻、統計、口試）指到 mis-thesis-guide 對應頁面 | 不做任何稽核；不強制順序，三個稽核 SKILL 都能單獨用 |
 
-三者的判準都可獨立溯源於公開學術方法學資源，詳見各 SKILL 的 `references/`。設計與提煉過程記錄在[〈把教材做成 SKILL〉](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html)。
+判準多數取自公開的學術方法學資源，出處在各 SKILL 的 `references/`；寫作檢查另有一部分是站方的寫作與改稿經驗，沒有外部出處。設計與提煉過程記錄在[〈把教材做成 SKILL〉](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html)。
 
 ## 更新到新版
 
@@ -92,10 +92,12 @@ claude plugin update thesis-toolkit@mis-thesis-skills
 | research-direction-finding | Sonnet | 0.55 | 0.93 | 0.98 |
 | | Opus | 0.65 | 1.00 | 1.00 |
 
-案例由維護者設計，Opus 每題只跑 1 次，這些數字是方向性觀察，不是穩定的效果估計。怎麼讀這張表、0.4.1 之後的評測，以及更早的數字為什麼要保守看待，見 [`evals/README.md`](evals/README.md)。
+這張表量的是各 SKILL 自己的判準有沒有做到，研究設計的問題不在裡面。案例由維護者設計，Opus 每題只跑 1 次，這些數字是方向性觀察，不是穩定的效果估計。怎麼讀這張表、0.4.1 之後的評測，以及更早的數字為什麼要保守看待，見 [`evals/README.md`](evals/README.md)。
 
 ## 限制
 
+- 有三件事沒有固定檢查：借用的理論有沒有測齊必要構念、構念和相近概念分不分得開、資料設計撐不撐得起主張。Claude 看到了可能會說，但沒說不代表沒問題，請和指導教授確認。
+- 只看你貼的內容。報告寫「可進行」，代表貼的這一段沒查出問題。
 - 三個稽核 SKILL 只指出問題、給改法，不替你讀文獻，也不跑統計。稽核結果要不要採用，仍要你自己判斷。
 - 評測案例由維護者設計，數字是方向性觀察（見上一節）。`thesis-roadmap` 的輸出品質還沒有評測。
 - Claude.ai 網頁版要手動打包上傳，Codex 要自己複製 SKILL 資料夾，這兩種裝法都不會自動更新。

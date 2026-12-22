@@ -1,5 +1,5 @@
 {
   "name": "thesis-toolkit",
-  "description": "論文 0→1 三階段的稽核工具：找研究方向、稽核研究問題、稽核學術寫作，另附流程導覽，取材自 mis-thesis-guide 網站的公開內容",
-  "version": "0.5.8"
+  "description": "收斂研究方向、檢查研究問題、檢查中文學術寫作的 SKILL，另附流程導覽。不含研究設計、統計與口試的檢查。取材自 mis-thesis-guide 網站的公開內容",
+  "version": "0.6.0"
 }

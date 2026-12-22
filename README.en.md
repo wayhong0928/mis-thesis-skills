@@ -2,22 +2,22 @@
 
 # mis-thesis-skills
 
-Audit tools for thesis research design and academic writing. They turn part of the [mis-thesis-guide](https://wayhong0928.github.io/mis-thesis-guide/) website into installable Claude Code skills, so students don't have to copy and paste prompts by hand.
+Audit tools for research questions and academic writing. They turn part of the [mis-thesis-guide](https://wayhong0928.github.io/mis-thesis-guide/) website into installable Claude Code skills, so students don't have to copy and paste prompts by hand.
 
 **The skills are written for Traditional Chinese.** They answer in Traditional Chinese, the writing audit checks Taiwanese academic usage and the Chinese adaptation of APA 7, and the instructions and reference files are all in Chinese.
 
-This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) with one plugin, `thesis-toolkit`. It holds three audit skills, one for each of the three stages of a thesis from 0 to 1, plus a roadmap skill that tells you which one to use next.
+This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) with one plugin, `thesis-toolkit`. It holds three skills, for narrowing a research direction, checking a research question, and checking how the text is written, plus a roadmap skill that tells you which one to use next.
 
 ## Skills
 
 | Skill | What it does | What it doesn't do |
 |---|---|---|
 | `research-direction-finding` | For students with no research direction, or only a field too broad to be a topic. It uses starter strategies and a narrowing funnel (field → topic → subtopic → research topic → research question), moving one level per round until you have a one-sentence research idea. Each round goes into a progress note | Doesn't judge whether the resulting topic holds up (that's the next skill). Doesn't read the literature for you |
-| `research-question-audit` | Audits a research question or idea you already have for gaps in logic, methodology, and feasibility. After the audit, it can walk you through the failed items one at a time | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics |
-| `academic-writing-discipline` | Audits Chinese academic prose at the sentence and word level: causal verbs, sentence structure, Taiwanese academic usage, APA 7, AI-sounding text, and how each chapter is usually written | Doesn't judge research design (that's the skill above). **No longer checks the argument chain in literature reviews**; this was removed in v0.3.0 based on eval results, see the 0.3.0 section of the [CHANGELOG](plugins/thesis-toolkit/CHANGELOG.md) |
+| `research-question-audit` | Audits a research question or idea you already have: which gap it fills, how narrow it is, how it is phrased, whether it is consistent, and whether it is feasible. After the audit, it can walk you through the failed items one at a time | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics. Has no fixed checks for research design (see [Limits](#limits)) |
+| `academic-writing-discipline` | Audits Chinese academic prose at the sentence and word level: causal verbs, sentence structure, Taiwanese academic usage, APA 7, AI-sounding text, and how each chapter is usually written | Doesn't check how the research question is framed (that's the skill above), and has no fixed checks for research design. **No longer checks the argument chain in literature reviews**; this was removed in v0.3.0 based on eval results, see the 0.3.0 section of the [CHANGELOG](plugins/thesis-toolkit/CHANGELOG.md) |
 | `thesis-roadmap` | For when you don't know which stage you're in or which skill to use next. It works out your stage, names the next skill, and gives a sample opening line. For things none of the three skills cover (finding literature, statistics, the oral defense), it points to the matching mis-thesis-guide page | Runs no audits. Doesn't enforce an order; each audit skill works on its own |
 
-The criteria in every skill trace back to public research methods sources, listed in each skill's `references/`. How they were designed and distilled is written up in [Turning course material into a skill](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) (Chinese).
+Most criteria come from public research methods sources, listed in each skill's `references/`. Some of the writing checks come from the maintainer's own writing and revision experience and have no external source. How they were designed and distilled is written up in [Turning course material into a skill](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) (Chinese).
 
 ## Usage
 
@@ -85,7 +85,12 @@ The latest round covering all three is [`evals/iteration-6/`](evals/iteration-6/
 | research-direction-finding | Sonnet | 0.55 | 0.93 | 0.98 |
 | | Opus | 0.65 | 1.00 | 1.00 |
 
-The maintainer wrote the cases and Opus ran each only once, so read these numbers as direction, not stable effect sizes. How to read the table, evals after 0.4.1, and why earlier numbers deserve caution are in [`evals/README.md`](evals/README.md) (Chinese).
+The table measures whether each skill meets its own criteria; research design problems are not part of it. The maintainer wrote the cases and Opus ran each only once, so read these numbers as direction, not stable effect sizes. How to read the table, evals after 0.4.1, and why earlier numbers deserve caution are in [`evals/README.md`](evals/README.md) (Chinese).
+
+## Limits
+
+- Three things have no fixed check: whether a borrowed theory's required constructs are all measured, whether a construct can be told apart from similar ones, and whether the data can support the claims. Claude may point these out when it sees them, but silence doesn't mean they are fine. Check with your advisor.
+- The skills only see what you paste. A "可進行" (go ahead) verdict means nothing wrong was found in that text.
 
 ## Reporting problems
 

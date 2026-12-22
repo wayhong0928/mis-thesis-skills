@@ -36,14 +36,16 @@ description: 當使用者不知道論文現在該做什麼、不確定自己在�
 找方向的出口條件是 `research-direction-finding` 第 5 節自己寫的；其餘兩段是依各 SKILL 的範圍推出來的轉接，原 SKILL 沒有明寫：
 
 - **找方向 → 稽核題目**：收出一句話的研究想法就換。連續兩輪收不動，代表資訊不夠，先去讀文獻再回來，不要硬往下推。
-- **稽核題目 → 往下做**：稽核報告最後的總結分「可進行」「需修正後再議」「需重新收斂」三種。「可進行」就往下。「需修正後再議」的話，先用報告最後的逐項引導把不通過的項目補完；「需重新收斂」就退回找方向。
-- **稽核寫法**：沒有出口條件，章節寫一段就能檢查一段。檢查時如果發現問題出在研究問題本身（例如依變數講不清楚），回到稽核題目，改寫法解決不了。
+- **稽核題目 → 往下做**：稽核報告最後的總結分「可進行」「需修正後再議」「需重新收斂」三種。「可進行」就往下，但它只代表貼給它看的內容沒查出問題。「需修正後再議」的話，先用報告最後的逐項引導把不通過的項目補完；「需重新收斂」就退回找方向。
+- **稽核寫法**：沒有出口條件，章節寫一段就能檢查一段。檢查時如果發現研究問題本身沒講清楚（例如看不出依變數是什麼），回到稽核題目，改寫法解決不了。如果問題是理論只借了一部分、題項量到別的概念、資料撐不起主張，三個 SKILL 都沒有固定檢查，見第 3 節「研究設計站不站得住」。
 
 ## 3. thesis-toolkit 不管的事
 
 | 需求 | 去哪裡查 |
 |---|---|
 | 找文獻、讀文獻 | [怎麼找 paper、怎麼讀 paper](https://wayhong0928.github.io/mis-thesis-guide/pages/finding-reading.html)、[文獻回顧與批判性思考](https://wayhong0928.github.io/mis-thesis-guide/pages/literature.html) |
+| 讀完文獻要記筆記 | [論文筆記庫範本](https://github.com/wayhong0928/thesis-notes-template)（Obsidian 用） |
+| 研究設計站不站得住：理論有沒有借齊、構念分不分得開、資料撐不撐得起主張 | 沒有固定檢查的工具，拿整份計畫書找指導教授確認；觀念先看[研究問題、假說與研究架構](https://wayhong0928.github.io/mis-thesis-guide/pages/problem-design.html) |
 | 假說與研究架構 | [研究問題、假說與研究架構](https://wayhong0928.github.io/mis-thesis-guide/pages/problem-design.html) |
 | 選研究方法、設計問卷 | [方法論選擇地圖](https://wayhong0928.github.io/mis-thesis-guide/pages/methodology.html)、[問卷調查法](https://wayhong0928.github.io/mis-thesis-guide/pages/method-survey.html) |
 | 統計分析怎麼跑 | [量化分析規劃與資料處理基礎](https://wayhong0928.github.io/mis-thesis-guide/pages/quant-analysis-basics.html) |
