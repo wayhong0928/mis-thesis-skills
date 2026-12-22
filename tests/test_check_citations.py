@@ -192,6 +192,11 @@ class Problems(unittest.TestCase):
             out = run(body + "信任很重要。" + refs)[1]
             self.assertRegex(out, r"王小明（2020）.*｜待核對：內文第 1 行")
             self.assertNotRegex(out, r"Baker, D.*｜待核對")
+        for who, entry in (("Díaz-López et al. ", DIAZ), ("Díaz-López and Evans ", DIAZ), ("Gavin Díaz-López ", DIAZ), ("van der Berg ", "van der Berg, K. (2015). T. Journal."),
+                           ("World Health Organization ", "World Health Organization. (2015). T."), ("WHO ", "World Health Organization [WHO]. (2015). T."), ("李 大華 ", "李大華（2015）。某主題。")):
+            out = run(f"整合模型由 {who}於 2015 年提出（Adams, 2001）。\n\n參考文獻\n\n{entry}\n\n{ADAMS}")[1]
+            self.assertEqual(out.count("｜待核對"), 0 if who.startswith("李 ") else 1, who + out)
+        self.assertEqual(len(analyse("陳志強提出的使用意圖（2020）為工具。", [ADAMS])["odd"]), 1)
         out = run("王小明指出信任重要。樣本在 2020 年蒐集（Adams, 2001）。" + refs)[1]
         self.assertNotIn("待核對", out)
 

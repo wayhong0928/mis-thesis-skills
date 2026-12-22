@@ -440,7 +440,7 @@ def text_citations(lines, known, abbr=()):
                         names = narrative_author(text[:start], years, known, abbr)
                     if names:
                         cites += [Cite(names, y, ln.loc, around) for y in years]
-                    elif k or not re.search(r"(?:(?:圖|(?<!量)表)\s*[\d\-–.]*|[年第於在至])\s*$", text[:start]):
+                    elif k or not re.search(r"(?:(?:(?<![意企試])圖|(?<!量)表)\s*[\d\-–.]*|[年第於在至])\s*$", text[:start]):
                         odd.append((ln.loc, around))
                     continue
                 got = parse_segment(seg, known)
@@ -494,13 +494,17 @@ def same_sentence(entry, lines):
     year = entry.year[:4]
     if not year.isdigit():
         return None
-    name = norm(entry.names[0])
-    who = re.compile(re.escape(name) if re.search(f"[{ZH}]", name) else rf"(?<![a-z]){re.escape(name)}(?![a-z])")
+    def plain(s):  # 跟 norm 不同，保留空白，「Baron and Kenny 於」才看得出姓到哪裡結束
+        s = unicodedata.normalize("NFKD", s.replace("’", "'"))
+        return re.sub(r"[‐‑–]", "-", "".join(c for c in s if not unicodedata.combining(c))).casefold()
+
+    names = [re.escape(plain(n)).replace("\\ ", r"\s+") for n in entry.names]
+    who = re.compile("|".join(n if re.match(f"[{ZH}]", n) else rf"(?<![a-z]){n}(?![a-z])" for n in names))
     when = re.compile(rf"(?<!\d)(?:{year}|{int(year) - 1911})(?!\d)")
     for ln in lines:
         if when.search(ln.text):
             for s in re.split(r"[。！？!?]", ln.text):
-                if when.search(s) and who.search(norm(s)):
+                if when.search(s) and who.search(plain(s)):
                     return ln.loc
     return None
 
