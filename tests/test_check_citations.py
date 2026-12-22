@@ -109,6 +109,9 @@ class Matching(unittest.TestCase):
         self.clean("Adams 與 Baker 的信任模型（2001）", ["Adams, B. C., & Baker, D. (2001). T."], 1)
         self.clean("（說明：王小明，2020）。（相關研究可參考 Adams, 2001）", [WANG, ADAMS], 2)
 
+    def test_bank_and_government_as_topic(self):
+        self.clean("（行動銀行，Adams, 2001）。（電子化政府，王小明，2020）", [ADAMS, WANG], 2)
+
     def test_separated_without_semicolon(self):
         self.clean("（王小明，2020、李大華等人，2018）", [WANG, LI], 2)
         self.clean("（Adams, 2001, Baker & Clark, 2010）", [ADAMS, BAKER], 2)
@@ -182,6 +185,16 @@ class Problems(unittest.TestCase):
             self.assertEqual(analyse(body, [WANG, adams])["missing"], [("林志豪", "2020")], body)
         self.assertEqual(analyse("王小明（2020）、林志豪（2020）與陳怡君（2020）皆支持。", [WANG])["missing"], [("林志豪", "2020"), ("陳怡君", "2020")])
 
+    def test_unused_is_marked_when_author_and_year_share_a_sentence(self):
+        """引用沒讀出來時，不能只說「內文沒引用」。"""
+        refs = "\n\n參考文獻\n\n" + WANG + "\n\n" + ADAMS + "\n\n" + BAKER
+        for body in ("本研究採用王小明參考 Adams（2001）編製的知覺有用性量表（2020）作為測量工具。", "本研究採用王小明參考 Adams（2001）編製的量表（109）作為測量工具。"):
+            out = run(body + "信任很重要。" + refs)[1]
+            self.assertRegex(out, r"王小明（2020）.*｜待核對：內文第 1 行")
+            self.assertNotRegex(out, r"Baker, D.*｜待核對")
+        out = run("王小明指出信任重要。樣本在 2020 年蒐集（Adams, 2001）。" + refs)[1]
+        self.assertNotIn("待核對", out)
+
     def test_draft_formats_not_in_list(self):
         for body in ("林美惠（2019年）", "（林美惠，2019 年）", "林美惠（民108）", "（林美惠，民 108）", "（β = .2，林美惠，2019）", "（林美惠，2019、王小明，2020）"):
             self.assertEqual(analyse(body, [WANG])["missing"], [("林美惠", "2019")], body)
@@ -219,7 +232,7 @@ class Problems(unittest.TestCase):
 
     def test_unreadable_year_is_listed(self):
         for body in ("（王小明等人，104）", "（王小明，2017/12）", "（王小明，民國一〇六年）", "（台北市，2020 年）", "（高雄市，2020 年）", "王小明（106）指出。", "王小明（民國一〇六年）指出。", "王小明（2017/12）指出。", "（王小明，106 年）", "（內政部，109）",
-                     "林志豪（106）指出。", "內政部（109）指出。", "林志豪（2017/12）指出。", "（台北市政府，109）", "（中央銀行，109）"):
+                     "林志豪（106）指出。", "本研究以林志豪（108）編製之量表為工具。", "據林志豪（108）指出。", "內政部（109）指出。", "林志豪（2017/12）指出。", "（台北市政府，109）", "（中央銀行，109）"):
             r = analyse(body, [WANG])
             self.assertEqual((r["cites"], len(r["odd"])), ([], 1), body)
         self.assertEqual(len(analyse("（王小明，2020。李大華等人，2018）", [WANG, LI])["cites"]), 2)

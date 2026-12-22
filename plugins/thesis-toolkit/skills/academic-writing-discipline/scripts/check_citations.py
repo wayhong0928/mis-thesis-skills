@@ -51,7 +51,7 @@ SURNAMES = set("王李張劉陳楊黃趙吳周徐孫馬朱胡郭何高林羅鄭�
 NOT_NAME = re.compile("方[法式面向案程]|程[度序式]|高[度中低齡等級]|金[融額管]|管[理道制]|任[務何教]|張[力貼]|石油|白[皮色]|包[含括]|左右|章節|施[行測政]"
                       "|古[典蹟]|史料|溫[度室]|游泳|田野|毛利|夏季|雷達|康復|辛苦|利[益率用潤]|連[結續鎖]|段落|武器|歐[盟洲]|區[域間隔]|向[度量]|余弦|易用|查[詢核]|官方|季[節度]"
                       "|陳[述列設]|樂[觀趣]|勞[動工]|曲線|房[屋價]|齊全|宮廷|桂冠|孔隙|江湖|傅立葉|麻醉|伏特|童年|紀[錄念]|簡[單介稱]|平[均台]|安全")
-CUE = re.compile("^.{0,12}?(?:根據|依據|依照|按照|依|如同|如|例如|學者|研究者|作者|參考自|參考|參照|參閱|採用|採|沿用|引用|運用|使用|應用|延伸|整合|結合|綜合|針對|關於|對於|因此|所以|此外|另外|然而|近期|近年|早期|先前|國內|國外|改編自|改編|有關|有鑑於|驗證|中|了|修改自|取自|來自|自|由|而|但|與|支持|呼應|延續|有別於|不同於|相較於|過去|後來|其中)(?=.{2,4}$)")
+CUE = re.compile("^.{0,12}?(?:根據|依據|依照|按照|依|如同|如|例如|學者|研究者|作者|參考自|參考|參照|參閱|採用|採|沿用|引用|運用|使用|應用|延伸|整合|結合|綜合|針對|關於|對於|因此|所以|此外|另外|然而|近期|近年|早期|先前|國內|國外|改編自|改編|以|據|另|透過|至於|有關|有鑑於|驗證|中|了|修改自|取自|來自|自|由|而|但|與|支持|呼應|延續|有別於|不同於|相較於|過去|後來|其中)(?=.{2,4}$)")
 COMPOUND = ("歐陽", "司馬", "上官", "諸葛", "司徒", "張簡", "范姜", "夏侯", "皇甫", "東方", "尉遲")
 
 
@@ -264,7 +264,7 @@ ORG_TAIL = re.compile(r"[部局署處院會司所社校]$|大學$|組織$|公司
 def is_topic(name):
     """引用括號裡，作者前面那個逗號之前的是不是名詞（科技接受模型、TAM、Technology Acceptance Model）。"""
     if re.match(f"[{ZH}]", name):
-        return not zh_person(split_zh(name)[0]) and not ORG_TAIL.search(name)
+        return not zh_person(split_zh(name)[0]) and not re.search(ORG_TAIL.pattern.replace("|政府$|銀行$", ""), name)  # 行動銀行、電子化政府是主題
     return bool(re.fullmatch(r"[A-Z][A-Z\d\-]{1,9}", name)) or (len(name.split()) > 2 and not re.search(rf"\b{PARTICLE}\b|\.|&|\band\b", name))
 
 
@@ -440,7 +440,7 @@ def text_citations(lines, known, abbr=()):
                         names = narrative_author(text[:start], years, known, abbr)
                     if names:
                         cites += [Cite(names, y, ln.loc, around) for y in years]
-                    elif k or not re.search(r"(?:[圖表]\s*[\d\-–.]*|[年第於在至])\s*$", text[:start]):
+                    elif k or not re.search(r"(?:(?:圖|(?<!量)表)\s*[\d\-–.]*|[年第於在至])\s*$", text[:start]):
                         odd.append((ln.loc, around))
                     continue
                 got = parse_segment(seg, known)
@@ -489,6 +489,22 @@ def compare(cites, entries, abbr):
     return missing, unused, wrong_year
 
 
+def same_sentence(entry, lines):
+    """內文有沒有哪一句同時出現這篇的作者和年份。有就回傳位置，代表引用可能存在、只是沒讀出來。"""
+    year = entry.year[:4]
+    if not year.isdigit():
+        return None
+    name = norm(entry.names[0])
+    who = re.compile(re.escape(name) if re.search(f"[{ZH}]", name) else rf"(?<![a-z]){re.escape(name)}(?![a-z])")
+    when = re.compile(rf"(?<!\d)(?:{year}|{int(year) - 1911})(?!\d)")
+    for ln in lines:
+        if when.search(ln.text):
+            for s in re.split(r"[。！？!?]", ln.text):
+                if when.search(s) and who.search(norm(s)):
+                    return ln.loc
+    return None
+
+
 def close_groups(entries):
     """同第一作者、年份相同或差一年的文獻，另標出同姓同年但名字縮寫不同的。"""
     authors, surnames = {}, {}
@@ -527,10 +543,12 @@ def analyse(lines, is_docx=False):
     for a, full in abbr.items():  # 「根據世界衛生組織（WHO）」會連前面的字一起抓到，改用清單裡的寫法
         hits = [k for k in known if len(k) > 2 and re.match(f"[{ZH}]", k) and norm(full).endswith(k)]
         abbr[a] = max(hits, key=len) if hits else full
-    cites, odd = text_citations(body if is_docx else unfold(body), known, abbr)
+    body = body if is_docx else unfold(body)
+    cites, odd = text_citations(body, known, abbr)
     missing, unused, wrong_year = compare(cites, entries, abbr)
     return {"title": lines[ref[0] - 1], "entries": entries, "bad": [(loc, text) for e, loc, text in parsed if not e],
-            "cites": cites, "odd": odd, "missing": missing, "unused": unused, "wrong": wrong_year}
+            "cites": cites, "odd": odd, "missing": missing, "unused": unused, "wrong": wrong_year,
+            "seen": {i: loc for i in unused if (loc := same_sentence(entries[i], body))}}
 
 
 def short(e, n=90):
@@ -572,7 +590,7 @@ def main(argv=None):
         print(f"  {name}, {year}｜{where(cs)}｜{cs[0].context}")
     print(f"\n===== 清單有，內文沒引用：{len(unused)} 筆 =====")
     for i in unused:
-        print(f"  {short(entries[i])}")
+        print(f"  {short(entries[i])}" + (f"｜待核對：內文{r['seen'][i]}有一句同時出現這個作者和年份" if i in r["seen"] else ""))
     print(f"\n===== 作者相同，年份對不上：{len(wrong_year)} 組 =====")
     for (name, year), (found, cs) in wrong_year.items():
         years = "、".join(sorted({entries[i].year for i in found}))
