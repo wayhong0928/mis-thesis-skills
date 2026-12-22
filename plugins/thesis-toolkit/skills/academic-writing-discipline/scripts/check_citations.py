@@ -181,13 +181,14 @@ def loose_abbreviations(lines):
 def abbreviations(lines, known=frozenset()):
     """文中定義過的縮寫，{縮寫: 全名}，例如 World Health Organization [WHO]、世界衛生組織（WHO）。
 
-    「健康重要（WHO, 2020）」是引用，不是定義，所以縮寫後面接年份的不收。同一個縮寫抓到幾個全名時，
-    先用對得上清單作者的那個；「世界衛生組織（World Health Organization, WHO）」也要對得上才收，因為模型名同樣這樣寫。
+    同一個縮寫抓到幾個全名時，先用對得上清單作者的那個。有兩種寫法一定要對得上清單才收：
+    縮寫後面接年份的，「世界衛生組織（WHO, 2020）」是定義，「健康重要（WHO, 2020）」只是引用；
+    「世界衛生組織（World Health Organization, WHO）」，因為模型名也這樣寫。
     """
     found = {}
     for ln in lines:
-        for m in re.finditer(rf"((?:{WORD}\s+(?:{PARTICLE}\s+)*)+{WORD}|[{ZH}]{{3,20}})\s*[（(\[]\s*([A-Z][A-Z\-]{{1,10}})\s*(?=[）)\]]|[,，](?!\s*(?:{YEAR}|\d)))", ln.text):
-            found.setdefault(norm(m.group(2)), []).append((m.group(1).strip(), True))
+        for m in re.finditer(rf"((?:{WORD}\s+(?:{PARTICLE}\s+)*)+{WORD}|[{ZH}]{{3,20}})\s*[（(\[]\s*([A-Z][A-Z\-]{{1,10}})\s*(?:[）)\]]|[,，](?P<cited>\s*(?:{YEAR}|\d))?)", ln.text):
+            found.setdefault(norm(m.group(2)), []).append((m.group(1).strip(), not m.group("cited")))
         for m in re.finditer(rf"([{ZH}]{{3,20}})\s*[（(]\s*([A-Z][A-Za-z\-'’&. ]{{3,90}}?)\s*[,，;；]\s*([A-Z][A-Z\-]{{1,10}})\s*[）)]", ln.text):
             found.setdefault(norm(m.group(3)), []).extend([(m.group(2).strip(), False), (m.group(1), False)])
     out = {}

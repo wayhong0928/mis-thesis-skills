@@ -140,6 +140,11 @@ class Matching(unittest.TestCase):
         self.clean("健康重要（WHO, 2019）。世界衛生組織（WHO）提出建議。", [zh.format(2019)], 1)
         self.clean("健康重要（WHO，2019）。根據世界衛生組織（World Health Organization；WHO）的建議。", [zh.format(2019)], 1)
         self.clean("健康重要（WHO）。世界衛生組織（WHO）提出建議（WHO, 2019）。", [zh.format(2019)], 1)
+        # APA 7 敘述引用第一次出現時，縮寫和年份寫在同一個括號
+        self.clean("世界衛生組織（WHO, 2019）指出數位健康重要。各國投入增加（WHO, 2019）。", [zh.format(2019)], 2)
+        self.clean("根據世界衛生組織（WHO, 2019a）的建議。各國投入增加（WHO, 2019b, p. 5）。", [zh.format("2019a"), zh.format("2019b")], 2)
+        self.clean("World Bank Group (WBG, n.d.) 也有報告。貸款增加（WBG, n.d.）。", ["World Bank Group. (n.d.). A report."], 2)
+        self.assertEqual(analyse("世界衛生組織（WHO, 2019）指出數位健康重要。", [ADAMS])["missing"], [("WHO", "2019")])
         out = run(f"{intro}WHO 在 2020 年公布策略。各國投入增加（WHO, 2019）。\n\n參考文獻\n\n{en.format(2020)}\n\n{en.format(2019)}")[1]
         self.assertIn("清單沒有：0 組", out)
         self.assertEqual(out.count("｜待核對"), 1, out)
