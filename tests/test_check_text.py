@@ -185,7 +185,19 @@ class InputOutput(unittest.TestCase):
         self.assertNotIn("沒列", run(["-", "--all"], text).stdout.decode("utf-8"))
 
     def test_text_only(self):
-        self.assertEqual(run(["-", "--text"], "用戶。\n\n第二段。".encode()).stdout.decode("utf-8").splitlines(), ["第 1 行 用戶。", "第 3 行 第二段。"])
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "a.docx"
+            f.write_bytes(docx(p("用戶。") + p("") + p("第二段。")))
+            self.assertEqual(run([str(f), "--text"]).stdout.decode("utf-8").splitlines(), ["第 1 段 用戶。", "第 3 段 第二段。"])
+
+    def test_does_not_open_other_files(self):
+        """腳本不經詢問就能跑，不能拿來讀稿件以外的檔。"""
+        with tempfile.TemporaryDirectory() as d:
+            for name, args in ((".env", []), (".env", ["--text"]), ("id_rsa", []), ("a.md", ["--text"]), ("a.json", [])):
+                f = Path(d) / name
+                f.write_text("SECRET=數據庫,abc", encoding="utf-8")
+                r = run([str(f), *args])
+                self.assertEqual((r.returncode, r.stdout), (2, b""), name)
 
     def test_docx(self):
         body = p("本研究的用戶很多。") + "<w:tbl><w:tr><w:tc>" + p("表格裡的視頻") + "</w:tc></w:tr></w:tbl>"

@@ -133,8 +133,9 @@ def read_lines(path):
         return _plain_lines(_decode(sys.stdin.buffer.read(), "標準輸入"))
     p = Path(path)
     suffix = p.suffix.lower()
-    if suffix not in (".md", ".txt", ".docx", ".markdown", ""):
-        raise ReadError(f"只讀 md、txt、docx，不讀 {suffix}：{path}")
+    # 腳本在 SKILL.md 裡預先核准、執行不會詢問，所以 .env、金鑰這類沒有副檔名的檔也不讀
+    if suffix not in (".md", ".txt", ".docx", ".markdown"):
+        raise ReadError(f"只讀 md、txt、docx，不讀{f' {suffix}' if suffix else '沒有副檔名的檔'}：{path}")
     try:
         raw = p.read_bytes()
     except OSError as e:

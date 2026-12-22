@@ -252,8 +252,11 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="學術中文寫作的字面檢查，只列位置不改檔案")
     ap.add_argument("file", help="md、txt、docx 的路徑，或用 - 從標準輸入讀")
     ap.add_argument("--all", action="store_true", help=f"「人工判讀」每條規則全部列出，預設最多 {JUDGE_MAX} 條")
-    ap.add_argument("--text", action="store_true", help="不檢查，只印出帶位置的全文")
+    ap.add_argument("--text", action="store_true", help="不檢查，只印出 docx 帶位置的全文")
     args = ap.parse_args(argv)
+    if args.text and not args.file.lower().endswith(".docx"):
+        print("沒有讀取：--text 只給 docx 用，md 與 txt 請直接讀檔", file=sys.stderr)
+        return 2
     try:
         lines = read_lines(args.file)
         terms = load_terms()
