@@ -41,7 +41,7 @@ Once installed, there are no commands to memorize. Say what you want in Chinese 
 
 `academic-writing-discipline` runs two checking scripts first. They need Python 3.8 or later (tested on 3.10 to 3.12) and no extra packages. Without Python the skill still works: it says the scripts did not run and checks the text itself.
 
-Paste a passage to check wording and punctuation, or give a file path (docx, md, txt) to also compare in-text citations with the reference list. Tested on Windows 11 with Git Bash, using both the Bash and PowerShell tools. Windows without Git Bash and macOS are untested.
+Paste a passage to check wording and punctuation, or give a file path (docx, md, txt) to also compare in-text citations with the reference list. Tested on Windows 11 with Git Bash, using both the Bash and PowerShell tools; pasting text through PowerShell asks for permission once more. Windows without Git Bash and macOS are untested.
 
 ### Claude Cowork
 

@@ -6,6 +6,7 @@
   python check_text.py 稿件.docx      也讀 md、txt
   python check_text.py -              從標準輸入讀貼上的文字
   python check_text.py 稿件.docx --all  「人工判讀」全部列出，預設每條規則最多 15 條
+  python check_text.py 稿件.docx --text 不檢查，只印出帶位置的全文，讓讀不了 docx 的模型看原文
 
 輸出分兩區。「應為空」列出來的就是問題；「人工判讀」要看上下文才知道是不是問題。
 有沒有發現都回傳 0，讀不到檔回傳 2。
@@ -29,11 +30,11 @@ Hit = namedtuple("Hit", "rule loc words sentence")
 
 RULES = [
     Rule("構句：「存在」濫用", "改成直接陳述", EMPTY,
-         r"存在著|問題.{0,4}存在|存在.{0,4}差異|存在.{0,4}關係|存在.{0,4}現象"),
+         r"存在著|問題[^，。；、]{0,4}存在|存在[^，。；、]{0,4}(?:差異|關係|現象)"),
     Rule("APA 7：引用的「等」後面缺「人」", "改成「等人」", EMPTY,
-         r"等\s*[，,]\s*(?:1[6-9]|20)\d\d|等\s*[（(]\s*(?:1[6-9]|20)\d\d"),
+         r"等\s*[，,（(]\s*(?:1[6-9]|20)\d\d(?!\s*年)"),
     Rule("APA 7：頁碼用了全形破折號", "改成 en dash（–）", EMPTY, r"[0-9]+—[0-9]+"),
-    Rule("標點：破折號插說", "改成逗號、括號或拆句", EMPTY, r"—{2,}|─{2,}|(?<=\S)\s+—\s+(?=\S)"),
+    Rule("標點：破折號插說", "改成逗號、括號或拆句", EMPTY, r"—{2,}|─{2,}|(?<=[^\s|])\s+—\s+(?=[^\s|])"),
     Rule("標點：中文行文用了半形標點", "改成全形；英文作者的括號引用不算", EMPTY, None),
     Rule("去 AI 感：套話與空泛結語", "刪掉或直接陳述", EMPTY,
          r"換句話說|換言之|綜上所述|前所未有|具有重要意涵|填補研究缺口|奠定[^，。]{0,4}基礎|開啟[^，。]{0,4}可能"),
@@ -64,8 +65,9 @@ RULES = [
 NOTABLE, NOTABLE_MAX = "值得注意的是", 2
 JUDGE_MAX = 15  # 整本論文光「影響」就上百條，全列會蓋過真的要看的；「應為空」一律全列
 
-HALF = re.compile(rf"(?<![A-Za-z0-9])\"[^\"]*\"(?![A-Za-z0-9])|{ZH}[,;]|[,;] ?{ZH}")
-PAREN = re.compile(r"[（(][^（）()]*[）)]")
+# 引號裡只有英文的不算，「檢索 "perceived value" 一詞」照用
+HALF = re.compile(rf"(?<![A-Za-z0-9])\"[^\"]*{ZH}[^\"]*\"(?![A-Za-z0-9])|{ZH}[,;]|[,;] ?{ZH}")
+PAREN = re.compile(r"[（(](?:[^（）()]|[（(][^（）()]*[）)])*[）)]")
 CITE_YEAR = re.compile(r"[,，]\s*(?:(?:1[6-9]|20)\d\d[a-z]?|n\.d\.|in press)")
 SENT = re.compile(r"[^。！？!?]*[。！？!?]+[」』）)]*|[^。！？!?]+$")
 
@@ -163,6 +165,7 @@ def check_notable(lines):
 
 
 ZH_NUM = "一二三四五六七八九十"
+ZH_COUNT = [t + u for t in ("", "十", "二十", "三十") for u in [""] + list(ZH_NUM[:9])][1:]  # 一到三十九
 LABEL = r"([圖表])\s*(\d+(?:\s*[-–‑.．]\s*\d+)*|[" + ZH_NUM + r"]+)"
 LABEL_EN = r"\b(Figure|Fig\.|Table)\s*(\d+(?:[-–.]\d+)*)"
 CAPTION = re.compile(rf"^(?:{LABEL}|{LABEL_EN})", re.I)
@@ -179,6 +182,8 @@ def _label(kind, num):
 
 def _between(first, last):
     """「圖 2-1 至 2-4」中間的編號。"""
+    if first in ZH_COUNT and last in ZH_COUNT:
+        return ZH_COUNT[ZH_COUNT.index(first) + 1:ZH_COUNT.index(last)]
     a, b = re.split(r"[-.]", first), re.split(r"[-.]", last)
     if a[:-1] != b[:-1] or not (a[-1].isdigit() and b[-1].isdigit()):
         return []
@@ -247,6 +252,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="學術中文寫作的字面檢查，只列位置不改檔案")
     ap.add_argument("file", help="md、txt、docx 的路徑，或用 - 從標準輸入讀")
     ap.add_argument("--all", action="store_true", help=f"「人工判讀」每條規則全部列出，預設最多 {JUDGE_MAX} 條")
+    ap.add_argument("--text", action="store_true", help="不檢查，只印出帶位置的全文")
     args = ap.parse_args(argv)
     try:
         lines = read_lines(args.file)
@@ -258,6 +264,11 @@ def main(argv=None):
     if not chars:
         print("沒有檢查：讀到的內容是空的", file=sys.stderr)
         return 2
+    if args.text:
+        for ln in lines:
+            if ln.text.strip():
+                print(f"{ln.loc} {ln.text.strip()}")
+        return 0
     ref = reference_range(lines)
     prose = lines[:ref[0]] + lines[ref[1]:] if ref else lines
 

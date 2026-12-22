@@ -89,16 +89,21 @@ class Terms(unittest.TestCase):
         self.assertGreater(len(words), 45)
         self.assertEqual([w for w in words if w not in TERMS and w not in declined], [])
 
-    def test_removed_project_words(self):
-        for f in list((SKILL / "scripts").glob("*.py")) + [SKILL / "references/grep-checks.sh", SKILL / "references/mainland-terms.tsv"]:
-            self.assertIsNone(re.search("侵蝕路徑|固化路徑|複合惡化", f.read_text(encoding="utf-8")), f.name)
+    def test_common_words_are_not_errors(self):
+        """台灣學術文章的一般寫法不能列進「應為空」。"""
+        for ok in ("看電視頻道的時間與注視頻率。", "使用意圖受眾多因素影響，也遭受眾人批評。", "改編程度與刺激活動參與率。", "人格特質量測。",
+                   "供給出現短缺。", "產品被試用後簽了虛擬合約。", "混合方法採質量並重。", "回歸教育本質。", "供應鏈的縱向整合。", "坐在落地窗旁。",
+                   "知識獲取的歷程。", "目標受眾的偏好。", "虛擬場景的設計。", "組織默認這個做法。", "過度擬合的問題。", "行動寬頻用戶數。",
+                   "這種算法較簡單。", "護理賦能的研究。", "把阻力化為助力。", "流程優化。", "圖形用戶端介面。"):
+            self.assertEqual([h.words for h in hits(ok, ct.EMPTY)], [], ok)
 
 
 class Rules(unittest.TestCase):
     def test_half_width(self):
         name = "標點：中文行文用了半形標點"
         for ok in ("過去研究已指出 (Davis et al., 2009)。", "過去研究已指出（Wang 等人, 2021）。", "已有研究（Wang 等人, 2021; 王小明，2020）。",
-                   "已有研究 (Davis, 1989; Wang 等人, 2021)。"):
+                   "已有研究 (Davis, 1989; Wang 等人, 2021)。", '檢索 "perceived value" 與 "trust"。',
+                   "（世界衛生組織（WHO），2019; Davis, 1989; 王小明，2020）"):
             self.assertNotIn(name, names(ok), ok)
         for bad in ("本研究,採用問卷。", "樣本為學生; 共 300 人。", "已有研究（王小明, 2021）。", '他說"很好"然後離開。'):
             self.assertIn(name, names(bad, ct.EMPTY), bad)
@@ -108,13 +113,16 @@ class Rules(unittest.TestCase):
         self.assertEqual(names("刺激—反應理論", ct.EMPTY), [])
         self.assertIn("標點：單個破折號", names("刺激—反應理論", ct.JUDGE))
         self.assertEqual(names("—"), [])
+        self.assertEqual(names("| 變項 | 0.5 | — |", ct.EMPTY), [])
+        self.assertIn("標點：破折號插說", names("這個結果 — 雖然不顯著 — 仍有意義。", ct.EMPTY))
         self.assertIn("APA 7：頁碼用了全形破折號", names("頁 12—15", ct.EMPTY))
 
     def test_etal(self):
         name = "APA 7：引用的「等」後面缺「人」"
         self.assertIn(name, names("王小明等（2020）指出", ct.EMPTY))
         self.assertIn(name, names("（王小明等，2020）", ct.EMPTY))
-        self.assertNotIn(name, names("包含問卷、訪談等，共三種。"))
+        for ok in ("包含問卷、訪談等，共三種。", "包含問卷、訪談等，2023 年完成。", "行政人員等（2023 年資料）。"):
+            self.assertNotIn(name, names(ok), ok)
 
     def test_notable_limit(self):
         name = "去 AI 感：「值得注意的是」"
@@ -123,6 +131,8 @@ class Rules(unittest.TestCase):
 
     def test_cross_clause(self):
         self.assertEqual(names("不只是搬去新家，也可能是換了工作。", ct.EMPTY), [])
+        self.assertEqual(names("這個工具早已存在，差異在於用法。", ct.EMPTY), [])
+        self.assertEqual(len(names("兩組之間存在顯著差異。", ct.EMPTY)), 1)
 
     def test_sentence_only(self):
         h = [x for x in hits("第一句沒事。這個變數導致焦慮。第三句沒事。") if "高門檻" in x.rule.name][0]
@@ -141,6 +151,7 @@ class Figures(unittest.TestCase):
     def test_list_and_chinese_number(self):
         text = "圖一 甲\n圖二 乙\n圖三 丙\nFigure 4 D\n由圖一、二可知有差異。\n見 Figure 4。"
         self.assertEqual([m[0] for m in ct.check_figures(lines(text))[1]], ["圖 三"])
+        self.assertEqual(ct.check_figures(lines("圖一 甲\n圖二 乙\n圖三 丙\n如圖一至圖三所示。"))[1], [])
 
 
 class FirstSentence(unittest.TestCase):
@@ -172,6 +183,9 @@ class InputOutput(unittest.TestCase):
         out = run(["-"], text).stdout.decode("utf-8")
         self.assertIn("另有 5 條沒列", out)
         self.assertNotIn("沒列", run(["-", "--all"], text).stdout.decode("utf-8"))
+
+    def test_text_only(self):
+        self.assertEqual(run(["-", "--text"], "用戶。\n\n第二段。".encode()).stdout.decode("utf-8").splitlines(), ["第 1 行 用戶。", "第 3 行 第二段。"])
 
     def test_docx(self):
         body = p("本研究的用戶很多。") + "<w:tbl><w:tr><w:tc>" + p("表格裡的視頻") + "</w:tc></w:tr></w:tbl>"

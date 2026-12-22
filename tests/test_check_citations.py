@@ -15,15 +15,10 @@ import check_citations as cc  # noqa: E402
 import textio  # noqa: E402
 
 
-def analyse(body, refs):
-    ls = textio._plain_lines(body + "\n\n參考文獻\n\n" + "\n\n".join(refs))
-    a, b = textio.reference_range(ls)
-    parsed = [cc.parse_entry(*x) for x in cc.split_entries(ls[a:b], False)]
-    entries = [e for e in parsed if e]
-    cites, odd = cc.text_citations(ls[:a - 1], {cc.norm(n) for e in entries for n in e.names})
-    missing, unused, wrong = cc.compare(cites, entries, cc.abbreviations(ls))
-    return {"cites": cites, "odd": [t for _, t in odd], "bad": parsed.count(None), "entries": entries,
-            "missing": sorted(missing), "unused": [entries[i].names[0] for i in unused], "wrong": sorted(wrong)}
+def analyse(body, refs, gap="\n\n"):
+    r = cc.analyse(textio._plain_lines(body + "\n\n參考文獻\n\n" + gap.join(refs)))
+    return {"cites": r["cites"], "odd": [t for _, t in r["odd"]], "bad": len(r["bad"]), "entries": r["entries"],
+            "missing": sorted(r["missing"]), "unused": [r["entries"][i].names[0] for i in r["unused"]], "wrong": sorted(r["wrong"])}
 
 
 def run(text, name="稿件.md"):
@@ -85,7 +80,79 @@ class Matching(unittest.TestCase):
         self.clean("（Organisation for Economic Co-operation and Development, 2020）", ["Organisation for Economic Co-operation and Development. (2020). Title."], 1)
 
 
+    def test_draft_formats(self):
+        """草稿常見、不完全合 APA 的寫法也要讀得到。"""
+        self.clean("王小明（2020年）指出。（李大華等人，2018 年）", [WANG, LI], 2)
+        self.clean("王小明（民109）指出。（李大華等人，民 107）", [WANG, LI], 2)
+        self.clean("（某通訊社，2020年3月5日）", ["某通訊社（2020 年 3 月 5 日）。某新聞。"], 1)
+        self.assertEqual(len(analyse("（資料蒐集，2020 年 3 月）", [WANG])["odd"]), 1)
+        self.clean("王小明（2020）指出。", ["王小明（民109）。某個主題。某期刊。"], 1)
+        self.clean("王小明（2020：45）。Adams（2001, 320）。（Baker & Clark, 2010: 6–7）", [WANG, ADAMS, BAKER], 3)
+        self.clean("Adams (2001, p. 3) 指出。王小明（2020，頁 5）。", [ADAMS, WANG], 2)
+        two = [ADAMS, ADAMS.replace("2001", "2005")]
+        self.clean("Adams（2001；2005）", two, 2)
+        self.clean("（Adams, 2001; 2005）", two, 2)
+        self.clean("（Adams, 2001, p. 3; 2005, p. 5）", two, 2)
+
+    def test_nested(self):
+        self.clean("（科技接受模型（TAM），Adams, 2001）", [ADAMS], 1)
+        self.clean("（見 Adams（2001）與 Baker & Clark, 2010）", [ADAMS, BAKER], 2)
+        self.clean("（OpenAI（GPT-4）, 2023）", ["OpenAI. (2023). A report."], 1)
+
+    def test_topic_before_author(self):
+        self.clean("（科技接受模型，Adams, 2001）。（TAM, Adams, 2001）。（自我效能理論，王小明，2020）", [ADAMS, WANG], 3)
+        self.clean("Adams 提出的 TAM（2001）。王小明所提的模型（2020）。", [ADAMS, WANG], 2)
+        self.clean("（β = .37, Adams, 2001）。（α = .88，p < .05，王小明，2020）", [ADAMS, WANG], 2)
+        self.clean("（同時參考李大華與王小明，2018）", [LI], 1)
+        self.clean("（說明：王小明，2020）。（相關研究可參考 Adams, 2001）", [WANG, ADAMS], 2)
+
+    def test_separated_without_semicolon(self):
+        self.clean("（王小明，2020、李大華等人，2018）", [WANG, LI], 2)
+        self.clean("（Adams, 2001, Baker & Clark, 2010）", [ADAMS, BAKER], 2)
+        self.clean("（Adams, 2001, p. 3, Baker & Clark, 2010）", [ADAMS, BAKER], 2)
+        self.clean("（王小明，2020 與李大華等人，2018）", [WANG, LI], 2)
+
+    def test_folded_lines(self):
+        self.clean("過去研究指出（Adams,\n2001）有效。Baker 與 Clark\n（2010）指出。（Díaz-López et al.,\n2015; 王小明，2020）", [ADAMS, BAKER, DIAZ, WANG], 4)
+
+    def test_author_variants(self):
+        self.clean("Hair 等人（2017）。（Hair et al., 2017）", ["Hair Jr, J. F., Matthews, L. M., & Sars, M. (2017). T. Journal."], 2)
+        self.clean("Hair Jr 等人（2017）", ["Hair, J. F., Jr., Matthews, L. M., & Sars, M. (2017). T. Journal."], 1)
+        self.clean("王小明（2020）", ["王小明. (2020). 某主題. 某期刊, 1(2), 3-4."], 1)
+        self.clean("Adams（2001）。Adams 與 Baker（2001）", ["Adams B. C., Baker D. (2001). T. Journal."], 2)
+        self.clean("李和平（2020）指出。（李和平與王小明，2020）", ["李和平、王小明（2020）。某主題。某期刊。"], 2)
+        self.clean("（陳柏年，2020）。林明月（2019）指出。", ["陳柏年（2020）。某主題。", "林明月（2019）。某主題。"], 2)
+        self.clean("IBM Research（2022）。根據世界衛生組織（WHO）的建議。（WHO, 2019）", ["IBM Research. (2022). T.", "世界衛生組織（2019）。某報告。"], 2)
+
+    def test_reference_headings(self):
+        for head in ("參考文獻 References", "中文參考文獻", "陸、參考文獻（中文）"):
+            self.assertIn("清單沒有：0 組", run(f"王小明（2020）。\n\n{head}\n\n{WANG}")[1], head)
+        split = f"王小明（2020）。（Adams, 2001）\n\n參考文獻\n\n{WANG}\n\nReferences\n\n{ADAMS}\n\n柒、附錄一\n\n（Adams, 2001）\n\n參考資料\n\n問卷題項如下。"
+        out = run(split)[1]
+        self.assertIn("讀到內文引用 3 筆、參考文獻 2 筆", out)
+        self.assertIn("清單沒有：0 組", out)
+
+    def test_entry_without_year_keeps_next(self):
+        r = analyse("李大華等人（2018）。", ["某某單位。沒有年份的文件。", LI, WANG], gap="\n")
+        self.assertEqual((r["bad"], len(r["entries"]), r["missing"]), (1, 2, []))
+
+
 class Problems(unittest.TestCase):
+    def test_second_author_is_not_a_substitute(self):
+        for body in ("張大同與王小明（2020）指出。", "張大同、陳志強與王小明（2020）指出。", "（張大同與王小明，2020）"):
+            r = analyse(body, [WANG])
+            self.assertEqual((r["missing"], r["unused"]), ([("張大同", "2020")], ["王小明"]), body)
+        self.assertEqual(len(analyse("儂大同與王小明（2020）指出。", [WANG])["odd"]), 1)
+
+    def test_draft_formats_not_in_list(self):
+        for body in ("林美惠（2019年）", "（林美惠，2019 年）", "林美惠（民108）", "（林美惠，民 108）", "（β = .2，林美惠，2019）", "（林美惠，2019、王小明，2020）"):
+            self.assertEqual(analyse(body, [WANG])["missing"], [("林美惠", "2019")], body)
+        self.assertEqual(analyse("莊文傑（2019）。傅方明（2018）。", [WANG])["missing"], [("傅方明", "2018"), ("莊文傑", "2019")])
+
+    def test_common_nouns_are_not_authors(self):
+        r = analyse("採偏最小平方法（2020）。", [WANG])
+        self.assertEqual((r["missing"], len(r["odd"])), ([], 1))
+
     def test_three_kinds(self):
         r = analyse("Adams（2011）指出。（Garcia, 2005）。林建宏（2017）認為。", [ADAMS, BAKER, WANG])
         self.assertEqual(r["wrong"], [("Adams", "2011")])
@@ -99,6 +166,10 @@ class Problems(unittest.TestCase):
     def test_not_guessed(self):
         r = analyse("（Adams, 1991/2005）。（Baker, in press）。（王小明，2001，轉引自李大華，2018）。（陳志強，已接受）", [ADAMS])
         self.assertEqual((len(r["odd"]), r["cites"]), (4, []))
+        r = analyse("（Adams, 2001；王小明，2001，轉引自李大華，2018）。（王小明，2001；轉引自李大華，2018）", [ADAMS])
+        self.assertEqual((len(r["odd"]), len(r["cites"]), r["missing"]), (2, 1, []))
+        r = analyse("（Adams, 2001；Baker, in press）", [ADAMS])
+        self.assertEqual((len(r["odd"]), len(r["cites"]), r["unused"]), (1, 1, []))
         r = analyse("無", [ADAMS, "Baker, D. (in press). Title. Journal.", "Clark, E. (1991/2005). Title. Press."])
         self.assertEqual((r["bad"], len(r["entries"])), (2, 1))
 

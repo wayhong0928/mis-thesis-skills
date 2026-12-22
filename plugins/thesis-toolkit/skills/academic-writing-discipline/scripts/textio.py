@@ -144,8 +144,11 @@ def read_lines(path):
 
 REF_HEAD = re.compile(
     r"^(?:第?[一二三四五六七八九十壹貳參肆伍陸柒捌玖拾\d]+[章節、.．]?\s*)?"
-    r"(?:參考文獻|參考書目|參考資料|引用文獻|references?|bibliography|works cited)$", re.I)
-REF_END = re.compile(r"^(?:附錄|附件|appendix|appendices|作者簡介|個人簡歷|簡歷|自傳|致謝|誌謝)", re.I)
+    r"(?:(?:中文|英文|外文|西文|中英文)\s*)?(?:參考文獻|參考書目|參考資料|引用文獻|references?|bibliography|works cited)"
+    r"(?:\s*[（(/／]?\s*(?:references?|bibliography|參考文獻|中文|英文|外文|西文)(?:部分)?\s*[）)]?)?$", re.I)
+# 清單裡的一筆：年份括號後面緊接句點。內文段落的引用很少這樣寫，用來分辨哪一節真的是清單
+ENTRY_LIKE = re.compile(r"[（(]\s*(?:民國?\s*\d{2,3}|(?:1[5-9]|20)\d\d|n\.d\.|無日期)[^（）()]{0,20}[）)]\s*[.。]")
+REF_END = re.compile(r"^(?:第?[一二三四五六七八九十壹貳參肆伍陸柒捌玖拾\d]+[章節、.．]\s*)?(?:附錄|附件|appendix|appendices|作者簡介|個人簡歷|簡歷|自傳|致謝|誌謝)", re.I)
 MD_HEAD = re.compile(r"^\s{0,3}#{1,6}\s")
 
 
@@ -157,16 +160,25 @@ def bare(text):
 def reference_range(lines):
     """參考文獻一節在 lines 裡的範圍 (標題的下一行, 結尾)。找不到回傳 None。
 
-    標題要整行相符，目錄裡帶頁碼的那一行不算；有好幾個就取最後一個。
+    標題要整行相符，目錄裡帶頁碼的那一行不算。有好幾個時取最後一個底下真的有文獻的；
+    中文、英文各立一個標題而且相連，就合成一節。
     """
     heads = [i for i, ln in enumerate(lines) if ln.body and REF_HEAD.match(bare(ln.text))]
     if not heads:
         return None
-    start = heads[-1] + 1
-    end = start
-    while end < len(lines) and lines[end].body:
-        t = bare(lines[end].text)
-        if len(t) <= 40 and REF_END.match(t):
-            break
-        end += 1
+    sections = []
+    for h, after in zip(heads, heads[1:] + [len(lines)]):
+        end = h + 1
+        while end < after and lines[end].body:
+            t = bare(lines[end].text)
+            if len(t) <= 40 and REF_END.match(t):
+                break
+            end += 1
+        filled = [ln for ln in lines[h + 1:end] if ln.text.strip()]
+        sections.append((h + 1, end, sum(bool(ENTRY_LIKE.search(ln.text)) for ln in filled), len(filled)))
+    last = max((i for i, s in enumerate(sections) if s[2]), default=len(sections) - 1)
+    start, end = sections[last][:2]
+    while last and sections[last - 1][1] == start - 1 and sections[last - 1][2] * 4 >= max(sections[last - 1][3], 1):
+        last -= 1
+        start = sections[last][0]
     return start, end
