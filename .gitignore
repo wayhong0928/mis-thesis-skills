@@ -22,3 +22,9 @@ evals/iteration-10/local/
 evals/iteration-10/cases/
 evals/iteration-10/runs/
 evals/iteration-10/results.json
+
+# iteration-11 沿用 iteration-10 的案例，回應與評分只留本機
+evals/iteration-11/local/
+evals/iteration-11/cases/
+evals/iteration-11/runs/
+evals/iteration-11/results.json

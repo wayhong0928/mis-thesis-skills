@@ -27,6 +27,10 @@
 
 [`iteration-10/`](iteration-10/) 用兩篇未發表碩論的三段真實文字，植入 12 個錯（grep 抓得到、抓不到的各 6 個），另放 2 段原文當乾淨對照，比較 `grep-checks.sh`、沒裝 skill、0.5.2 三方。Sonnet 每臂每題 3 次。偵測合計 grep 6/12、沒裝 27/36、0.5.2 29/36；grep 抓得到的那 6 個，grep 全中，0.5.2 是 13/18。依事先寫定的規則，判定是「勝過 grep」與「比沒裝方向一致但不足」：skill 的差距集中在大陸用語，語意層的錯沒裝的模型已經抓得到，模型之外仍要跑 grep。另外發現 skill 內部對「值得注意的是」的規則互相矛盾（grep 清單寫應為空，用語檔寫最多 2 次）。案例、回應與評分只留在維護者本機，別人無法重跑。做法與限制見該資料夾的 SPEC 與 VERDICT。
 
+## iteration-11（2026-12-22，academic-writing-discipline 先跑腳本）
+
+[`iteration-11/`](iteration-11/) 沿用 iteration-10 的 5 段，看 0.5.7 改成先跑檢查腳本之後，字面錯誤有沒有補齊。Sonnet 每題 3 次，和 0.5.6 比。第一輪沒達標：腳本該抓的錯 12/15、抓不到的 15/18，原因都在 `SKILL.md` 的指示。修過之後是 15/15 與 18/18（0.5.6 是 9/15 與 15/18），乾淨段落 0 誤報，每次都有腳本輸出；觸發 51/51。修正是看了失敗才寫的，又用同一批題目重測，數字偏樂觀。做法與限制見該資料夾的 SPEC 與 VERDICT。
+
 ## iteration-5 以前
 
 [`iteration-5/`](iteration-5/) 量的是 0.2.0。iteration-6 發現當時沒裝 SKILL 的一臂很可能讀到了維護者本機的全域設定，那批數字要保守看待，細節見 [`iteration-6/README.md`](iteration-6/README.md)。academic-writing-discipline 在 0.3.0 移除論證鏈檢查，依據的就是 iteration-5 的數字，見 [`iteration-5/README.md`](iteration-5/README.md) 與 [CHANGELOG](../plugins/thesis-toolkit/CHANGELOG.md)。
