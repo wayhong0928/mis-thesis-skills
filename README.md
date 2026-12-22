@@ -10,7 +10,7 @@
 
 [![academic-writing-discipline 的寫作稽核實際輸出。一段第二章草稿跑 grep-checks.sh，因果動詞紀律與主張強度兩項檢查標出「導致」「證實」「最強」所在的行號](assets/writing-audit-example.png)](assets/writing-audit-example.png)
 
-一段虛構的第二章草稿跑 `academic-writing-discipline` 附的 `grep-checks.sh`，這是實際輸出，只標出可疑句與行號，不會自動改稿。
+一段虛構的第二章草稿跑 `academic-writing-discipline` 附的 `grep-checks.sh`，這是 0.5.6 的實際輸出，只標出可疑句與行號，不會自動改稿。
 
 ## 用法
 
@@ -31,6 +31,13 @@
 /plugin marketplace add wayhong0928/mis-thesis-skills
 /plugin install thesis-toolkit@mis-thesis-skills
 ```
+
+`academic-writing-discipline` 會先跑兩支檢查腳本，需要 Python 3.8 以上（實測過 3.10 到 3.12），不用另外裝套件。沒有 Python 也能用，輸出會寫明腳本沒跑，改由模型自己檢查。
+
+- 貼一段文字：跑字面檢查，列出大陸用語、標點、套話與每段第一句。
+- 給檔案路徑（docx、md、txt）：另外比對內文引用和參考文獻清單，並列出正文沒提到的圖表。整章以上的稿子請給檔案。
+
+在 Windows 11 裝有 Git Bash 的環境實跑過，Bash 與 PowerShell 兩種工具都能執行；用 PowerShell 貼文字時會多問一次權限。沒裝 Git Bash 的 Windows 與 macOS 沒有測過。
 
 ### Claude Cowork
 
