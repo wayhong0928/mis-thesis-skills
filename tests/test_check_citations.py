@@ -105,6 +105,8 @@ class Matching(unittest.TestCase):
         self.clean("Adams 提出的 TAM（2001）。王小明所提的模型（2020）。", [ADAMS, WANG], 2)
         self.clean("（β = .37, Adams, 2001）。（α = .88，p < .05，王小明，2020）", [ADAMS, WANG], 2)
         self.clean("（同時參考李大華與王小明，2018）", [LI], 1)
+        self.clean("（高中生，王小明，2020）。王小明調查高中生（2020）。（王小明，2020 年，頁 1520-1535）", [WANG], 3)
+        self.clean("Adams 與 Baker 的信任模型（2001）", ["Adams, B. C., & Baker, D. (2001). T."], 1)
         self.clean("（說明：王小明，2020）。（相關研究可參考 Adams, 2001）", [WANG, ADAMS], 2)
 
     def test_separated_without_semicolon(self):
@@ -138,6 +140,8 @@ class Matching(unittest.TestCase):
         for first in ("某某單位。沒有年份的文件。", "某某單位，無年份之文件", "Some Unit, undated document"):
             r = analyse("李大華等人（2018）。", [first, LI, ADAMS], gap="\n")
             self.assertEqual((r["bad"], len(r["entries"]), r["missing"]), (1, 2, []), first)
+        r = analyse("World Health Organization（2019）", ["某某單位。沒有年份的文件。", "World Health Organization. (2019). T."], gap="\n")
+        self.assertEqual((r["bad"], r["missing"]), (1, []))
 
 
     def test_every_combination(self):
@@ -147,7 +151,7 @@ class Matching(unittest.TestCase):
         authors = [(WANG.replace("2020", "2017"), ["王小明"]), (zh, ["葉和謙與高年豐", "葉和謙等人", "葉和謙、高年豐"]),
                    ("資訊策進會（2017）。某報告。", ["資訊策進會"]), ("Díaz-López, G., Evans, H., & Ford, I. (2017). T.", ["Díaz-López等人", "Díaz-López et al. "]),
                    (baker, ["Baker與Clark", "Baker 與 Clark ", "Baker and Clark ", "Baker及Clark"]), ("van den Berg, K. (2017). T.", ["van den Berg "])]
-        before = ["", "根據", "此結果與", "本研究與", "本研究結果與", "結論與", "結果和", "陳述與", "方法與", "動機、", "學者", "因此，", "本研究採用 TAM，",
+        before = ["", "根據", "此結果與", "本研究與", "本研究結果與", "結論與", "結果和", "陳述與", "方法與", "調查結果與", "實施結果與", "本章結果與", "課程設計與", "信任程度與", "健康行為與", "上述調查結果支持", "動機、", "學者", "因此，", "本研究採用 TAM，",
                   "Adams（2001）的研究與", "採用Adams（2001）的量表、", "Adams (2001) 及"]
         bad = []
         for entry, names in authors:
@@ -163,7 +167,7 @@ class Matching(unittest.TestCase):
 
 class Problems(unittest.TestCase):
     def test_second_author_is_not_a_substitute(self):
-        for body in ("張大同與王小明（2020）指出。", "張大同、陳志強與王小明（2020）指出。", "（張大同與王小明，2020）"):
+        for body in ("張大同與王小明（2020）指出。", "根據張大同與王小明（2020）", "此結果與張大同、王小明（2020）一致", "張大同、陳志強與王小明（2020）指出。", "（張大同與王小明，2020）"):
             r = analyse(body, [WANG])
             self.assertEqual((r["missing"], r["unused"]), ([("張大同", "2020")], ["王小明"]), body)
 
@@ -199,11 +203,11 @@ class Problems(unittest.TestCase):
     def test_not_citations(self):
         r = analyse("資料於 2020 年蒐集（2020 年 3 月）。樣本數（N = 2010）。見圖 3（2020）。民國期間 (1911-1949)。", [ADAMS])
         self.assertEqual((r["cites"], r["odd"]), ([], []))
-        r = analyse("（居民 120 人）。（農民 105 位，漁民 98 位）。（2019 年至 2020 年）。（2019-2020）。（男性，120）", [ADAMS])
+        r = analyse("（居民 120 人）。（農民 105 位，漁民 98 位）。（2019 年至 2020 年）。（2019-2020）。（男性，120）。（高中生，120）。（方案一，120）", [ADAMS])
         self.assertEqual((r["cites"], r["odd"]), ([], []))
 
     def test_unreadable_year_is_listed(self):
-        for body in ("（王小明等人，104）", "（王小明，2017/12）", "（王小明，民國一〇六年）", "（台北市，2020 年）"):
+        for body in ("（王小明等人，104）", "（王小明，2017/12）", "（王小明，民國一〇六年）", "（台北市，2020 年）", "（高雄市，2020 年）", "王小明（106）指出。", "王小明（民國一〇六年）指出。", "王小明（2017/12）指出。", "（王小明，106 年）", "（內政部，109）"):
             r = analyse(body, [WANG])
             self.assertEqual((r["cites"], len(r["odd"])), ([], 1), body)
         self.assertEqual(len(analyse("（王小明，2020。李大華等人，2018）", [WANG, LI])["cites"]), 2)
