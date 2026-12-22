@@ -131,6 +131,22 @@ class Matching(unittest.TestCase):
         self.clean("（陳柏年，2020）。林明月（2019）指出。", ["陳柏年（2020）。某主題。", "林明月（2019）。某主題。"], 2)
         self.clean("IBM Research（2022）。根據世界衛生組織（WHO）的建議。（WHO, 2019）", ["IBM Research. (2022). T.", "世界衛生組織（2019）。某報告。"], 2)
 
+    def test_abbreviation_followed_by_year_is_a_citation(self):
+        """「健康重要（WHO, 2020）」是引用，不能當成縮寫的定義。"""
+        en, zh = "World Health Organization. ({}). A report.", "世界衛生組織（{}）。某報告。"
+        intro = "世界衛生組織（World Health Organization, WHO）推動數位健康。"
+        self.clean(intro + "數位健康重要（WHO, 2020）。", [en.format(2020)], 1)
+        self.clean(intro + "策略重要（WHO, 2020）。", [zh.format(2020)], 1)
+        self.clean("健康重要（WHO, 2019）。世界衛生組織（WHO）提出建議。", [zh.format(2019)], 1)
+        self.clean("健康重要（WHO，2019）。根據世界衛生組織（World Health Organization；WHO）的建議。", [zh.format(2019)], 1)
+        self.clean("健康重要（WHO）。世界衛生組織（WHO）提出建議（WHO, 2019）。", [zh.format(2019)], 1)
+        out = run(f"{intro}WHO 在 2020 年公布策略。各國投入增加（WHO, 2019）。\n\n參考文獻\n\n{en.format(2020)}\n\n{en.format(2019)}")[1]
+        self.assertIn("清單沒有：0 組", out)
+        self.assertEqual(out.count("｜待核對"), 1, out)
+        # 模型名也寫成「中文（英文, 縮寫）」，不能把 TAM 當成某位作者
+        r = analyse("科技接受模型（Technology Acceptance Model, TAM）很常用（TAM, 2001）。Adams（2001）指出。", [ADAMS])
+        self.assertEqual(r["missing"], [("TAM", "2001")])
+
     def test_reference_headings(self):
         for head in ("參考文獻 References", "參 考 文 獻", "主要參考文獻", "Reference List", "引用書目", "中文參考文獻", "陸、參考文獻（中文）"):
             self.assertIn("清單沒有：0 組", run(f"王小明（2020）。\n\n{head}\n\n{WANG}")[1], head)

@@ -178,12 +178,29 @@ def loose_abbreviations(lines):
             for m in re.finditer(r"([A-Z][A-Za-z\-'’&. ]{3,90}?)\s*[,，;；（(\[]\s*([A-Z][A-Z\-]{1,10})\s*[）)\]]", ln.text)}
 
 
-def abbreviations(lines):
-    """文中定義過的縮寫，{縮寫: 全名}，例如 World Health Organization [WHO]、世界衛生組織（WHO）。"""
-    out = {}
+def abbreviations(lines, known=frozenset()):
+    """文中定義過的縮寫，{縮寫: 全名}，例如 World Health Organization [WHO]、世界衛生組織（WHO）。
+
+    「健康重要（WHO, 2020）」是引用，不是定義，所以縮寫後面接年份的不收。同一個縮寫抓到幾個全名時，
+    先用對得上清單作者的那個；「世界衛生組織（World Health Organization, WHO）」也要對得上才收，因為模型名同樣這樣寫。
+    """
+    found = {}
     for ln in lines:
-        for m in re.finditer(rf"((?:{WORD}\s+(?:{PARTICLE}\s+)*)+{WORD}|[{ZH}]{{3,20}})\s*[（(\[]\s*([A-Z][A-Z\-]{{1,10}})\s*(?=[）)\],，])", ln.text):
-            out.setdefault(norm(m.group(2)), m.group(1).strip())
+        for m in re.finditer(rf"((?:{WORD}\s+(?:{PARTICLE}\s+)*)+{WORD}|[{ZH}]{{3,20}})\s*[（(\[]\s*([A-Z][A-Z\-]{{1,10}})\s*(?=[）)\]]|[,，](?!\s*(?:{YEAR}|\d)))", ln.text):
+            found.setdefault(norm(m.group(2)), []).append((m.group(1).strip(), True))
+        for m in re.finditer(rf"([{ZH}]{{3,20}})\s*[（(]\s*([A-Z][A-Za-z\-'’&. ]{{3,90}}?)\s*[,，;；]\s*([A-Z][A-Z\-]{{1,10}})\s*[）)]", ln.text):
+            found.setdefault(norm(m.group(3)), []).extend([(m.group(2).strip(), False), (m.group(1), False)])
+    out = {}
+    for short, names in found.items():
+        for full, _ in names:  # 「根據世界衛生組織（WHO）」會連前面的字一起抓到，改用清單裡的寫法
+            hits = [k for k in known if len(k) > 2 and re.match(f"[{ZH}]", k) and norm(full).endswith(k)]
+            if hits or norm(full) in known:
+                out[short] = max(hits, key=len) if hits else full
+                break
+        else:
+            sure = [full for full, defined in names if defined]
+            if sure:
+                out[short] = sure[0]
     return out
 
 
@@ -556,10 +573,7 @@ def analyse(lines, is_docx=False):
     for e in entries:
         for n in e.names:
             known.setdefault(norm(n), set()).add(e.year)
-    abbr = abbreviations(lines)
-    for a, full in abbr.items():  # 「根據世界衛生組織（WHO）」會連前面的字一起抓到，改用清單裡的寫法
-        hits = [k for k in known if len(k) > 2 and re.match(f"[{ZH}]", k) and norm(full).endswith(k)]
-        abbr[a] = max(hits, key=len) if hits else full
+    abbr = abbreviations(lines, known)
     body = body if is_docx else unfold(body)
     cites, odd = text_citations(body, known, abbr)
     missing, unused, wrong_year = compare(cites, entries, abbr)
