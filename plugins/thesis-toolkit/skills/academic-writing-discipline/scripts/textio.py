@@ -127,20 +127,54 @@ def _docx_lines(raw, name):
         raise ReadError(f"{name} 打不開：{e}") from e
 
 
+ALLOWED = (".md", ".txt", ".docx", ".markdown")
+
+
+def _check_suffix(suffix, path):
+    # 腳本在 SKILL.md 裡預先核准、執行不會詢問，所以 .env、金鑰這類沒有副檔名的檔也不讀
+    if suffix not in ALLOWED:
+        raise ReadError(f"只讀 md、txt、docx，不讀{f' {suffix}' if suffix else '沒有副檔名的檔'}：{path}")
+
+
+def _check_local(target, path):
+    """網路分享與裝置路徑不讀：光是嘗試開啟，Windows 就可能把登入驗證資訊送給對方。"""
+    if str(target).replace("\\", "/").startswith(("//", "/??/")):
+        raise ReadError(f"不讀網路分享或裝置路徑，請把稿件存到本機再給路徑：{path}")
+
+
+def _absolute(path):
+    # Windows 開檔時本來就先消掉「..」；macOS 與 Linux 是先跟著捷徑走，先消掉會讀到別的檔
+    return Path(os.path.abspath(path) if os.name == "nt" else os.path.join(os.getcwd(), path))
+
+
+def _resolve(path):
+    """檢查路徑並跟著捷徑（symlink）走到真正的檔案。每一步先檢查目標再碰檔案，所以不用 Path.resolve()。"""
+    _check_local(path, path)
+    _check_suffix(Path(path).suffix.lower(), path)
+    cur = _absolute(path)
+    for _ in range(40):
+        link = next((q for q in [*reversed(cur.parents), cur] if os.path.islink(q)), None)
+        if link is None:
+            _check_suffix(cur.suffix.lower(), path)
+            return cur
+        target = os.readlink(link)
+        if re.match(r"\\\\[?]\\[A-Za-z]:", target):  # Windows 的絕對路徑捷徑讀出來會帶這個開頭
+            target = target[4:]
+        _check_local(target, path)
+        cur = _absolute(os.path.join(link.parent, target, cur.relative_to(link)))
+    raise ReadError(f"捷徑繞太多層，不讀：{path}")
+
+
 def read_lines(path):
     """讀 md、txt、docx；path 是 - 時從標準輸入讀純文字。"""
     if path == "-":
         return _plain_lines(_decode(sys.stdin.buffer.read(), "標準輸入"))
-    p = Path(path)
-    suffix = p.suffix.lower()
-    # 腳本在 SKILL.md 裡預先核准、執行不會詢問，所以 .env、金鑰這類沒有副檔名的檔也不讀
-    if suffix not in (".md", ".txt", ".docx", ".markdown"):
-        raise ReadError(f"只讀 md、txt、docx，不讀{f' {suffix}' if suffix else '沒有副檔名的檔'}：{path}")
     try:
+        p = _resolve(path)
         raw = p.read_bytes()
     except OSError as e:
         raise ReadError(f"讀不到檔案：{path}（{e.strerror}）") from e
-    return _docx_lines(raw, p.name) if suffix == ".docx" else _plain_lines(_decode(raw, p.name))
+    return _docx_lines(raw, p.name) if p.suffix.lower() == ".docx" else _plain_lines(_decode(raw, p.name))
 
 
 REF_HEAD = re.compile(

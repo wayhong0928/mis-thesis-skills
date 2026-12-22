@@ -43,6 +43,8 @@ Once installed, there are no commands to memorize. Say what you want in Chinese 
 
 Paste a passage to check wording and punctuation, or give a file path (docx, md, txt) to also compare in-text citations with the reference list. Tested on Windows 11 with Git Bash, using both the Bash and PowerShell tools; pasting text through PowerShell asks for permission once more. Windows without Git Bash and macOS are untested.
 
+When you give a file path, the scripts run without asking first. They only read md, txt, and docx files and never change them, but they can read those files outside your working folder too. Be careful with drafts from other people, which could hide instructions telling Claude to read other files. Network share paths (`//host/share`) are refused, so save the draft to your own disk first.
+
 ### Claude Cowork
 
 Customize → Plugins → Add marketplace, enter `wayhong0928/mis-thesis-skills`, then install `thesis-toolkit`.

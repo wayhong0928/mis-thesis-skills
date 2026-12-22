@@ -9,6 +9,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 
 SKILL = Path(__file__).resolve().parent.parent / "plugins/thesis-toolkit/skills/academic-writing-discipline"
 sys.path.insert(0, str(SKILL / "scripts"))
@@ -206,6 +207,66 @@ class InputOutput(unittest.TestCase):
                 f = Path(d) / name
                 f.write_text("SECRET=數據庫,abc", encoding="utf-8")
                 r = run([str(f), *args])
+                self.assertEqual((r.returncode, r.stdout), (2, b""), name)
+
+    def test_network_path(self):
+        """網路分享與裝置路徑在碰到檔案系統之前就擋掉。"""
+        bad = AssertionError("碰到檔案系統了")
+        with mock.patch("os.path.islink", side_effect=bad), mock.patch("os.readlink", side_effect=bad), \
+                mock.patch.object(Path, "read_bytes", side_effect=bad):
+            for path in ("//host/share/a.md", r"\\host\share\a.docx", r"\/host/share/a.md", r"/\host\share\a.txt",
+                         r"\\?\UNC\host\share\a.md", r"\\.\C:\a.md", r"\??\UNC\host\share\a.md"):
+                with self.assertRaisesRegex(textio.ReadError, "網路分享", msg=path):
+                    textio.read_lines(path)
+
+    def test_link_target_checked_before_opening(self):
+        """不能建捷徑的系統也測得到：捷徑指向網路路徑時不開檔。"""
+        with tempfile.TemporaryDirectory() as d:
+            link = Path(os.path.realpath(d)) / "a.md"
+            for target in (r"\\host\share\b.md", r"\\?\UNC\host\share\b.md", "//host/share/b.md"):
+                with mock.patch("os.path.islink", side_effect=lambda q: Path(q) == link), \
+                        mock.patch("os.readlink", return_value=target), \
+                        mock.patch.object(Path, "read_bytes", side_effect=AssertionError("開檔了")):
+                    with self.assertRaisesRegex(textio.ReadError, "網路分享", msg=target):
+                        textio.read_lines(str(link))
+                    with self.assertRaisesRegex(textio.ReadError, "網路分享", msg=f"資料夾 {target}"):
+                        textio.read_lines(str(link / "b.md"))
+
+    @unittest.skipUnless(os.name == "nt", "只有 Windows 的捷徑會帶這個開頭")
+    def test_windows_link_prefix(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(os.path.realpath(d))
+            (d / "b.md").write_text("用戶。", encoding="utf-8")
+            with mock.patch("os.path.islink", side_effect=lambda q: Path(q) == d / "a.md"), \
+                    mock.patch("os.readlink", return_value="\\\\?\\" + str(d / "b.md")):
+                self.assertEqual([x.text for x in textio.read_lines(str(d / "a.md"))], ["用戶。"])
+
+    def test_symlink(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "real").mkdir()
+            (d / "real" / "ch.md").write_text("用戶。", encoding="utf-8")
+            (d / ".env").write_text("SECRET=數據庫", encoding="utf-8")
+            try:
+                os.symlink(d / "real" / "ch.md", d / "ok.md")
+            except OSError:
+                self.skipTest("這台電腦不能建捷徑")
+            os.symlink("real", d / "folder", target_is_directory=True)
+            (d / "real" / "sub").mkdir()
+            (d / "real" / "up.md").write_text("用戶。", encoding="utf-8")
+            (d / "up.md").write_text("別的檔。", encoding="utf-8")
+            os.symlink("real/sub", d / "deep", target_is_directory=True)
+            os.symlink("ok.md", d / "twice.md")
+            os.symlink(".env", d / "env.md")
+            os.symlink("env.md", d / "env2.md")
+            os.symlink("loop.md", d / "loop.md")
+            os.symlink("//host/share/a.md", d / "net.md")
+            for name in ("ok.md", "twice.md", "folder/ch.md"):
+                self.assertEqual([x.text for x in textio.read_lines(str(d / name))], ["用戶。"], name)
+            path = os.path.join(str(d), "deep", "..", "up.md")
+            self.assertEqual([x.text for x in textio.read_lines(path)], [Path(path).read_text(encoding="utf-8")])
+            for name in ("env.md", "env2.md", "loop.md", "net.md"):
+                r = run([str(d / name)])
                 self.assertEqual((r.returncode, r.stdout), (2, b""), name)
 
     def test_docx(self):
