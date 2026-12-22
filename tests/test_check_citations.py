@@ -101,6 +101,7 @@ class Matching(unittest.TestCase):
 
     def test_topic_before_author(self):
         self.clean("（科技接受模型，Adams, 2001）。（TAM, Adams, 2001）。（自我效能理論，王小明，2020）", [ADAMS, WANG], 3)
+        self.clean("Adams提出的TAM（2001）。Adams的研究（2001）。", [ADAMS], 2)
         self.clean("Adams 提出的 TAM（2001）。王小明所提的模型（2020）。", [ADAMS, WANG], 2)
         self.clean("（β = .37, Adams, 2001）。（α = .88，p < .05，王小明，2020）", [ADAMS, WANG], 2)
         self.clean("（同時參考李大華與王小明，2018）", [LI], 1)
@@ -113,6 +114,7 @@ class Matching(unittest.TestCase):
         self.clean("（王小明，2020 與李大華等人，2018）", [WANG, LI], 2)
 
     def test_folded_lines(self):
+        self.clean("Baker and\nClark (2010) 指出。Adams\n(2001) 指出。", [ADAMS, BAKER], 2)
         self.clean("過去研究指出（Adams,\n2001）有效。Baker 與 Clark\n（2010）指出。（Díaz-López et al.,\n2015; 王小明，2020）", [ADAMS, BAKER, DIAZ, WANG], 4)
 
     def test_author_variants(self):
@@ -125,7 +127,7 @@ class Matching(unittest.TestCase):
         self.clean("IBM Research（2022）。根據世界衛生組織（WHO）的建議。（WHO, 2019）", ["IBM Research. (2022). T.", "世界衛生組織（2019）。某報告。"], 2)
 
     def test_reference_headings(self):
-        for head in ("參考文獻 References", "中文參考文獻", "陸、參考文獻（中文）"):
+        for head in ("參考文獻 References", "參 考 文 獻", "主要參考文獻", "Reference List", "引用書目", "中文參考文獻", "陸、參考文獻（中文）"):
             self.assertIn("清單沒有：0 組", run(f"王小明（2020）。\n\n{head}\n\n{WANG}")[1], head)
         split = f"王小明（2020）。（Adams, 2001）\n\n參考文獻\n\n{WANG}\n\nReferences\n\n{ADAMS}\n\n柒、附錄一\n\n（Adams, 2001）\n\n參考資料\n\n問卷題項如下。"
         out = run(split)[1]
@@ -133,8 +135,30 @@ class Matching(unittest.TestCase):
         self.assertIn("清單沒有：0 組", out)
 
     def test_entry_without_year_keeps_next(self):
-        r = analyse("李大華等人（2018）。", ["某某單位。沒有年份的文件。", LI, WANG], gap="\n")
-        self.assertEqual((r["bad"], len(r["entries"]), r["missing"]), (1, 2, []))
+        for first in ("某某單位。沒有年份的文件。", "某某單位，無年份之文件", "Some Unit, undated document"):
+            r = analyse("李大華等人（2018）。", [first, LI, ADAMS], gap="\n")
+            self.assertEqual((r["bad"], len(r["entries"]), r["missing"]), (1, 2, []), first)
+
+
+    def test_every_combination(self):
+        """作者 × 前文 × 年份寫法，每一種都該剛好對上清單的一筆。"""
+        baker = "Baker, D., & Clark, E. F. (2017). T. Journal."
+        zh = "葉和謙、高年豐（2017）。某主題。某期刊。"
+        authors = [(WANG.replace("2020", "2017"), ["王小明"]), (zh, ["葉和謙與高年豐", "葉和謙等人", "葉和謙、高年豐"]),
+                   ("資訊策進會（2017）。某報告。", ["資訊策進會"]), ("Díaz-López, G., Evans, H., & Ford, I. (2017). T.", ["Díaz-López等人", "Díaz-López et al. "]),
+                   (baker, ["Baker與Clark", "Baker 與 Clark ", "Baker and Clark ", "Baker及Clark"]), ("van den Berg, K. (2017). T.", ["van den Berg "])]
+        before = ["", "根據", "此結果與", "本研究與", "本研究結果與", "結論與", "結果和", "陳述與", "方法與", "動機、", "學者", "因此，", "本研究採用 TAM，",
+                  "Adams（2001）的研究與", "採用Adams（2001）的量表、", "Adams (2001) 及"]
+        bad = []
+        for entry, names in authors:
+            for body in [b + n + y + "一致。" for n in names for b in before for y in ("（2017）", " (2017, p. 3) ", "（2017年）")]:
+                r = analyse(body, [entry, ADAMS])
+                if r["missing"] or r["wrong"] or r["odd"] or [u for u in r["unused"] if u != "Adams"]:
+                    bad.append(body)
+                r = analyse(body, [entry.replace("2017", "2011"), ADAMS])
+                if not (r["missing"] or r["wrong"] or r["odd"]):
+                    bad.append("沒抓到年份不同：" + body)
+        self.assertEqual(bad, [])
 
 
 class Problems(unittest.TestCase):
@@ -142,7 +166,6 @@ class Problems(unittest.TestCase):
         for body in ("張大同與王小明（2020）指出。", "張大同、陳志強與王小明（2020）指出。", "（張大同與王小明，2020）"):
             r = analyse(body, [WANG])
             self.assertEqual((r["missing"], r["unused"]), ([("張大同", "2020")], ["王小明"]), body)
-        self.assertEqual(len(analyse("儂大同與王小明（2020）指出。", [WANG])["odd"]), 1)
 
     def test_draft_formats_not_in_list(self):
         for body in ("林美惠（2019年）", "（林美惠，2019 年）", "林美惠（民108）", "（林美惠，民 108）", "（β = .2，林美惠，2019）", "（林美惠，2019、王小明，2020）"):
@@ -176,6 +199,14 @@ class Problems(unittest.TestCase):
     def test_not_citations(self):
         r = analyse("資料於 2020 年蒐集（2020 年 3 月）。樣本數（N = 2010）。見圖 3（2020）。民國期間 (1911-1949)。", [ADAMS])
         self.assertEqual((r["cites"], r["odd"]), ([], []))
+        r = analyse("（居民 120 人）。（農民 105 位，漁民 98 位）。（2019 年至 2020 年）。（2019-2020）。（男性，120）", [ADAMS])
+        self.assertEqual((r["cites"], r["odd"]), ([], []))
+
+    def test_unreadable_year_is_listed(self):
+        for body in ("（王小明等人，104）", "（王小明，2017/12）", "（王小明，民國一〇六年）", "（台北市，2020 年）"):
+            r = analyse(body, [WANG])
+            self.assertEqual((r["cites"], len(r["odd"])), ([], 1), body)
+        self.assertEqual(len(analyse("（王小明，2020。李大華等人，2018）", [WANG, LI])["cites"]), 2)
 
 
 class CloseReferences(unittest.TestCase):

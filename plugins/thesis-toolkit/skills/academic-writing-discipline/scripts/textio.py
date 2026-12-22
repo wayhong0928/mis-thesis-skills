@@ -145,7 +145,7 @@ def read_lines(path):
 
 REF_HEAD = re.compile(
     r"^(?:第?[一二三四五六七八九十壹貳參肆伍陸柒捌玖拾\d]+[章節、.．]?\s*)?"
-    r"(?:(?:中文|英文|外文|西文|中英文)\s*)?(?:參考文獻|參考書目|參考資料|引用文獻|references?|bibliography|works cited)"
+    r"(?:(?:主要|中文|英文|外文|西文|中英文)\s*)?(?:參\s*考\s*文\s*獻|參考書目|參考資料|引用文獻|引用書目|references?(?:\s+list)?|bibliography|works cited)"
     r"(?:\s*[（(/／]?\s*(?:references?|bibliography|參考文獻|中文|英文|外文|西文)(?:部分)?\s*[）)]?)?$", re.I)
 # 清單裡的一筆：年份括號後面緊接句點。內文段落的引用很少這樣寫，用來分辨哪一節真的是清單
 ENTRY_LIKE = re.compile(r"[（(]\s*(?:民國?\s*\d{2,3}|(?:1[5-9]|20)\d\d|n\.d\.|無日期)[^（）()]{0,20}[）)]\s*[.。]")

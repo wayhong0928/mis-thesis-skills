@@ -33,10 +33,11 @@ LEAD = re.compile(r"^\s*(?:例如|如|見|參見|參考|參閱|另見|亦見|詳
 ETAL = r"(?:\s*[,，]?\s*(?:等人|等|et\s+al\.?))"
 AND = r"(?:\s*[、,]?\s*(?:與|和|及|&|and\b)\s*|\s*[、,]\s*)"
 UP = "".join(chr(c) for c in range(0x41, 0x250) if chr(c).isupper()) + "".join(chr(c) for c in range(0x1E00, 0x1F00) if chr(c).isupper())
-WORD = rf"[{UP}][\w'’‘\-‑.]*"
+LAT = "A-Za-z\\d\u00c0-\u024f\u1e00-\u1eff"  # 不用 \\w，它會把後面的中文一起吃進名字
+WORD = rf"[{UP}][{LAT}'’‘\-‑.]*"
 PARTICLE = r"(?:van|von|der|den|de|del|della|di|da|dos|du|la|le|el|al|bin|ibn|ter|ten|of|for|the)"
 RUN = rf"(?:(?:van|von|de|del|der|den|di|da|du|la|le|el|al)\s+)*{WORD}(?:\s+(?:{PARTICLE}\s+)*(?:{WORD}))*"
-RUN_NO_INITIAL = rf"(?:(?:van|von|de|del|della|der|den|di|da|du|la|le|el|al)\s+)*[{UP}][\w'’\-‑]*[a-z][\w'’\-‑]*"
+RUN_NO_INITIAL = rf"(?:(?:van|von|de|del|della|der|den|di|da|du|la|le|el|al)\s+)*[{UP}][{LAT}'’\-‑]*[a-z][{LAT}'’\-‑]*"
 ENG_TAIL = re.compile(rf"(?P<first>{RUN})(?P<rest>(?:{AND}{RUN})*){ETAL}?(?:\s*的)?\s*$")
 ZH_TAIL = re.compile(rf"(?P<run>[{ZH}·]+(?:\s*(?:、|與|和|及)\s*[{ZH}·]+)*?){ETAL}?\s*$")
 ENG_FIND = re.compile(rf"(?P<who>{RUN}(?:{AND}{RUN})*{ETAL}?)\s*[,，]\s*(?P<y>{YEARS})")
@@ -49,7 +50,7 @@ SURNAMES = set("王李張劉陳楊黃趙吳周徐孫馬朱胡郭何高林羅鄭�
 # 開頭的字剛好是姓氏、但其實是一般名詞的，猜作者時不算
 NOT_NAME = re.compile("方[法式面向案程]|程[度序式]|高[度中低齡等級]|金[融額管]|管[理道制]|任[務何教]|張[力貼]|石油|白[皮色]|包[含括]|左右|章節|施[行測政]"
                       "|古[典蹟]|史料|溫[度室]|游泳|田野|毛利|夏季|雷達|康復|辛苦|利[益率用潤]|連[結續鎖]|段落|武器|歐[盟洲]|區[域間隔]|向[度量]|余弦|易用|查[詢核]|官方|季[節度]"
-                      "|樂[觀趣]|勞[動工]|曲線|房[屋價]|齊全|宮廷|桂冠|孔隙|江湖|傅立葉|麻醉|伏特|童年|紀[錄念]|簡[單介稱]|平[均台]|安全")
+                      "|陳[述列設]|樂[觀趣]|勞[動工]|曲線|房[屋價]|齊全|宮廷|桂冠|孔隙|江湖|傅立葉|麻醉|伏特|童年|紀[錄念]|簡[單介稱]|平[均台]|安全")
 COMPOUND = ("歐陽", "司馬", "上官", "諸葛", "司徒", "張簡", "范姜", "夏侯", "皇甫", "東方", "尉遲")
 
 
@@ -72,7 +73,9 @@ def split_years(text):
 
 def plain_year(text):
     """括號裡的年份統一寫法：民109、2019年 換成西元數字，「2020：45」「1989, 320」的頁碼補上 p.。"""
-    text = re.sub(r"民國?\s*(\d{2,3})\s*([a-z]?)(?![A-Za-z\d])", lambda m: f"{int(m.group(1)) + 1911}{m.group(2)}", text)
+    if re.search(rf"{YEAR}\s*年?\s*(?:至|到|-|–|—|~|～)\s*(?:民國\s*)?\d", text):  # 期間，不是引用
+        return text
+    text = re.sub(rf"(?:民國|(?<![{ZH}])民)\s*(\d{{2,3}})\s*([a-z]?)(?=\s*(?:年|$|[;；:：,，、）)]))", lambda m: f"{int(m.group(1)) + 1911}{m.group(2)}", text)
     text = re.sub(rf"([,，]\s*{YEAR})\s*年\s*\d{{1,2}}\s*月(?:\s*\d{{1,2}}\s*日)?(?=\s*(?:$|[;；）)]))", r"\1", text)
     text = re.sub(rf"({YEAR})\s*年(?=\s*(?:$|[;；,，、）)]))", r"\1", text)
     return re.sub(rf"({YEAR})\s*[:：,，]\s*(\d{{1,3}}(?:\s*[-–—]\s*\d+)?)(?=\s*(?:$|[;；）)]))", r"\1, p. \2", text)
@@ -84,8 +87,9 @@ def split_zh(run):
 
 
 def zh_person(name):
-    """像不像中文人名：兩到四個字、第一個字是姓氏，而且不是「方法」這類名詞。"""
-    return bool(re.fullmatch(rf"[{ZH}]{{2,4}}", name)) and not NOT_NAME.match(name) and \
+    """像不像中文人名：兩到四個字、第一個字是姓氏，而且不是「方法」「方法論」這類名詞。"""
+    noun = NOT_NAME.match(name) and (len(name) == 2 or name[-1] in "論學式性化者法型度局會權表率量業品人")
+    return bool(re.fullmatch(rf"[{ZH}]{{2,4}}", name)) and not noun and \
         (name.startswith(COMPOUND) if len(name) == 4 else name[0] in SURNAMES or name.startswith(COMPOUND))
 
 
@@ -110,9 +114,10 @@ def split_entries(lines, is_docx):
             continue
         marked = bool(ENTRY_MARK.match(ln.text))
         indented = bool(re.match(r"\s{2,}|\t|　", ln.text)) and not marked
-        # 上一筆已經有年份，或已經用句點、網址收尾（年份讀不出來的文獻），這一行又有作者和年份，就是新的一筆
+        # 上一筆已經有年份，或不像作者寫到一半折行（年份讀不出來的文獻），這一行又有作者和年份，就是新的一筆
         ended = bool(blocks) and bool(ENTRY_YEAR.search(blocks[-1][1]) or HARD.search(blocks[-1][1])
-                                      or re.search(r"[。.]\s*$|https?://\S+$", blocks[-1][1]))
+                                      or (not re.search(r"(?:[,，、&;；與和及]|\band)\s*$", blocks[-1][1])
+                                          and re.match(rf"[{ZH}]|{RUN},\s*[{UP}]\.", text)))
         starts = bool(ENTRY_YEAR.search(text[:400])) and bool(re.match(rf"[{UP}{ZH}a-z]", text))
         if is_docx or not blocks or marked or (not indented and (prev_blank or (ended and starts))):
             blocks.append([ln.loc, text])
@@ -230,6 +235,14 @@ def parse_segment(seg, known=frozenset()):
     return first_names(first) + ([whole] if whole != first else []), split_years(m.group("y"))
 
 
+def looks_cited(seg, known):
+    """作者後面的年份讀不懂，例如「王小明，104」「王小明，2017/12」「王小明，民國一〇六年」。"""
+    m = re.match(r"\s*([^,，]+)[,，]\s*(?:\d{2,4}\b|民國)", seg)
+    who = re.sub(rf"{ETAL}$", "", LEAD.sub("", m.group(1))) if m else ""
+    first = split_zh(who)[0] if split_zh(who) else ""
+    return bool(first) and (norm(first) in known or zh_person(first))
+
+
 def is_topic(name):
     """引用括號裡，作者前面那個逗號之前的是不是名詞（科技接受模型、TAM、Technology Acceptance Model）。"""
     if re.match(f"[{ZH}]", name):
@@ -267,8 +280,6 @@ def zh_author(before, known):
         for n in (4, 3, 2):
             if len(part) >= n and zh_person(part[-n:]):
                 return [part[-n:]]
-        if start + 1 < len(parts) and len(part) in (2, 3):  # 可能是姓氏表沒有的第一作者，不拿第二作者頂替
-            return None
     return None
 
 
@@ -335,7 +346,7 @@ NEXT_CITE = re.compile(rf"(?<=[\da-z.])\s*(?:[,，、]|與|和|及|&|and\b)\s*(?
 
 def segments(inner):
     """一個括號拆成一篇一篇。"""
-    for seg in re.split(rf"[;；](?!\s*{SECOND_HAND})", inner):
+    for seg in re.split(rf"(?:[;；]|(?<=\d)。)(?!\s*{SECOND_HAND})", inner):
         pos = 0
         for m in NEXT_CITE.finditer(seg) if not re.search(SECOND_HAND, seg, re.I) else ():
             if re.search(YEAR, seg[pos:m.start()]):
@@ -351,7 +362,8 @@ def unfold(lines):
         prev = out[-1].text if out else ""
         cut_open = re.search(r"[（(][^（）()]{0,200}$", prev) and re.match(r"[^（(]{0,200}[）)]", ln.text)
         cut_before = prev.strip() and re.match(rf"\s*[（(]\s*{YEAR}", ln.text)
-        if out and ln.text.strip() and not MD_HEAD.match(ln.text) and (cut_open or cut_before):
+        cut_name = re.search(r"(?:\band|&|[與和及、])\s*$", prev) or prev.strip() and re.match(r"\s*(?:and\b|&|[與和及]\s*[A-Z])", ln.text)
+        if out and ln.text.strip() and not MD_HEAD.match(ln.text) and (cut_open or cut_before or cut_name):
             gap = "" if re.search(rf"[{ZH}，、（(]$", prev.rstrip()) else " "
             out[-1] = Line(out[-1].loc, prev.rstrip() + gap + ln.text.lstrip(), out[-1].body)
         else:
@@ -368,7 +380,7 @@ def text_citations(lines, known, abbr=()):
         for start, end, raw in parens(text):
             inner = plain_year(raw)
             around = text[max(0, start - 30):end].strip()[:130]
-            if not re.search(YEAR, inner) and not HARD.search(inner):
+            if not re.search(rf"{YEAR}|[,，]\s*(?:\d{{2,3}}\s*(?:$|[;；])|民國)", inner) and not HARD.search(inner):
                 continue
             names = None
             for k, seg in enumerate(segments(inner)):
@@ -387,8 +399,10 @@ def text_citations(lines, known, abbr=()):
                         odd.append((ln.loc, around))
                     continue
                 got = parse_segment(seg, known)
-                if got and re.search(r"年\s*\d+\s*月", raw) and not any(norm(n) in known for n in got[0]):
-                    got = False  # 「（資料蒐集，2020 年 3 月）」是日期，還是漏列的新聞稿，要人看
+                if got and re.search(r"\d\s*年", raw) and not zh_person(got[0][0]) and not any(norm(n) in known for n in got[0]):
+                    got = False  # 「（台北市，2020 年）」是地點日期，還是漏列的機構，要人看
+                if got is None and looks_cited(seg, known):
+                    got = False
                 found = [got] if got else find_in_segment(seg)
                 if got is False and not found:
                     odd.append((ln.loc, seg.strip()[:80]))
