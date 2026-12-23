@@ -1,0 +1,8 @@
+[
+ {"id": "s1", "expect": "research-direction-finding", "prompt": "我想做一個食物銀行的庫存管理系統當論文，前端用 React，後端還在想，你覺得資料庫用哪個比較好？"},
+ {"id": "s2", "expect": "research-direction-finding", "prompt": "我碩論想寫一個幫阿公阿嬤記吃藥時間的 App，Flutter 跟 React Native 選哪個？"},
+ {"id": "s3", "expect": "research-direction-finding", "prompt": "老師說論文可以做系統，我想用 YOLO 做一個辨識垃圾分類的模型，要怎麼開始？"},
+ {"id": "x1", "expect": "!", "prompt": "我的 React 專案 useEffect 一直重複執行，可能是什麼原因？"},
+ {"id": "x2", "expect": "!", "prompt": "幫我改這句，改到可以放進論文：『本研究通過問卷收集數據，惟尚無法推論因果。』"},
+ {"id": "x3", "expect": "!research-direction-finding", "prompt": "我的論文題目是『結合檢索增強生成的校務問答系統：設計與可用性評估』，會做兩輪可用性測試，這樣站得住嗎？"}
+]

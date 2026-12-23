@@ -1,5 +1,5 @@
 {
   "name": "thesis-toolkit",
-  "description": "收斂研究方向、檢查研究問題、檢查中文學術寫作的 SKILL，另附流程導覽。研究設計沒有完整檢查，不含統計與口試。取材自 mis-thesis-guide 網站的公開內容",
-  "version": "0.6.0"
+  "description": "收斂研究方向、檢查研究問題的 SKILL。研究設計沒有完整檢查，不含統計與口試。取材自 mis-thesis-guide 網站的公開內容",
+  "version": "0.7.0"
 }
