@@ -1,0 +1,92 @@
+[
+ {
+  "stage": "direction",
+  "sid": "n02",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "direction",
+  "sid": "n03",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "direction",
+  "sid": "n05",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "direction",
+  "sid": "n01",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "direction",
+  "sid": "n04",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "question",
+  "sid": "n01",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "question",
+  "sid": "n05",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "question",
+  "sid": "n02",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "question",
+  "sid": "n03",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "question",
+  "sid": "n04",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "writing",
+  "sid": "n04",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "writing",
+  "sid": "n05",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "writing",
+  "sid": "n01",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "writing",
+  "sid": "n03",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "writing",
+  "sid": "n02",
+  "left": "generic",
+  "right": "tool"
+ }
+]

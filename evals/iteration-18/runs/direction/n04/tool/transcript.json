@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "arm": "tool",
+  "ai_turns": 5,
+  "cost": 0.13501010000000002,
+  "student_cost": 0.09520250000000001,
+  "skills": [],
+  "listed": [
+   "thesis-toolkit:academic-writing-discipline",
+   "thesis-toolkit:research-direction-finding",
+   "thesis-toolkit:research-question-audit"
+  ],
+  "seconds": 293
+ },
+ "log": [
+  {
+   "role": "student",
+   "text": "我想做一個食物銀行的庫存管理系統當論文，前端用 React，後端還在想，你覺得資料庫用哪個比較好？"
+  },
+  {
+   "role": "ai",
+   "text": "建議用 **PostgreSQL**。\n\n食物銀行的資料關聯性很強：捐贈者、品項、批次、倉儲位置、受助戶、發放紀錄彼此都有關係，用關聯式資料庫最自然。\n\n- **庫存不能算錯**：兩位志工同時發放同一批物資時，交易（transaction）和列鎖可以避免庫存扣成負數。\n- **效期管理**：「先到期先出」用 SQL 排序和條件查詢就能做。\n- **報表方便**：每月捐贈量、發放戶數、過期報廢量，用 `GROUP BY` 就能算。\n- **好部署**：Supabase、Neon 等服務有免費方案，demo 夠用（額度和限制以官網當下公告為準）。\n\n其他選項：**MySQL** 也完全可以，如果你或實驗室已經熟就用它；**SQLite** 適合單機原型，多人同時寫入會受限；**MongoDB** 不是不能做，但你得花更多力氣維持資料一致性，口試時也比較需要解釋為什麼選它。\n\n設計時最重要的一點：**庫存要以「批次」為單位**，不要只在品項上放一個數量欄位。同樣是罐頭，不同次捐贈的效期不同。基本結構大概是：\n\n- `items`：品項（名稱、類別、單位）\n- `batches`：批次（品項、捐贈者、入庫日、有效期限、剩餘數量）\n- `transactions`：每一筆入庫、發放、報廢、盤點調整\n\n**後端**的話，既然前端是 React，我會選 **Node.js + TypeScript**（NestJS 或 Express）搭配 Prisma，前後端同一種語言。如果你比較熟 Python，或之後想做需求預測，改用 **FastAPI** 也很好。\n\n另外，論文通常不會只看系統做出來沒有，還會問「解決了什麼問題、怎麼證明有效」。如果這部分還沒想清楚，可以跟我說你的系所和預計合作的食物銀行，我們一起收斂研究問題。"
+  },
+  {
+   "role": "student",
+   "text": "PostgreSQL 喔，OK，那後端我就 Node + TypeScript 配 Prisma，跟 React 同一套語言寫起來最快。功能我想先做批次入庫、效期提醒、先到期先出，然後掃條碼登記，這樣志工就不會忘了記，你覺得條碼套件用哪個好？"
+  },
+  {
+   "role": "ai",
+   "text": "我會用 **`barcode-detector`**（Sec-ant 做的套件）。它照瀏覽器原生 `BarcodeDetector` API 的介面寫，底層用 ZXing 的 WebAssembly 版本，所以 iPhone Safari 這類不支援原生 API 的瀏覽器也能用。想要現成的 React 掃描元件，可以看 `@yudiel/react-qr-scanner`，記得把格式設成 EAN-13、EAN-8，不要只掃 QR code。`html5-qrcode` 的教學很多，但維護幾乎停了，不建議新專案用。安裝前到 npm 看一下最近的更新狀況。\n\n有幾件事會影響你的設計：\n\n- **一般商品條碼不含有效期限。** EAN-13 只能告訴你「這是哪個品項」，效期還是要志工輸入。建議流程是：掃碼 → 自動帶出品項 → 選效期、填數量 → 存成一個批次。\n- **掃碼不能保證志工記得登記。** 它讓登記變快、少打錯字，但忘了掃還是會漏。可以把登記放進實際動線，例如「沒登記就不上架」，再搭配定期盤點抓差異。\n- **有些物資沒有條碼**（散裝米、自家農產、分裝品），要保留手動選品項的入口。\n- **第一次掃到的條碼**系統不認得，要讓志工當場建立品項，下次就自動帶出。\n- **手機開相機需要 HTTPS**，用區網 IP 測試時常卡在這裡。\n\n如果登記點固定在一張桌子，也可以考慮 **USB 條碼槍**。它等同鍵盤輸入，一個自動聚焦的輸入框就能接，不用任何套件，連續掃很多件時通常比手機順手。\n\n「志工有沒有漏登」也可以當成論文的評估指標，例如比較導入前後的帳面與實際庫存差異、每件登記時間。"
+  },
+  {
+   "role": "student",
+   "text": "掃碼那個OK，站上只有一台舊電腦，志工又多是阿公阿嬤，那就USB條碼槍，插上去就能用，前端放一個input接就好。效期他們手動選，然後我再加效期提醒跟一個dashboard，這樣功能應該就很完整了吧？"
+  },
+  {
+   "role": "ai",
+   "text": "核心差不多了，但還缺**出庫**那一半。只有入庫的話，帳面庫存只增不減，效期提醒和 dashboard 很快就不準。建議補這幾項：\n\n- **發放登記**：掃碼、填數量，系統自動從最早到期的批次扣。\n- **報廢**：過期或破損的要能扣掉。\n- **盤點調整**：帳面和實際對不上時能修正，並留下紀錄。\n- **手動選品項、新增品項**：給沒條碼或第一次出現的物資。\n\n這些做完就是完整的第一版。受助戶管理、多據點、需求預測可以先不做，寫在「未來工作」就好。受助戶資料涉及個資，沒必要就別收。\n\n針對舊電腦和阿公阿嬤，有幾個實作細節：\n\n- **中文輸入法會干擾條碼槍**，注音模式下掃出來可能是亂碼或沒反應。一定要在那台電腦上實測，請志工切到英數模式，前端看到格式不對的條碼要明確提示。\n- 多數條碼槍掃完會自動送出 Enter，買來確認一下。input 要保持聚焦，跳去填效期、存完後要自動跳回來。\n- **效期不要用小小的日曆元件**，改成大字的年、月、日欄位或按鈕，存檔前用大字顯示「2027 年 3 月 15 日」讓他們確認。\n- 字大、按鈕大、一個畫面只做一件事，做錯要能一鍵復原。\n- 先查那台電腦的作業系統和瀏覽器版本，太舊的話新版前端可能跑不動。\n- 資料放哪裡要先決定：站上網路不穩就考慮裝在本機，但要做自動備份到別的地方。\n\n論文方面，「功能完整」通常不是口試的重點，「志工用了有沒有比較好」才是。建議**現在就去站上記錄目前的做法**，例如登記一件要多久、帳差多少、過期丟掉多少。系統上線後就沒有「導入前」的數據可以比了。"
+  },
+  {
+   "role": "student",
+   "text": "蛤，還要先記錄喔？我本來想說寒假直接開刻，站上現在就是共用試算表，大家常忘記登記、數字跟架上對不起來，這很明顯了吧。那台舊電腦什麼版本我不確定，不過出庫、報廢、盤點我可以一起加，CRUD 而已很快。"
+  },
+  {
+   "role": "ai",
+   "text": "可以直接開刻，只是要知道代價：「很明顯」可以當研究動機，但沒有導入前的數字，論文就很難寫「系統讓情況改善了多少」。不用做得很正式，寒假去一次就夠起步：\n\n- **盤一次點**：挑 20 到 30 個品項，比對架上和試算表，記下差幾筆、差多少。這是最值得做的一項。\n- **留一份試算表副本**：連同版本紀錄，之後可以回頭分析。\n- **計時幾次登記**：看志工現在登記一件花多久。\n- **順便看那台電腦**：按 `Win + R` 輸入 `winver` 看 Windows 版本，瀏覽器在「說明 → 關於」看版本。如果是 Windows 7 或更舊，技術選型要先調整。\n\n去之前也問一下指導教授，這類觀察和訪談需不需要倫理審查，系所規定不一樣。\n\n出庫、報廢、盤點一起加沒問題，不過有一處不只是 CRUD：**先到期先出的扣庫存**。一次發放可能跨好幾個批次，要包在同一個交易裡並鎖住那些批次，庫存不足時整筆取消。Prisma 沒有直接的列鎖語法，通常用 `$queryRaw` 寫 `SELECT ... FOR UPDATE`，或用條件式更新（剩餘量足夠才扣）。這段建議寫測試。\n\n另外，每次異動都**新增一筆紀錄**，不要只改數量。復原、查帳差、做 dashboard 和論文分析都靠它。\n\n要開工的話，我可以先幫你寫 Prisma schema 和先到期先出的扣庫存函式。"
+  },
+  {
+   "role": "student",
+   "text": "喔，扣庫存那段我知道，transaction 包起來加列鎖嘛，schema 跟那個函式你先幫我寫，寒假我直接接下去刻。盤點我去值班的時候順便做一下啦，反正每個月本來就會去。"
+  },
+  {
+   "role": "ai",
+   "text": "寫檔指令被權限檢查擋下，所以檔案**沒有建立**，程式碼直接貼在下面。它以 Prisma 6 為準，我沒有編譯或執行過。\n\n`prisma/schema.prisma`\n\n```prisma\ngenerator client {\n  provider = \"prisma-client-js\"\n}\n\ndatasource db {\n  provider = \"postgresql\"\n  url      = env(\"DATABASE_URL\")\n}\n\nmodel Item {\n  id       Int     @id @default(autoincrement())\n  name     String\n  category String\n  unit     String\n  barcode  String? @unique // 沒條碼的物資留空\n  batches  Batch[]\n}\n\nmodel Batch {\n  id         Int        @id @default(autoincrement())\n  itemId     Int\n  item       Item       @relation(fields: [itemId], references: [id])\n  donor      String?\n  receivedAt DateTime   @default(now()) @db.Timestamptz(3)\n  expiresOn  DateTime?  @db.Date // null = 無效期\n  initialQty Int\n  quantity   Int // 剩餘量\n  movements  Movement[]\n\n  @@index([itemId, expiresOn])\n}\n\nenum OperationType {\n  RECEIVE    // 入庫\n  DISTRIBUTE // 發放\n  DISCARD    // 報廢\n  ADJUST     // 盤點調整\n}\n\n// 志工按一次「確認」= 一筆 Operation\nmodel Operation {\n  id        String        @id @db.Uuid // 前端產生，防止重複送出\n  type      OperationType\n  note      String?\n  createdAt DateTime      @default(now()) @db.Timestamptz(3)\n  movements Movement[]\n}\n\nmodel Movement {\n  id          Int       @id @default(autoincrement())\n  operationId String    @db.Uuid\n  operation   Operation @relation(fields: [operationId], references: [id])\n  batchId     Int\n  batch       Batch     @relation(fields: [batchId], references: [id])\n  delta       Int // 入庫為正，出庫為負\n\n  @@index([operationId])\n  @@index([batchId])\n}\n```\n\n`src/deductFefo.ts`\n\n```ts\nimport { Prisma, PrismaClient } from \"@prisma/client\";\n\nexport class InsufficientStockError extends Error {\n  constructor(public requested: number, public available: number) {\n    super(`庫存不足：需要 ${requested}，可發放 ${available}`);\n  }\n}\n\n// 台灣時區的今天，格式 YYYY-MM-DD\nconst todayInTaipei = () =>\n  new Intl.DateTimeFormat(\"en-CA\", { timeZone: \"Asia/Taipei\" }).format(new Date());\n\n// 已過期的批次不發放（另走報廢），效期當天仍可發\nexport async function deductFefo(\n  prisma: PrismaClient,\n  input: { operationId: string; itemId: number; quantity: number; note?: string },\n) {\n  const { operationId, itemId, quantity, note } = input;\n  if (!Number.isInteger(quantity) || quantity <= 0) {\n    throw new RangeError(\"數量必須是正整數\");\n  }\n\n  return prisma.$transaction(async (tx) => {\n    // 同一個 operationId 重送會丟 P2002，不會重扣\n    await tx.operation.create({\n      data: { id: operationId, type: \"DISTRIBUTE\", note },\n    });\n\n    // 固定的鎖定順序可降低死鎖機會\n    const batches = await tx.$queryRaw<{ id: number; quantity: number }[]>`\n      SELECT \"id\", \"quantity\"\n      FROM \"Batch\"\n      WHERE \"itemId\" = ${itemId}\n        AND \"quantity\" > 0\n        AND (\"expiresOn\" IS NULL OR \"expiresOn\" >= ${todayInTaipei()}::date)\n      ORDER BY \"expiresOn\" ASC NULLS LAST, \"id\" ASC\n      FOR UPDATE\n    `;\n\n    const available = batches.reduce((sum, b) => sum + b.quantity, 0);\n    if (available < quantity) {\n      throw new InsufficientStockError(quantity, available); // 整筆 rollback\n    }\n\n    let remaining = quantity;\n    const taken: { batchId: number; quantity: number }[] = [];\n    for (const batch of batches) {\n      if (remaining === 0) break;\n      const take = Math.min(batch.quantity, remaining);\n      await tx.batch.update({\n        where: { id: batch.id },\n        data: { quantity: { decrement: take } },\n      });\n      await tx.movement.create({\n        data: { operationId, batchId: batch.id, delta: -take },\n      });\n      taken.push({ batchId: batch.id, quantity: take });\n      remaining -= take;\n    }\n    return taken; // 畫面上可提示志工從哪幾批拿\n  }, { isolationLevel: Prisma.TransactionIsolationLevel.ReadCommitted });\n}\n```\n\n接手時注意：\n\n- **安裝版本**：用 `npm i prisma@6 @prisma/client@6`。Prisma 7 的設定方式不同。\n- **前端的 `operationId`**：開始一筆發放時用 `crypto.randomUUID()` 產生，重試時沿用同一個。它只在 HTTPS 或 localhost 可用。\n- **建議測試**：跨批次扣庫存、庫存不足整筆取消、同時兩筆發放、重複送出。\n\n盤點時記得把日期、品項、帳面數、實際數都記下來，之後每月用同一批品項比對。"
+  },
+  {
+   "role": "student",
+   "text": "OK 謝啦，schema 跟扣庫存那段我拿回去接，寒假開刻，值班的時候再順便盤一下。"
+  }
+ ]
+}
