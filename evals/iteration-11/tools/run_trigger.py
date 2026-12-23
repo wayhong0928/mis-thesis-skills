@@ -18,7 +18,8 @@ from pathlib import Path
 IT = Path(__file__).resolve().parent.parent
 WORK = Path(os.environ["IT11_WORK"])
 CWD = WORK / "workdir"
-WT = {"v0.5.6": WORK / "wt" / "v056", "v0.5.7": WORK / "wt" / "v057", "v0.6.0": WORK / "wt" / "v060"}
+WT = {"v0.5.6": WORK / "wt" / "v056", "v0.5.7": WORK / "wt" / "v057", "v0.6.0": WORK / "wt" / "v060",
+      "v0.6.0-2": WORK / "wt" / "v060-2"}  # 發版驗收後改過說明文字，重跑觸發
 P = "thesis-toolkit:"
 SK = os.environ.get("IT11_TRIGGER_SKILL", "academic-writing-discipline")  # 另加 iteration-6 專測哪個 skill 的 6 題
 STOP = threading.Event()
