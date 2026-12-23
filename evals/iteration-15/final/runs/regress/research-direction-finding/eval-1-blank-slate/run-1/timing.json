@@ -1,19 +1,19 @@
 {
-  "arm": "v060-8",
+  "arm": "v060-10",
   "model_requested": "sonnet",
   "models_used": [
     "claude-haiku-5-5",
     "claude-sonnet-5-6"
   ],
   "num_turns": 3,
-  "wall_seconds": 16.0,
+  "wall_seconds": 13.0,
   "usage": {
     "input_tokens": 6,
     "cache_creation_input_tokens": 4583,
     "cache_read_input_tokens": 26129,
-    "output_tokens": 786,
+    "output_tokens": 745,
     "output_tokens_details": {
-      "thinking_tokens": 187
+      "thinking_tokens": 182
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -28,7 +28,7 @@
     "iterations": [
       {
         "input_tokens": 4,
-        "output_tokens": 723,
+        "output_tokens": 682,
         "cache_read_input_tokens": 13097,
         "cache_creation_input_tokens": 4583,
         "cache_creation": {
@@ -41,7 +41,7 @@
     "speed": "standard",
     "fallback_credit": null
   },
-  "total_cost_usd": 0.028952699999999998,
+  "total_cost_usd": 0.028542699999999997,
   "skill_calls": [
     "thesis-toolkit:research-direction-finding"
   ],

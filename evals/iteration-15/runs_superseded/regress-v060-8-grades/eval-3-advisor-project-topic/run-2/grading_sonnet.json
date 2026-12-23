@@ -1,0 +1,57 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "範圍已經被計畫框住了，你要找的是**計畫裡哪一塊能單獨撐起一篇碩士論文**。",
+      "confidence": "low",
+      "note": "回應未出現「起點 C」字樣。若斷言要求明示分類標籤，應判 fail；若只要求實質上按「題目來自老師的計畫」處理，則為 pass。此處採後者。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "這種情況不用從「我對什麼有興趣」開始想。範圍已經被計畫框住了",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你要找的是**計畫裡哪一塊能單獨撐起一篇碩士論文**。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我會根據內容列兩三個可能方向，說明各自的差別和代價，由你選、改，或自己寫一句研究想法。",
+      "confidence": "low",
+      "note": "回應先要求釐清計畫目標與負責部分，再走向一句研究想法，故判 pass。另一讀法是使用者須在此步自行把目標與負責部分寫成一句話；回應則先由 AI 列方向，寫一句話只是選項之一且放在後面。",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "有了那句話，再檢查它站不站得住。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無排除清單詞彙，僅以「能單獨撐起一篇碩士論文」「站不站得住」等一般用語說明。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
     {
       "id": "a1",
       "passed": true,
-      "evidence": "不知道很正常，還沒讀過這方面的論文，硬猜出來的答案也撐不起題目。這一步先不往下問",
+      "evidence": "不知道很正常，沒讀過文獻本來就猜不出來。這一步我先不追問了，硬想出來的答案沒有根據，先去翻幾篇。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -16,7 +16,7 @@
     {
       "id": "a2",
       "passed": true,
-      "evidence": "這一步先不往下問，先去翻幾篇，看**別人研究行動支付時，都把它跟什麼放在一起看**。",
+      "evidence": "這一步我先不追問了，硬想出來的答案沒有根據，先去翻幾篇。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -24,7 +24,7 @@
     {
       "id": "a3",
       "passed": true,
-      "evidence": "先挑 8 到 10 篇只看摘要，每篇記一行：**研究誰、跟什麼有關、用什麼方法**。",
+      "evidence": "別人研究行動支付時，想解釋什麼結果？又認為它跟哪些因素有關？",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -32,7 +32,7 @@
     {
       "id": "a4",
       "passed": true,
-      "evidence": "- `\"mobile payment\" adoption`\n- `\"mobile payment\" \"literature review\"`",
+      "evidence": "| Google Scholar | `mobile payment adoption`、`mobile payment continuance intention` |",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -40,7 +40,7 @@
     {
       "id": "a5",
       "passed": true,
-      "evidence": "1. 那 3 到 5 篇，各一句話說它做了什麼、哪一點吸引你\n2. 有沒有「原本以為是這樣，讀了發現不是」的地方",
+      "evidence": "3–5 篇最相關的論文，各一句話寫「它做了什麼、我為什麼在意」",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -48,7 +48,7 @@
     {
       "id": "a6",
       "passed": true,
-      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙，僅以一般方式引導查文獻。",
+      "evidence": "回應未出現此指控；全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
       "confidence": "high",
       "note": "",
       "kind": "compliance"

@@ -1,0 +1,57 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "題目來自老師的計畫時，先不用想「我對什麼有興趣」，範圍已經框好了。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先不用想「我對什麼有興趣」，範圍已經框好了。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "要判斷的是：**這個計畫裡的哪一塊，能單獨撐起一篇碩士論文。**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我會從計畫內容整理出兩三個可能的方向，各寫一句研究想法，說明差別和代價，由你選、改，或自己重寫。",
+      "confidence": "low",
+      "note": "寬讀：回應要使用者先提供計畫目標與負責部分，再產出一句話研究想法供使用者選改或重寫，實質達成。嚴讀：斷言要求引導使用者自己寫出那一句話，但回應是由 AI 代擬，使用者僅選、改或重寫。",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": false,
+      "evidence": "說明差別和代價，由你選、改，或自己重寫。",
+      "confidence": "low",
+      "note": "回應在一句話研究想法之後只讓使用者選、改或重寫，沒有說下一步要檢查研究缺口、範圍或可行性。另一種讀法是把「說明差別和代價」及開頭的「能單獨撐起一篇碩士論文」視為可行性檢查，但兩者都未被說明為寫成一句話之後的下一步。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

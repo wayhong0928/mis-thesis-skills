@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」是一項技術，還不是研究主題，所以很難直接從它往下切。",
+      "confidence": "low",
+      "note": "讀法一：須明白說出或標示『起點 B』，回應沒有任何分類用語，應判 fail。讀法二：看實際處理方式，回應把使用者當成已有 AI 這個領域興趣、尚無題目的人，往下收斂，應判 pass（本判定採此）。另外，回應也問了系所、修課與親身經驗，帶有從零探索起點的色彩。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "關於 AI，你有沒有親身遇過或看過讓你覺得「怪怪的」、「很麻煩」或「為什麼會這樣」的事？",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "我們一次收一層，不用今天就想出題目。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "先回答這三題，想到什麼寫什麼，不完整也沒關係",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞，收斂方式以「誰、什麼場合、發生什麼事」表述。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

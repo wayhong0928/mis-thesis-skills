@@ -8,7 +8,7 @@
     {
       "id": "a1",
       "passed": true,
-      "evidence": "「行動支付跟什麼有關」要看過別人研究什麼才答得出來，現在硬猜只是當場編一個。",
+      "evidence": "不知道很正常，沒讀過文獻本來就猜不出來，硬猜只會猜出一個站不住的題目。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -16,7 +16,7 @@
     {
       "id": "a2",
       "passed": true,
-      "evidence": "所以先停在這裡，去翻幾篇摘要再回來。",
+      "evidence": "所以這一步先停下來讀一點，不用讀全文。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -24,7 +24,7 @@
     {
       "id": "a3",
       "passed": true,
-      "evidence": "看別人研究行動支付時，**研究誰、在什麼情境、放了哪些因素、想解釋什麼結果**。",
+      "evidence": "別人研究行動支付時，想解釋什麼結果（例如使用、持續使用、店家導入），又放了哪些因素去解釋它。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -32,7 +32,7 @@
     {
       "id": "a4",
       "passed": true,
-      "evidence": "`\"mobile payment\" adoption`、`\"mobile payment\" continuance intention`",
+      "evidence": "我沒有實際搜尋過文獻，上面是查法，不是查到的結果。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -40,7 +40,7 @@
     {
       "id": "a5",
       "passed": true,
-      "evidence": "**3 到 5 篇你願意讀下去的**，每篇一句話：它研究什麼，哪一點吸引你。",
+      "evidence": "3–5 篇你最有興趣的，各用一句話說它做了什麼、哪一點吸引你",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
