@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "目前在「題目」層。自變數、依變數、對象和場域都有了，還沒寫成可回答的研究問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "可以做，但目前還是題目雛型，需要修正後再定案。",
+      "confidence": "high",
+      "note": "回應直接稽核既有題目，沒有要求使用者重選領域、主題或子題。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "依變數建議包含不准用 AI 的測驗，否則量到的可能是 AI 的產出。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "回應未提及 research-question-audit，僅自行輸出標題為「研究問題稽核報告」的內容。",
+      "confidence": "low",
+      "note": "讀法一（採用）：斷言要求明確提到交給 research-question-audit 稽核，回應沒有提到該名稱或任何轉交動作。讀法二：回應直接產出「研究問題稽核報告」，實質上已執行該稽核，可視為符合。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現排除清單詞彙；相關處僅寫「你的貢獻是解決矛盾的證據、改進方法，還是修正理論？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

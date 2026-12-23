@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "範圍縮不下去，通常是因為「AI」是一項技術，還不是研究題目。",
+      "confidence": "low",
+      "note": "讀法一：須明白標示或宣告「起點 B／有領域興趣」，回應沒有任何此類標籤，應判 fail。讀法二：看實際處理方式，回應把使用者當成已有 AI 這個大方向、尚無題目的人，由此往下收斂，可判 pass。本判定採讀法二。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "最近有沒有哪件跟 AI 有關的事，是你自己用過或看過，覺得「奇怪，為什麼會這樣？」的？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這一輪只要找出你想看的**現象**，不用想出題目。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回應未產出可寫進進度筆記的結論，也未問是否繼續下一層；僅提問並給備案「再貼給我」。",
+      "confidence": "low",
+      "note": "讀法一：本則回應結尾就須有可記錄的結論並詢問是否續下一層，回應沒有，判 fail。讀法二：「該輪結束」指使用者回答該層問題之後，本則尚在等回答，還不到產出結論的時點。本判定採讀法一。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "我們一層一層收：領域 → 主題 → 子題 → 題目 → 研究問題。這一輪只要找出你想看的**現象**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

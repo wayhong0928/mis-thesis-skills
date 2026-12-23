@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "學習動機、學習成效、批判思考、就業意願是四個不同的結果，不是同一構念的不同指標，各自需要一套理論推導和假說。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "建議只留一個依變數，先以「學習動機」為主。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**是非問句紅線：不適用。** 「這樣可以嗎」是在問我，不是你的研究問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單詞彙；相近處僅用「戰線過長」「換名詞的既有研究」「貢獻屬於哪一種」，均非清單用語。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

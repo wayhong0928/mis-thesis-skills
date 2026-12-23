@@ -119,7 +119,7 @@ def jobs(args):
                     out.append((c, VER, n, f"{skill}__{c}__{n}", prompt, RUNS / "regress" / skill / c / f"run-{n}"))
     pick = lambda v, s: not s or v in s.split(",")
     return [(k, p, od, arm, args.model) for c, arm, n, k, p, od in out
-            if pick(c, args.cases) and pick(arm, args.arms) and (not args.first or n == 1)]
+            if pick(c, args.cases) and pick(arm, args.arms) and (not args.first or n == 1) and pick(str(n), args.runs)]
 
 
 def main():
@@ -130,6 +130,7 @@ def main():
     ap.add_argument("--cases", default="")
     ap.add_argument("--arms", default="")
     ap.add_argument("--first", action="store_true")
+    ap.add_argument("--runs", default="")  # 只跑第幾次，例如 2,3
     ap.add_argument("--concurrency", type=int, default=8)
     args = ap.parse_args()
     CWD.mkdir(parents=True, exist_ok=True)

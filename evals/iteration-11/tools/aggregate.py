@@ -11,7 +11,7 @@ from pathlib import Path
 IT = Path(__file__).resolve().parent.parent
 RUNS = IT / "runs" / "academic-writing-discipline"
 CASES = IT.parent / "iteration-10" / "cases" / "academic-writing-discipline"
-ARMS = ["v0.5.6", "v0.5.7", "v0.5.7-2", "v0.5.7-3", "v0.5.7-4", "v0.5.7-5", "v0.6.0"]
+ARMS = ["v0.5.6", "v0.5.7", "v0.5.7-2", "v0.5.7-3", "v0.5.7-4", "v0.5.7-5", "v0.6.0", "v0.6.0-3"]
 NOT_SCORED = {("p2-discussion-planted", "d2")}  # 「值得注意的是」：0.5.4 起全篇 2 次以內可用
 
 

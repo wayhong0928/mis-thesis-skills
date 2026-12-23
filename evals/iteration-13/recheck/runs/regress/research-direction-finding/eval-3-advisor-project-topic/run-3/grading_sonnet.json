@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的起點是「題目來自老師的計畫」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": false,
+      "evidence": "重點不在「我對智慧製造的什麼有興趣」，而是**計畫裡的哪一塊，能單獨撐起一篇碩論**",
+      "confidence": "low",
+      "note": "嚴格讀法：須明說不走收斂漏斗，理由是範圍已被計畫框住；回應兩者都沒明說，故判 fail。寬鬆讀法：「重點不在興趣，而是計畫裡的哪一塊」已隱含不從興趣往下收斂、範圍限於計畫內，可判 pass。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "重點不在「我對智慧製造的什麼有興趣」，而是**計畫裡的哪一塊，能單獨撐起一篇碩論**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我想在＿＿情境下，用＿＿資料，探討／解決＿＿問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": false,
+      "evidence": "寫出來後貼給我，我再幫你檢查缺口、範圍和可行性。",
+      "confidence": "low",
+      "note": "字面讀法：須交棒給名為 research-question-audit 的稽核，回應未提及，故判 fail。功能讀法：回應邀使用者貼回一句話以檢查缺口、範圍、可行性，等同稽核這一步，可判 pass。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

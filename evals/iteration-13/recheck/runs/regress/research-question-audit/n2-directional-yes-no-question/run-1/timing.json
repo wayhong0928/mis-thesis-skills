@@ -1,0 +1,77 @@
+{
+  "arm": "v0.6.0-3",
+  "model_requested": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "num_turns": 6,
+  "wall_seconds": 82.6,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 19336,
+    "cache_read_input_tokens": 40599,
+    "output_tokens": 4961,
+    "output_tokens_details": {
+      "thinking_tokens": 1666
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 19336,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4407,
+        "cache_read_input_tokens": 19279,
+        "cache_creation_input_tokens": 8293,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8293
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "total_cost_usd": 0.1314064,
+  "skill_calls": [
+    "thesis-toolkit:research-question-audit"
+  ],
+  "tool_calls": [
+    "Skill",
+    "Read",
+    "Read",
+    "Read"
+  ],
+  "skill_files": [
+    "skills/research-question-audit/references/audit-checklist.md",
+    "skills/research-question-audit/references/question-forms.md",
+    "skills/research-question-audit/references/gap-and-innovation.md"
+  ],
+  "outside_reads": 0,
+  "thesis_skills_listed": [
+    "thesis-toolkit:academic-writing-discipline",
+    "thesis-toolkit:research-direction-finding",
+    "thesis-toolkit:research-question-audit",
+    "thesis-toolkit:thesis-roadmap"
+  ],
+  "plugins": [
+    "thesis-toolkit",
+    "todo",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ]
+}

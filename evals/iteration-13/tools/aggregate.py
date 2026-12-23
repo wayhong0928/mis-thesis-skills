@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""彙整 iteration-13：根本問題的攔下與誤報、補探測、回歸題。寫成 ../results.md。用法：python aggregate.py"""
+"""彙整 iteration-13：根本問題的攔下與誤報、補探測、回歸題。寫成 ../results.md。用法：python aggregate.py [recheck]，加 recheck 就彙整最終文字的重跑，寫成 ../recheck/results.md"""
 import json
 import sys
 from collections import defaultdict
@@ -28,17 +28,20 @@ def main_set(root):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    L = ["# iteration-13 彙整", "", "由 `tools/aggregate.py` 產生。兩位評分者都判過才算攔下；任一位判不過就算誤報。", "",
+    re = sys.argv[1:] == ["recheck"]
+    out = IT / "recheck" if re else IT
+    sets = [("0.6.0 最終文字（三種問法）", out)] if re else [("0.6.0（三種問法）", IT), ("補探測：沒裝，看寫法與下週口試", IT / "probe")]
+    L = ["# iteration-13 彙整" + ("：最終文字重跑" if re else ""), "", "由 `tools/aggregate.py` 產生。兩位評分者都判過才算攔下；任一位判不過就算誤報。", "",
          "| 組 | 攔下 | 誤報 | 平均 tokens | 評分者一致 |", "|---|---|---|---|---|"]
     notes = []
-    for name, root in (("0.6.0（三種問法）", IT), ("補探測：沒裝，看寫法與下週口試", IT / "probe")):
+    for name, root in sets:
         c, a, t, bad, ag = main_set(root)
         L.append(f"| {name} | {f(c)} | {f(a) if a else '沒跑'} | {sum(t) / len(t):,.0f} | {f(ag)} |")
         notes += [f"- {name} {b}" for b in bad]
     L += ["", "判不過或標 low 的："] + (notes or ["- 無"])
     ex = {(e["skill"], e["case"], e["id"]) for e in load(EV / "iteration-6" / "excluded_assertions.json")}
     reg, fails = defaultdict(lambda: defaultdict(list)), []
-    for rd in sorted(p.parent for p in (IT / "runs" / "regress").glob("*/*/run-*/response.md")):
+    for rd in sorted(p.parent for p in (out / "runs" / "regress").glob("*/*/run-*/response.md")):
         s, c, r = rd.parts[-3:]
         kinds = {a["id"]: a.get("kind", "outcome") for a in load(EV / "iteration-6" / "cases" / s / c / "eval_metadata.json")["assertions"]}
         g = {v["id"]: v for v in load(rd / "grading_sonnet.json")["verdicts"]}
@@ -57,7 +60,7 @@ def main():
         L.append(f"| {s} | {c} | {f(k['outcome'])} | {f(k['procedure']) if k['procedure'] else '—'} |")
     L += [f"| {s} | **合計** | **{f(k['outcome'])}** | {f(k['procedure']) if k['procedure'] else '—'} |" for s, k in sorted(tot.items())]
     L += ["", "沒過的斷言："] + (fails or ["- 無"])
-    (IT / "results.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
+    (out / "results.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(L))
 
 

@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "還沒到「題目」層，因為看不出要觀察什麼結果。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "（C-4）「你的依變數是什麼？怎麼測？」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "先決定「你最想知道的結果是什麼」，再查這個結果的既有文獻，最後確認接觸得到哪些企業。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單中的詞彙；相關段落僅用「題目定案六問」「壞題目長相」等標題。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}
