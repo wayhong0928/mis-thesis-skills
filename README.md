@@ -101,7 +101,7 @@ claude plugin update thesis-toolkit@mis-thesis-skills
 
 受測的是 Sonnet 5.6，環境沒有其他設定檔，選的人只有維護者一位。你的模型或設定不同，結果可能不一樣。
 
-2026-12-23 另外用 8 份虛構計畫書測過 0.6.0（[`evals/iteration-12/`](evals/iteration-12/)、[`evals/iteration-13/`](evals/iteration-13/)，Sonnet 每份 3 次），每份各藏一個會動搖整篇研究的問題，例如只發一次問卷卻主張變化：指出 24/24，但請 Claude 扮口試委員的通用提示也是 24/24，沒裝同樣 24/24。只想找這類問題，用通用提示就夠，裝了沒有比較好，token 用量反而是 6 倍以上。
+2026-12-23 另外用 8 份虛構計畫書測過 0.6.0（[`evals/iteration-12/`](evals/iteration-12/)、[`evals/iteration-13/`](evals/iteration-13/)，Sonnet 每份 3 次），每份各藏一個會動搖整篇研究的問題，例如只發一次問卷卻主張變化。24 次全部指出，但請 Claude 扮口試委員的通用提示也是 24/24，什麼都沒裝同樣 24/24。只想找這類問題，用通用提示就夠，裝了沒有比較好，token 用量反而是通用提示的 6 倍以上。
 
 怎麼讀這張表、0.4.1 之後的評測，以及更早的數字為什麼要保守看待，見 [`evals/README.md`](evals/README.md)。
 

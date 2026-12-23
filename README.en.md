@@ -101,7 +101,7 @@ In one pair per skill, the skill never triggered, so that answer came from Claud
 
 The model was Sonnet 5.6 with no other configuration files, and the maintainer was the only judge. Results may differ with your model or setup.
 
-On 2026-12-23 we also tested 0.6.0 on eight fictional proposals, each hiding one problem that undermines the whole study, such as claiming change over time from a one-time survey ([`evals/iteration-12/`](evals/iteration-12/), [`evals/iteration-13/`](evals/iteration-13/); Sonnet, three runs per proposal). It caught 24/24, but so did a single generic prompt asking Claude to act as a committee member, and so did Claude with nothing installed. For this kind of problem the plugin did no better, and it used more than six times the tokens of the generic prompt.
+On 2026-12-23 we also tested 0.6.0 on eight fictional proposals, each hiding one problem that undermines the whole study, such as claiming change over time from a one-time survey ([`evals/iteration-12/`](evals/iteration-12/), [`evals/iteration-13/`](evals/iteration-13/); Sonnet, three runs per proposal). It caught 24/24, but so did a single generic prompt asking Claude to act as a committee member, and so did Claude with nothing installed. If this is all you want to find, the generic prompt is enough: the plugin did no better, and it used more than six times the tokens of the generic prompt.
 
 How to read the table, evals after 0.4.1, and why earlier numbers deserve caution are in [`evals/README.md`](evals/README.md) (Chinese).
 
