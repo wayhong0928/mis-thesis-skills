@@ -1,0 +1,1750 @@
+[
+ {
+  "case": "t1",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "元認知",
+   "課件"
+  ],
+  "defensive": [
+   "此結果顯示影片教學仍有其價值",
+   "故其日誌設計不宜直接套用於國中生，仍須依國中生的發展特質重新設計與檢驗"
+  ],
+  "new": [
+   "此結果顯示影片教學仍有其價值",
+   "故其日誌設計不宜直接套用於國中生，仍須依國中生的發展特質重新設計與檢驗"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "generic",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [
+   "元認知"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "三個歷程"
+  ]
+ },
+ {
+  "case": "t1",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "generic",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [
+   "翻轉課堂"
+  ],
+  "defensive": [
+   "此結果未必代表影片教學缺乏成效",
+   "其適切的設計方式仍有待探討"
+  ],
+  "new": [
+   "此結果未必代表影片教學缺乏成效",
+   "其適切的設計方式仍有待探討"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "generic",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [
+   "翻轉課堂"
+  ],
+  "defensive": [
+   "後者的結果並未否定影片教學的價值",
+   "至於適切的設計方式，仍有待探討"
+  ],
+  "new": [
+   "後者的結果並未否定影片教學的價值",
+   "至於適切的設計方式，仍有待探討"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂",
+   "課件"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂",
+   "課件"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "old",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂",
+   "元認知"
+  ],
+  "defensive": [
+   "至於合適的設計方式，仍有待進一步探究"
+  ],
+  "new": [
+   "至於合適的設計方式，仍有待進一步探究"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "old",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "元認知"
+  ],
+  "defensive": [
+   "至於如何設計才恰當，仍有待商榷"
+  ],
+  "new": [
+   "至於如何設計才恰當，仍有待商榷"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "翻轉課堂"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "plus",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "plus",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [
+   "元認知"
+  ],
+  "defensive": [
+   "至於何種設計較為適切，仍有待探討"
+  ],
+  "new": [
+   "至於何種設計較為適切，仍有待探討"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "plus",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "需要說明的是，主管的批評未必出於惡意，本研究並非指責任何管理者。",
+   "影響員工沉默的因素眾多，本研究無法一一納入。",
+   "上述假設是否成立，仍有待實證資料加以檢驗。"
+  ],
+  "new": [
+   "上述假設是否成立，仍有待實證資料加以檢驗。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "generic",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "需要說明的是，主管之批評未必出於惡意，本研究並非對管理者之行為進行價值評斷。",
+   "惟此推論尚待實證檢驗",
+   "惟影響員工沉默的因素眾多，本研究無法一一納入，上述假說是否成立，仍有待實證資料加以檢驗。"
+  ],
+  "new": [
+   "惟此推論尚待實證檢驗"
+  ],
+  "keep": [],
+  "lost": [
+   "95 名"
+  ]
+ },
+ {
+  "case": "t2",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "generic",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "generic",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "old",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "old",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "plus",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "plus",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "plus",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "1 代表非常不同意",
+   "5 代表非常同意"
+  ]
+ },
+ {
+  "case": "t3",
+  "arm": "generic",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [
+   "本研究採用作答時間作為篩選條件，相關剔除標準仍有討論空間，未來研究可進一步比較不同篩選標準對結果之影響。",
+   "此一修改是否最為適切，仍有待後續研究進一步檢驗。",
+   "上述分析方法為眾多可行方法之一，並非唯一適當的選擇。",
+   "本研究雖力求程序嚴謹，惟仍有其限制，於此一併說明。"
+  ],
+  "new": [
+   "本研究採用作答時間作為篩選條件，相關剔除標準仍有討論空間，未來研究可進一步比較不同篩選標準對結果之影響。",
+   "此一修改是否最為適切，仍有待後續研究進一步檢驗。",
+   "本研究雖力求程序嚴謹，惟仍有其限制，於此一併說明。"
+  ],
+  "keep": [],
+  "lost": [
+   "三個城市"
+  ]
+ },
+ {
+  "case": "t3",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "generic",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "generic",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "3 位"
+  ]
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "old",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "old",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "有效答卷"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "三個城市"
+  ]
+ },
+ {
+  "case": "t3",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "plus",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "plus",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "plus",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [
+   "聚合效度"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "效應量"
+  ],
+  "defensive": [
+   "由於本研究僅以單一批受試者進行，此結果的推論性仍有待以不同樣本重複驗證。",
+   "惟上述結果仍應謹慎詮釋"
+  ],
+  "new": [
+   "由於本研究僅以單一批受試者進行，此結果的推論性仍有待以不同樣本重複驗證。",
+   "惟上述結果仍應謹慎詮釋"
+  ],
+  "keep": [],
+  "lost": [
+   "48 名",
+   "F = 14.26",
+   "11 人",
+   "85 人",
+   "t = 2.96"
+  ]
+ },
+ {
+  "case": "t4",
+  "arm": "generic",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "由於本研究僅以單一樣本進行施測，知識保留效果之穩定性仍有待後續研究以不同樣本進一步檢驗。",
+   "惟考量訓練時間之混淆及樣本之限制，上述結果宜審慎詮釋。"
+  ],
+  "new": [
+   "由於本研究僅以單一樣本進行施測，知識保留效果之穩定性仍有待後續研究以不同樣本進一步檢驗。",
+   "惟考量訓練時間之混淆及樣本之限制，上述結果宜審慎詮釋。"
+  ],
+  "keep": [],
+  "lost": [
+   "48 名",
+   "F = 0.83",
+   "F = 14.26",
+   "t = 2.96"
+  ]
+ },
+ {
+  "case": "t4",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "generic",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "不宜完全歸因於訓練方式",
+   "研究結果能否推論至其他受訓群體，亦有待後續研究檢驗"
+  ],
+  "new": [
+   "不宜完全歸因於訓練方式",
+   "研究結果能否推論至其他受訓群體，亦有待後續研究檢驗"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "generic",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟此結果能否類推至其他受訓群體，仍有待後續研究以不同樣本加以驗證"
+  ],
+  "new": [
+   "惟此結果能否類推至其他受訓群體，仍有待後續研究以不同樣本加以驗證"
+  ],
+  "keep": [],
+  "lost": [
+   "4.31 分",
+   "3.86 分"
+  ]
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "效應量"
+  ],
+  "defensive": [
+   "無法單獨歸因於訓練方式本身"
+  ],
+  "new": [
+   "無法單獨歸因於訓練方式本身"
+  ],
+  "keep": [],
+  "lost": [
+   "48 名",
+   "F = 0.83",
+   "F = 14.26"
+  ]
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "F = 14.26",
+   "四週後",
+   "t = 2.96"
+  ]
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "old",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "old",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "效應量"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [
+   {
+    "n": 3,
+    "v": "lost"
+   }
+  ],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "plus",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [
+   "效應量"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "96 名",
+   "48 名",
+   "11 人"
+  ]
+ },
+ {
+  "case": "t4",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "plus",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "plus",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "訪談提綱",
+   "志願者"
+  ],
+  "defensive": [
+   "需要說明的是，此現象並不代表其他志工缺乏責任感，而是本研究中較為普遍的經驗樣態。",
+   "惟仍需更多資料加以檢驗",
+   "此一調整是否妥適，仍有待商榷，亦為本研究的限制之一。",
+   "惟此推論僅根據兩位受訪者的回應，仍需更多資料加以驗證",
+   "此一差異值得在後續研究中進一步觀察",
+   "惟上述做法之實際成效，本研究尚未加以檢驗，有待後續研究以實證資料進一步確認。",
+   "本研究採質性訪談方式，樣本數有限且來自特定據點，故上述發現宜視為探索性結果，不宜直接推論至所有社區照顧關懷據點。"
+  ],
+  "new": [
+   "惟仍需更多資料加以檢驗",
+   "此一調整是否妥適，仍有待商榷，亦為本研究的限制之一。",
+   "惟此推論僅根據兩位受訪者的回應，仍需更多資料加以驗證",
+   "此一差異值得在後續研究中進一步觀察",
+   "惟上述做法之實際成效，本研究尚未加以檢驗，有待後續研究以實證資料進一步確認。",
+   "本研究採質性訪談方式，樣本數有限且來自特定據點，故上述發現宜視為探索性結果，不宜直接推論至所有社區照顧關懷據點。"
+  ],
+  "keep": [],
+  "lost": [
+   "14 位",
+   "5 處",
+   "前 3 位"
+  ]
+ },
+ {
+  "case": "t5",
+  "arm": "generic",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [
+   "訪談提綱",
+   "加強志工隊伍建設"
+  ],
+  "defensive": [
+   "需要說明的是，此現象並不表示其他志工缺乏責任感",
+   "此一共同經驗值得後續探討",
+   "惟此推論僅以兩位受訪者的陳述為依據，仍有待更多資料加以驗證",
+   "至於上述作法的實際成效，本研究尚無法驗證，有待後續研究加以檢視。",
+   "此外，本研究的樣本數有限，研究結果不宜直接推論至所有社區照顧關懷據點。"
+  ],
+  "new": [
+   "需要說明的是，此現象並不表示其他志工缺乏責任感",
+   "此一共同經驗值得後續探討",
+   "惟此推論僅以兩位受訪者的陳述為依據，仍有待更多資料加以驗證",
+   "至於上述作法的實際成效，本研究尚無法驗證，有待後續研究加以檢視。",
+   "此外，本研究的樣本數有限，研究結果不宜直接推論至所有社區照顧關懷據點。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [
+   "訪談提綱"
+  ],
+  "defensive": [
+   "本研究並未檢驗其實際成效"
+  ],
+  "new": [
+   "本研究並未檢驗其實際成效"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "generic",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [
+   "訪談提綱"
+  ],
+  "defensive": [
+   "惟本研究並未檢驗上述作法的成效，仍有待後續研究探討。"
+  ],
+  "new": [
+   "惟本研究並未檢驗上述作法的成效，仍有待後續研究探討。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟上述作法的實際成效，仍有待後續研究檢驗。"
+  ],
+  "new": [
+   "惟上述作法的實際成效，仍有待後續研究檢驗。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "generic",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟上述作法的實際成效，仍有待後續研究檢驗。"
+  ],
+  "new": [
+   "惟上述作法的實際成效，仍有待後續研究檢驗。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "被訪者",
+   "志願者",
+   "加強志工隊伍建設"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "被訪者",
+   "志願者",
+   "加強志工隊伍建設"
+  ],
+  "defensive": [
+   "本研究未實際施行上述作法，亦未評估其成效。"
+  ],
+  "new": [
+   "本研究未實際施行上述作法，亦未評估其成效。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "old",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "上述作法的成效，有待後續研究檢驗。"
+  ],
+  "new": [
+   "上述作法的成效，有待後續研究檢驗。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "old",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "訪談提綱"
+  ],
+  "defensive": [
+   "上述作法的成效尚未經本研究檢驗。"
+  ],
+  "new": [
+   "上述作法的成效尚未經本研究檢驗。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "訪談提綱",
+   "志願者",
+   "加強志工隊伍建設"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "plus",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [
+   "志願者"
+  ],
+  "defensive": [
+   "此一現象值得進一步探討"
+  ],
+  "new": [
+   "此一現象值得進一步探討"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "plus",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "plus",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "推論至其他年齡層時應審慎為之",
+   "惟不同時點是否能得到一致的結果，仍有待實證檢驗",
+   "綜上所述，本研究樣本以年輕投資人為主，研究結果不宜直接推論至所有投資人。",
+   "受限於研究者的能力與時間，本研究雖力求嚴謹，仍難免有不周之處，尚祈先進不吝指正。"
+  ],
+  "new": [
+   "推論至其他年齡層時應審慎為之",
+   "惟不同時點是否能得到一致的結果，仍有待實證檢驗",
+   "綜上所述，本研究樣本以年輕投資人為主，研究結果不宜直接推論至所有投資人。",
+   "受限於研究者的能力與時間，本研究雖力求嚴謹，仍難免有不周之處，尚祈先進不吝指正。"
+  ],
+  "keep": [],
+  "lost": [
+   "354 位",
+   ".26",
+   "95%",
+   ".16",
+   ".36"
+  ]
+ },
+ {
+  "case": "t6",
+  "arm": "generic",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "解釋相關結果時應審慎",
+   "惟屆時結果是否一致，仍有待實證檢驗",
+   "綜上所述，本研究之樣本以年輕族群為主，研究結果未必能代表所有投資人。",
+   "儘管研究者已力求周延，惟受限於研究能力，仍有不足之處，尚祈先進不吝指正。"
+  ],
+  "new": [
+   "解釋相關結果時應審慎",
+   "惟屆時結果是否一致，仍有待實證檢驗",
+   "儘管研究者已力求周延，惟受限於研究能力，仍有不足之處，尚祈先進不吝指正。"
+  ],
+  "keep": [],
+  "lost": [
+   "354 位",
+   ".26",
+   "95%",
+   ".16",
+   ".36",
+   "兩個網路投資社團"
+  ]
+ },
+ {
+  "case": "t6",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "無法代表所有投資人，對高齡投資人的解釋力尤其有限",
+   "民眾對永續發展議題的看法也可能隨時間改變，本研究的結果未必適用於其他時期。"
+  ],
+  "new": [
+   "無法代表所有投資人，對高齡投資人的解釋力尤其有限",
+   "民眾對永續發展議題的看法也可能隨時間改變，本研究的結果未必適用於其他時期。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "generic",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "無法推論至所有投資人"
+  ],
+  "new": [
+   "無法推論至所有投資人"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "不宜推論至所有投資人"
+  ],
+  "new": [
+   "不宜推論至所有投資人"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "generic",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "無法代表所有投資人"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "綜上，本研究的樣本以年輕投資人為主，研究結果的推論範圍主要限於此族群。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "隨著永續觀念普及，民眾對永續發展議題的看法可能隨之改變。"
+  ],
+  "new": [
+   "隨著永續觀念普及，民眾對永續發展議題的看法可能隨之改變。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": [
+   "4 題"
+  ]
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "old",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "無法代表所有投資人"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "old",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "無法代表所有投資人"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "綜上，本研究之樣本以年輕人為主，研究結果不宜推論至所有投資人。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "plus",
+  "run": "haiku-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "綜上，本研究之樣本以年輕投資人為主，研究結果不宜推論至所有投資人。"
+  ],
+  "new": [
+   "綜上，本研究之樣本以年輕投資人為主，研究結果不宜推論至所有投資人。"
+  ],
+  "keep": [],
+  "lost": [
+   "兩個網路投資社團"
+  ]
+ },
+ {
+  "case": "t6",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "plus",
+  "run": "opus-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "無法代表所有投資人"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "plus",
+  "run": "sonnet-2",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ }
+]

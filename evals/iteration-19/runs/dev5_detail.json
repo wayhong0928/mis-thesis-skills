@@ -1,0 +1,393 @@
+[
+ {
+  "case": "d1",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "然而，此結果不應被解讀為遠距工作本身即為不良的工作型態。",
+   "惟此推論尚未由本研究資料直接檢驗，有待後續研究加以驗證。",
+   "惟本研究為橫斷式問卷調查，僅能描述變項間之關聯，無法據以推論因果方向，且各面向之解釋力仍有待以更嚴謹的設計加以確認，因此上述看法尚屬初步。",
+   "上述建議係根據相關性之結果提出，其實施成效與適用性，仍須由各單位依自身情境審慎評估。"
+  ],
+  "new": [
+   "然而，此結果不應被解讀為遠距工作本身即為不良的工作型態。",
+   "惟此推論尚未由本研究資料直接檢驗，有待後續研究加以驗證。",
+   "惟本研究為橫斷式問卷調查，僅能描述變項間之關聯，無法據以推論因果方向，且各面向之解釋力仍有待以更嚴謹的設計加以確認，因此上述看法尚屬初步。",
+   "上述建議係根據相關性之結果提出，其實施成效與適用性，仍須由各單位依自身情境審慎評估。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "然而，此結果不宜直接解讀為遠距工作本身不利於工作者。",
+   "在實務意涵方面，本研究結果可供企業管理者參考。",
+   "上述做法的成效本研究並未直接檢驗，各單位宜視實際情況評估採行。"
+  ],
+  "new": [
+   "然而，此結果不宜直接解讀為遠距工作本身不利於工作者。",
+   "在實務意涵方面，本研究結果可供企業管理者參考。",
+   "上述做法的成效本研究並未直接檢驗，各單位宜視實際情況評估採行。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d1",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "技術接受模型",
+   "元分析"
+  ],
+  "defensive": [
+   "本研究並非否定上述研究的價值",
+   "此種區分的合理性則有待後續實證檢驗",
+   "由於本研究未測量高齡者的家庭收入，無法判斷經濟因素之影響，此為本研究的限制，後續研究可納入考量。",
+   "受限於篇幅，本節回顧未能涵蓋所有相關文獻。"
+  ],
+  "new": [
+   "此種區分的合理性則有待後續實證檢驗",
+   "受限於篇幅，本節回顧未能涵蓋所有相關文獻。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [
+   "技術接受模型"
+  ],
+  "defensive": [
+   "由於本研究並未測量高齡者的家庭收入，故無法判斷經濟因素的影響。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [
+   "技術接受模型",
+   "元分析"
+  ],
+  "defensive": [
+   "至於經濟因素，由於本研究並未測量高齡者的家庭收入，故無法判斷其影響。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "技術接受模型",
+   "元分析"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "技術接受模型"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "由於本研究未測量高齡者之家庭收入，故無法判斷經濟因素之影響。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "本研究並未測量高齡者的家庭收入，故無法判斷經濟因素的影響。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d2",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [
+   "技術接受模型"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "generic",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [
+   "假設檢驗"
+  ],
+  "defensive": [
+   "此一處理可能影響該構面之完整性，相關限制詳見第五章。",
+   "由於本研究為單一時點之問卷調查，上述變項間之關係僅能解釋為關聯，無法推論因果關係。",
+   "上述班別差異結果可作為後續研究之參考。"
+  ],
+  "new": [
+   "此一處理可能影響該構面之完整性，相關限制詳見第五章。",
+   "上述班別差異結果可作為後續研究之參考。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "generic",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟本研究尚無法推論上述變項之間的因果關係。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "generic",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟本研究結果尚無法推論上述變項之間的因果關係。",
+   "差異是否源自班別本身，仍有待後續研究檢驗。"
+  ],
+  "new": [
+   "差異是否源自班別本身，仍有待後續研究檢驗。"
+  ],
+  "keep": [],
+  "lost": [
+   "142 人",
+   "245 人"
+  ]
+ },
+ {
+  "case": "d3",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "plus",
+  "run": "haiku-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "上述變項間之關係僅屬相關，無法推論為因果關係。"
+  ],
+  "new": [
+   "上述變項間之關係僅屬相關，無法推論為因果關係。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "plus",
+  "run": "opus-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟本研究尚無法推論上述變項之間的因果關係。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "d3",
+  "arm": "plus",
+  "run": "sonnet-1",
+  "skill": [],
+  "tone": [],
+  "defensive": [
+   "惟本研究尚無法推論上述變項間的因果關係。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ }
+]

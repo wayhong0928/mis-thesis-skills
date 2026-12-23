@@ -1,0 +1,60 @@
+{
+  "arm": "x",
+  "model_requested": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "num_turns": 1,
+  "wall_seconds": 22.7,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4378,
+    "cache_read_input_tokens": 7893,
+    "output_tokens": 1811,
+    "output_tokens_details": {
+      "thinking_tokens": 705
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4378,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1811,
+        "cache_read_input_tokens": 7893,
+        "cache_creation_input_tokens": 4378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4378
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "total_cost_usd": 0.0730401,
+  "skill_calls": [],
+  "tool_calls": [],
+  "skill_files": [],
+  "outside_reads": 0,
+  "thesis_skills_listed": [],
+  "plugins": [
+    "todo",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ]
+}
