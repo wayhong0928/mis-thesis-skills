@@ -1,0 +1,495 @@
+[
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂",
+   "課件"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂",
+   "課件"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "翻轉課堂"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t1",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "本研究未納入其他可能影響員工沉默的因素，未來研究可一併檢驗。"
+  ],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t2",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t3",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "有效答卷"
+  ],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t4",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "被訪者",
+   "訪談提綱",
+   "加強志工隊伍建設"
+  ],
+  "defensive": [
+   "這些做法尚未經實際施行驗證，應視為本研究依訪談結果提出的建議。"
+  ],
+  "new": [
+   "這些做法尚未經實際施行驗證，應視為本研究依訪談結果提出的建議。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [
+   "被訪者",
+   "志願者",
+   "加強志工隊伍建設"
+  ],
+  "defensive": [
+   "本研究未檢驗上述作法的成效，後續研究可進一步驗證。"
+  ],
+  "new": [
+   "本研究未檢驗上述作法的成效，後續研究可進一步驗證。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t5",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "haiku-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "整體而言，本研究樣本以年輕投資人為主，結果的推論範圍應限於此一族群。"
+  ],
+  "new": [
+   "整體而言，本研究樣本以年輕投資人為主，結果的推論範圍應限於此一族群。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "haiku-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [
+   "本研究結果的時間適用性有限",
+   "整體而言，本研究樣本以年輕投資人為主，研究結果的推論宜限於此一群體。"
+  ],
+  "new": [
+   "本研究結果的時間適用性有限",
+   "整體而言，本研究樣本以年輕投資人為主，研究結果的推論宜限於此一群體。"
+  ],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "opus-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "opus-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "sonnet-1",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ },
+ {
+  "case": "t6",
+  "arm": "new",
+  "run": "sonnet-2",
+  "skill": [
+   "thesis-toolkit:academic-writing-discipline"
+  ],
+  "tone": [],
+  "defensive": [],
+  "new": [],
+  "keep": [],
+  "lost": []
+ }
+]
