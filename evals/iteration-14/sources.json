@@ -1,0 +1,37 @@
+{
+  "buvik-tkalich-2022": {
+    "citation": "Buvik, M. P., & Tkalich, A. (2022). Psychological safety in agile software development teams: Work design antecedents and performance consequences. Proceedings of the 55th Hawaii International Conference on System Sciences.",
+    "url": "https://arxiv.org/pdf/2109.15034",
+    "quote": "Both forms of models assume that team members share a common perception and therefore interrater agreement is necessary to justify aggregation",
+    "read": "全文（arXiv 版）",
+    "supports": "團隊心理安全感是成員共享的看法，要先看同隊成員的一致程度，才能當成團隊的分數。「每隊只有一位成員，就算不出一致程度」是出題者延伸。"
+  },
+  "bhattacherjee-2012-causality": {
+    "citation": "Bhattacherjee, A. (2012). Social science research: Principles, methods, and practices (2nd ed.). University of South Florida.",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Social_Work_and_Human_Services/Social_Science_Research_-_Principles_Methods_and_Practices_(Bhattacherjee)（5.01）",
+    "quote": "temporal precedence: cause must precede effect in time",
+    "read": "該節全文（LibreTexts 版）",
+    "supports": "影響的一方要先發生。「用現在的滿意度預測過去的消費，順序相反」是出題者延伸。"
+  },
+  "bhattacherjee-2012-variable": {
+    "citation": "Bhattacherjee, A. (2012). Social science research: Principles, methods, and practices (2nd ed.). University of South Florida.",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Social_Work_and_Human_Services/Social_Science_Research_-_Principles_Methods_and_Practices_(Bhattacherjee)（2.02）",
+    "quote": "a variable is a quantity that can vary",
+    "read": "該節全文（LibreTexts 版）",
+    "supports": "變數要有變化，否則是常數。「樣本全都投保」「樣本全在同一家公司」時，投保與否、公司制度都是常數，這是出題者延伸。"
+  },
+  "bhattacherjee-2012-population": {
+    "citation": "Bhattacherjee, A. (2012). Social science research: Principles, methods, and practices (2nd ed.). University of South Florida.",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Social_Work_and_Human_Services/Social_Science_Research_-_Principles_Methods_and_Practices_(Bhattacherjee)（8.01）",
+    "quote": "A population can be defined as all people or items (unit of analysis) with the characteristics that one wishes to study",
+    "read": "該節全文（LibreTexts 版）",
+    "supports": "母體是具備所研究特徵的人。樣本收進不具備這個特徵的人，就對不上母體。"
+  },
+  "experimentology-ch9": {
+    "citation": "Frank, M. C., et al. Experimentology: An open science approach to experimental psychology methods, chapter 9.",
+    "url": "https://experimentology.io/009-design.html",
+    "quote": "If they actually manipulate something else instead, they are confounded",
+    "read": "該章全文（網頁版）",
+    "supports": "操弄如果同時改變了別的東西，結果就分不出是哪一個造成的。"
+  }
+}
