@@ -37,3 +37,6 @@ evals/iteration-13/**/stream.jsonl
 
 # iteration-14 同上
 evals/iteration-14/**/stream.jsonl
+
+# iteration-12 的禁用題材清單是維護者自己論文的用詞，只留本機
+evals/iteration-12/local/
