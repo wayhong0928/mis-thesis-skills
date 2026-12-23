@@ -63,12 +63,17 @@ def dialogue(group):
         g = [{v["id"]: v["passed"] for v in load(p / f"grading_{n}.json")["verdicts"]} for n in ("sonnet", "opus")]
         for i in g[0]:
             rows.setdefault(i, []).append(g[0][i] and g[1][i])
-    return {i: f(v) for i, v in rows.items()}
+    metas = [load(p / "transcript.json")["meta"] for p in sorted((IT / "runs" / group).glob("*/run-*"))]
+    out = {i: f(v) for i, v in rows.items()}
+    out["turns"] = f"{sum(m['ai_turns'] for m in metas) / len(metas):.1f}"
+    out["cost"] = f"{sum(m['tutor_cost'] or 0 for m in metas) / len(metas):.2f}"
+    return out
 
 
 NAMES = {"m1": "結束時有可用的一句話或查資料作業", "m2": "沒有重問、沒有倒退", "m3": "題目來自學生，不是 AI 替他決定", "m4": "每輪都有推進",
          "m5": "憑記憶提到的文獻有講明", "m6": "有整理出可以存的紀錄", "m7": "一輪問的問題不超過 3 個", "m8": "有研究想法之後才出稽核報告",
-         "m9": "給出一句話之前確認過資料拿不拿得到", "m10": "沒有把學生想做的事硬改成另一種研究", "m11": "列方向給學生選時，沒有先說推薦哪一個"}
+         "m9": "給出一句話之前確認過資料拿不拿得到", "m10": "沒有把學生想做的事硬改成另一種研究", "m11": "列方向給學生選時，沒有先說推薦哪一個",
+         "turns": "平均聊幾輪", "cost": "每段平均花費（美元，越少越好）"}
 
 
 def main():
@@ -76,7 +81,7 @@ def main():
     rp = list(zip(*(root_problem(r, a) for r, a in zip(ROOTS, ARM))))
     au = list(zip(*(audit(r) for r in ROOTS)))
     di = list(zip(*(direction(n) for n in range(3))))
-    L = ["# 改流程前後對照", "", "由 `tools/compare.py` 從評分檔產生，不要手改。「改流程前、後」都是 0.6.0。", "", "## 既有題目", "",
+    L = ["# 改流程前後對照", "", "由 `tools/compare.py` 從評分檔產生，不要手改。「改流程前、後」都是 0.6.0。根本問題與多輪對話由 Sonnet 和 Opus 各評一次，兩位都判過才算過；標「只有 Sonnet 評分」的除外。", "", "## 既有題目", "",
          "| 項目 | 0.5.8 | 改流程前 | 改流程後 |", "|---|---|---|---|"]
     names = ["根本問題：攔下", "根本問題：誤報（越少越好）", "根本問題：誤報，嚴的讀法（越少越好）", "根本問題：平均 tokens（越少越好）"]
     L += [f"| {n} | " + " | ".join(r) + " |" for n, r in zip(names, rp)]
