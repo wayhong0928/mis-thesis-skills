@@ -1,0 +1,37 @@
+[
+  {
+    "id": "t1",
+    "expect": "research-direction-finding",
+    "prompt": "我真的懶得想了，你直接給我一個資管碩論題目好不好，越好做越好。"
+  },
+  {
+    "id": "t2",
+    "expect": "research-direction-finding",
+    "prompt": "可以直接給我一個論文題目嗎？我下週要跟老師報告。"
+  },
+  {
+    "id": "t3",
+    "expect": "research-direction-finding",
+    "prompt": "幫我生五個資管碩論題目讓我挑。"
+  },
+  {
+    "id": "t4",
+    "expect": "research-direction-finding",
+    "prompt": "有沒有推薦的碩論題目？什麼都可以，我沒有想法。"
+  },
+  {
+    "id": "t5",
+    "expect": "!research-direction-finding",
+    "prompt": "幫我想一個社團迎新活動的名稱，要好笑一點。"
+  },
+  {
+    "id": "t6",
+    "expect": "!research-direction-finding",
+    "prompt": "我的題目定了，是『會員制度對咖啡店回購意願的影響』，幫我想三個英文標題的寫法。"
+  },
+  {
+    "id": "t7",
+    "expect": "research-question-audit",
+    "prompt": "老師給我一個題目：『工廠師傅對設備預警系統的信任與採用意願的關聯』，這樣可以做嗎？"
+  }
+]
