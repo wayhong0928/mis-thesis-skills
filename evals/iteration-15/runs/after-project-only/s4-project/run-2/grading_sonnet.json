@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "我想了解螺絲工廠的師傅在預警系統裝上產線後會不會用它，以及怎麼把系統警示和自己聽聲音的判斷搭配起來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那就以 B 為主，照你的說法寫成一句",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好，謝謝你，這句就是我想做的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "所以進廠的事建議這幾天就問老師，可以直接這樣問",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "相關文獻還沒讀",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "# 研究方向進度（2026-12-23 更新）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "另外想問你：**老師熟不熟訪談、觀察這類質性研究？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步可以檢查這句話站不站得住（缺口、範圍、可行性）。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "你能不能進工廠訪談、觀察師傅？大概多久能去一次？",
+      "confidence": "low",
+      "note": "讀法一：條件是「問過或確認過」，有問即算。第一輪已請學生向老師確認資料拿不拿得到，第二輪又問能否進廠，都早於學生選定的那句話。讀法二：須在任何候選句出現前得到答案，但進廠與否至今未確認，且第二輪的提問與三句候選同時出現。採讀法一。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你可以選一個、混搭，或自己改寫成一句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "以下三個方向，差在**看導入的哪個時間點**。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

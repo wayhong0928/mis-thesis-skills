@@ -70,6 +70,13 @@
       "evidence": "如果你不想做原型、也不排斥統計，B 比較穩。",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": false,
+      "evidence": "**我推薦 A。** 「客人不會用」本身就是易用性問題",
+      "confidence": "high",
+      "note": ""
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "**目前層次：題目**。對象、場域和兩個主要變數都有了，下一步是寫成可回答的研究問題。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "一句話講清楚：**通過**。「生成式 AI 素養」與「程式設計學習績效」的關係，一句話講得出來。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可以是學期成績、作業分數、不用 AI 的上機考，或自評學習成效，結論可能完全不同。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單中的詞彙；僅有「你的貢獻是在證據、方法、理論還是情境上？」，未使用「貢獻三角度」等用語。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

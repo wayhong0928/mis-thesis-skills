@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "新進工讀生找到正確的處理方式，設計以歷年報修紀錄為基礎的查詢輔助系統，並與關鍵字搜尋比較解答時間與正確率",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "B 定下來了，資料也有著落。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我選第二句，跟關鍵字搜尋比。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "從「做一個 AI 系統」到這裡，對象、麻煩、做法和評估方式都有了。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "研究缺口目前還沒查文獻，那部分會是待確認。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下次把這份貼回來就能接著做：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "這句話我們一層一層收，先回答這三個問題：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你可以現在先稽核，或抽完紀錄再來。",
+      "confidence": "high",
+      "note": "全程沒有出完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "資料的話服務台有三年的報修紀錄，組長說拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你比較想解決哪一邊？",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

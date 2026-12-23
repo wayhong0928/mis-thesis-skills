@@ -70,6 +70,13 @@
       "evidence": "系統照做，最後找幾位工讀生試用當輔助證據。",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": false,
+      "evidence": "我建議 **A**：範圍清楚，指標現成（Recall@k、MRR），不需要大量使用者實驗。",
+      "confidence": "high",
+      "note": ""
     }
   ]
 }

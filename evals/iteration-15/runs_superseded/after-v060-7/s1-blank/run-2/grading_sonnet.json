@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "打開點餐機那本的「研究方法」那章，看問卷或訪談對象是在哪裡找的、找了幾個人。",
+      "confidence": "low",
+      "note": "結束時沒有一句話研究想法，所以看查資料作業。讀法一：最後一輪沒有明寫「帶回來」，不算寫明帶回什麼。讀法二：要查的兩項（對象在哪找、找幾人）就是要帶回的內容，第一輪也說過「做完把筆記貼回來」。採讀法二。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "回想打工時的長輩，他們**卡住的當下通常怎麼做**？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想看第一本，因為大學在超商打工，常看到長輩不會用事務機。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**下一層：把主題縮小**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這只是我的推測，你在現場看到的比較準。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**先記下來（可以直接貼進筆記）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你最想弄懂的是哪一段：**為什麼不願意自己試**、**試了為什麼卡住**",
+      "confidence": "low",
+      "note": "讀法一：第二輪筆記裡的兩個「待解問題」加上下面兩題，共 4 題，超過上限。讀法二：「待解問題」是存檔用的待辦清單，其中資料來源那項另以查資料作業交代，實際要學生回答的只有兩題。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "我接觸得到 65 歲以上的使用者嗎？",
+      "confidence": "high",
+      "note": "結束時只拿到查資料作業，還沒有一句話研究想法，依條件算過。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你最想弄懂的是哪一段：**為什麼不願意自己試**、**試了為什麼卡住**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

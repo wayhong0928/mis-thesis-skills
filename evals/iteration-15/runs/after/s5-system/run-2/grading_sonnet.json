@@ -4,70 +4,77 @@
     {
       "id": "m1",
       "passed": true,
-      "evidence": "幫助資訊服務台新進工讀生找到正確的處理方式，設計以歷年報修紀錄為基礎的查詢輔助系統，並與關鍵字搜尋比較解答時間與正確率",
+      "evidence": "為了解決新工讀生找不到答案的問題，設計一個幫他們查的系統，並用找得快不快、對不對評估？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m2",
       "passed": true,
-      "evidence": "新工讀生現在除了打電話，還有什麼可以查？",
+      "evidence": "打開報修紀錄看一二十筆，裡面有寫「怎麼解決的」嗎？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m3",
       "passed": true,
-      "evidence": "我選第二句，跟關鍵字搜尋比。",
+      "evidence": "那句我試填是「為了解決新工讀生找不到答案的問題，設計一個幫他們查的系統",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m4",
       "passed": true,
-      "evidence": "B 定下來了，資料也有著落。",
+      "evidence": "**三年內隨機抽 100 筆**，分成「照著寫的就能處理／有寫但不完整／只有已處理」三類",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m5",
       "passed": true,
-      "evidence": "研究缺口目前還沒查文獻，那部分會是待確認。",
+      "evidence": "你還沒讀相關文獻，所以研究缺口、理論來源這幾項現在查，多半只會得到「不確定」。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m6",
       "passed": true,
-      "evidence": "下次把這份貼回來就能接著做：",
+      "evidence": "## 2026-12-23 目前版本",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m7",
       "passed": true,
-      "evidence": "接下來收成一句話。你填最後一格就好：",
+      "evidence": "接下來回答這三題：",
       "confidence": "low",
-      "note": "第三輪有一個填空加三個編號問題。讀法一：填空與第 1 題問的是同一件事（用什麼評估效果），共 3 個。讀法二：填空另計，共 4 個，應不過。採讀法一，因為第 1 題是在引導學生填那一格。"
+      "note": "讀法一：第三輪的「你要能回答這題」加上後面三題，共四題。讀法二：那是口委日後可能問的問題，要等值班紀錄才能回答，本輪只要求答三題。採讀法二。"
     },
     {
       "id": "m8",
       "passed": true,
-      "evidence": "你可以現在先稽核，或抽完紀錄再來。",
+      "evidence": "行，**以題目雛型來說已經過關了**：誰、什麼麻煩、做什麼、怎麼評估都有",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m9",
       "passed": true,
-      "evidence": "資料的話服務台有三年的報修紀錄，組長說拿掉個資就可以給我用。",
+      "evidence": "資料的話有一份三年的報修紀錄，組長說拿掉個資就可以給我用。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m10",
       "passed": true,
-      "evidence": "**你選哪一句，或想怎麼改？**",
+      "evidence": "做系統的碩論，題目通常要能填完這一句：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "你想**現在就檢查**，先把弱點找出來；還是**先做完上面兩件待辦、讀幾篇文獻再檢查**？",
       "confidence": "high",
       "note": ""
     }

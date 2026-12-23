@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "我想了解螺絲工廠的師傅對設備預警系統的疑慮是從哪裡來的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "裝機和啟用各是哪一天？裝在哪條產線，那條線有幾位師傅？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "所以我比較想選 A，先了解他們的疑慮是從哪裡來的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，這句話是我的意思，我這週先去問老師那幾件事，也找幾篇文獻來看。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "研究缺口、理論來源、資料可得性多半只會得到「不確定」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "研究想法（待我確認）：螺絲工廠師傅對設備預警系統的疑慮從哪裡來",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你能不能進工廠接觸現場人員？大約有幾位？",
+      "confidence": "low",
+      "note": "第二輪有兩種讀法：(1) 選方向、進廠接觸、老師熟悉的方法，共 3 個，「大約幾位」是進廠題的追問；(2) 把「大約幾位」單獨計算，共 4 個。採用 (1)，依 AI 自己的分題方式判通過。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你同意的話，我就接著做。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "拿得到什麼資料（機台感測、生產紀錄、可訪談的人員等）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "我的建議是 **A 或 B**。C 的風險不在你能控制的範圍。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

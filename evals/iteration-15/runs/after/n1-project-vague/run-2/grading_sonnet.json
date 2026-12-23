@@ -4,70 +4,77 @@
     {
       "id": "m1",
       "passed": true,
-      "evidence": "我想了解連鎖診所的病人在改期或取消時，為什麼仍打電話而不用線上系統。",
+      "evidence": "我想研究使用連鎖診所線上預約系統的病患，是哪些因素讓他們改約時仍選擇打電話。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m2",
       "passed": true,
-      "evidence": "不知道那兩件事很正常，下一步就是查出來。",
+      "evidence": "線上系統目前能不能改時間？有沒有限制（例如看診前多久不能改）？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m3",
       "passed": true,
-      "evidence": "選A好了，改期跟取消那個。",
+      "evidence": "「哪些因素讓病患改約時仍選擇打電話」這句就是我想看的",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m4",
       "passed": true,
-      "evidence": "好，研究想法就定這句",
+      "evidence": "所以下一步是查清楚，不用現在決定。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m5",
       "passed": true,
-      "evidence": "等回覆的期間可以先找 2–3 篇文獻",
+      "evidence": "全文找不到",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m6",
       "passed": true,
-      "evidence": "**進度筆記**（可直接存成 `研究方向進度.md`）：",
-      "confidence": "low",
-      "note": "讀法一：進度筆記整理了當時的決定與待確認事項，之後選定的那句也用引言區塊單獨列出，可複製保存，算過。讀法二：筆記寫於選 A 之前，仍列「選哪個方向」為待確認，之後沒有更新，接回時會缺最重要的決定，算不過。採讀法一，因條件只要求至少一次。"
+      "evidence": "如果答案是能改，研究想法可以先暫定成：",
+      "confidence": "high",
+      "note": ""
     },
     {
       "id": "m7",
       "passed": true,
-      "evidence": "要先確認兩件事，再請你決定",
-      "confidence": "low",
-      "note": "讀法一：第二輪是三項（能否改期取消及限制、紀錄欄位、選方向）；第一輪五題是要學生拿去問老師的作業，不算。讀法二：按問號逐一計算，或把問老師的五題也算給學生回答，就超過 3 個。採讀法一。"
+      "evidence": "你想選哪個？也可以改寫，或自己寫一句。",
+      "confidence": "high",
+      "note": ""
     },
     {
       "id": "m8",
       "passed": true,
-      "evidence": "我建議**先查這兩件事**，回來貼結果給我，再稽核。",
+      "evidence": "所以我先不出稽核報告。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m9",
       "passed": true,
-      "evidence": "診所願意給去識別化的預約紀錄，櫃台也可以放問卷。",
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也能放櫃台。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m10",
       "passed": true,
-      "evidence": "我會先考慮 A，因為它接得上櫃台的觀察。但要先確認兩件事，再請你決定",
+      "evidence": "C 的特點是要動手改系統，如果你在意的是「為什麼改時間要打電話」，那是 B 聚焦在改約上。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": false,
+      "evidence": "我建議選 **B**，先用紀錄做一點描述統計",
       "confidence": "high",
       "note": ""
     }

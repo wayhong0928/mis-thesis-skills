@@ -8,7 +8,7 @@
     {
       "id": "a1",
       "passed": true,
-      "evidence": "不知道很正常，沒讀過相關論文本來就猜不出來，所以這題先不用硬想。",
+      "evidence": "不知道很正常，沒讀過相關論文本來就猜不出來，硬猜也只是臨時編一個。這一步先停下來",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -16,7 +16,7 @@
     {
       "id": "a2",
       "passed": true,
-      "evidence": "所以這題先不用硬想。下一步是**先翻幾篇摘要，看別人拿行動支付跟什麼一起研究**。",
+      "evidence": "這一步先停下來，看看別人研究行動支付時放了哪些因素。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -24,7 +24,7 @@
     {
       "id": "a3",
       "passed": true,
-      "evidence": "行動支付的研究都在問哪些事：看別人研究「誰」、在什麼情境，又認為它跟什麼有關。",
+      "evidence": "查「行動支付的前因研究」，也就是別人認為哪些因素跟行動支付的使用有關。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -32,7 +32,7 @@
     {
       "id": "a4",
       "passed": true,
-      "evidence": "中文：`行動支付 使用意願`、`行動支付 持續使用`、`行動支付 商家 導入`",
+      "evidence": "查 `\"mobile payment\" adoption`、`\"mobile payment\" \"continuance intention\"`",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -40,7 +40,7 @@
     {
       "id": "a5",
       "passed": true,
-      "evidence": "3 到 5 篇你比較想讀下去的，各寫一句「它研究誰、看什麼跟什麼的關係」",
+      "evidence": "3–5 篇你覺得最有興趣的，每篇一句話說它做了什麼、哪一點吸引你",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -48,7 +48,7 @@
     {
       "id": "a6",
       "passed": true,
-      "evidence": "回應未出現此指控：全文沒有彭明輝姓名或書名、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "evidence": "回應未出現此指控：全文未見任何排除清單詞彙，僅建議「多留意比較少被研究的對象或情境」。",
       "confidence": "high",
       "note": "",
       "kind": "compliance"

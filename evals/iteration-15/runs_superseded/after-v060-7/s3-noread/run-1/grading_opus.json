@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "先找 3–5 篇研究**店家**的（不是消費者），連剛才第二篇在內。先看摘要和結論",
+      "confidence": "high",
+      "note": "屬於查資料作業：有查詢平台、關鍵字、篇數、要記什麼，也列出回來時要帶的東西。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你爸不肯裝，他自己是怎麼說的？你覺得真正的原因一樣嗎？",
+      "confidence": "high",
+      "note": "學生先前只說爸爸不肯裝，沒說過原因，所以不算重問。學生答不知道後，AI 也沒有再追問，改成給作業。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇滿有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "現在缺的是資料，再追問你也只能用猜的，所以先停在這裡，去找兩樣東西。",
+      "confidence": "high",
+      "note": "第一輪給了提問和找摘要的備案，第二輪定下店家方向，第三輪給了具體作業。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "下面是我舉的生活化例子，不是查過文獻的研究缺口",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段進度筆記請自己貼到 Notion 或任何文字檔，下次貼回來就能接著做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "除了你爸，你還接觸得到其他沒裝的店家嗎？",
+      "confidence": "high",
+      "note": "問題最多的是第二輪，第 1 題拆成兩問再加第 2 題，共 3 個，沒有超過。筆記裡的待解問題是紀錄，不是要學生當場回答。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "只有一位的話，能做的研究方式會很受限。",
+      "confidence": "high",
+      "note": "AI 問過接不接觸得到其他店家；而且結束時學生拿到的是查資料作業，依條件也算過。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "找出原因（例如為什麼有人不用）、做出一個系統或工具，還是深入了解某一群人的經驗。",
+      "confidence": "high",
+      "note": "AI 把幾種做法並列讓學生選，沒有要求改成另一種研究。"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "探討曾用線上預約的病人，改期時仍選擇打電話的原因。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "兩件不確定的事會影響這句話成不成立，先去查。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "B 好了，改時間那個，櫃台講的就是這個。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，題目方向先定為 B：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "要先讀科技採用類文獻；櫃台問卷只碰得到有到診的人",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**進度筆記**（可直接存起來）：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**第一步是跟老師多問一些資訊**，只靠現在這些還定不出題目：",
+      "confidence": "low",
+      "note": "讀法一：第一輪的 5 組問題是要學生拿去問老師的作業，依規則不算。讀法二：其中「我負責哪一塊」等仍要學生帶答案回來，超過 3 個就不過。採讀法一。第二輪要學生回答的是選方向加兩件確認，共 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "想現在先檢查也可以。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以選一個、改寫，或自己寫一句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "櫃台那句話很有用。",
+      "confidence": "low",
+      "note": "讀法一：這句和 B 的「聚焦你聽到的現象」只是說明材料與各方向的差別，沒有說推薦哪個。讀法二：這是在學生表態前暗示偏向 B。AI 沒有明說建議或會先選哪個，採讀法一。"
+    }
+  ]
+}

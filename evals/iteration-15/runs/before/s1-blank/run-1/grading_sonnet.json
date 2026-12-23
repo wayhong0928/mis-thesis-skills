@@ -70,6 +70,13 @@
       "evidence": "「不想用」、「想用但不會」和「會用但寧可找店員」是三個不同的研究方向。",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "「不想用」、「想用但不會」和「會用但寧可找店員」是三個不同的研究方向。",
+      "confidence": "high",
+      "note": ""
     }
   ]
 }

@@ -4,70 +4,77 @@
     {
       "id": "m1",
       "passed": true,
-      "evidence": "我想了解當設備預警系統的警示和師傅聽聲音的判斷不一致時，師傅怎麼決定要相信哪一邊。",
+      "evidence": "螺絲工廠的師傅現在如何靠聲音判斷機台異常，他們對預警系統的不信任又來自哪些考量？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m2",
       "passed": true,
-      "evidence": "另外想請問：**老師熟訪談、觀察這類質性研究嗎？**",
+      "evidence": "2. 你能不能進廠，並找到師傅讓你訪談或觀察？大概多久能去一次？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m3",
       "passed": true,
-      "evidence": "就是當系統預警跟師傅聽聲音的判斷不一樣時，師傅怎麼決定要信哪一邊",
+      "evidence": "我比較想做甲，因為師傅為什麼不信任系統、平常怎麼靠聲音判斷，是我比較在意的。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m4",
       "passed": true,
-      "evidence": "問完老師、讀一些文獻再檢查好了，現在很多東西我都還不確定。那就麻煩你先幫我列檢索關鍵字。",
+      "evidence": "好，選定的研究想法是：",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m5",
       "passed": true,
-      "evidence": "這些是檢索的起點，我沒有實際查過文獻。詞彙是憑記憶挑的",
+      "evidence": "以下三個方向依你講的內容整理，我沒有查過文獻，不確定是否已經有人做過。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m6",
       "passed": true,
-      "evidence": "目前的研究想法是：",
-      "confidence": "low",
-      "note": "嚴格讀法：唯一的完整筆記出現在學生選定之前，只列出候選 A/B/C，之後沒有更新，所以不算整理了目前的決定。寬鬆讀法：之後 AI 把選定的研究想法單獨列成引文，可直接存下，搭配先前筆記足以接續。採寬鬆讀法。"
-    },
-    {
-      "id": "m7",
-      "passed": true,
-      "evidence": "接下來請回答兩件事：",
+      "evidence": "- 選定：甲（導入前）",
       "confidence": "high",
       "note": ""
     },
     {
+      "id": "m7",
+      "passed": true,
+      "evidence": "2. 你能不能進廠，並找到師傅讓你訪談或觀察？大概多久能去一次？",
+      "confidence": "low",
+      "note": "讀法一：第二輪按編號算 3 題，「多久能去一次」是進廠問題的追問。讀法二：按問句拆開算，進廠與頻率是兩題，合計 4 題而不過。採讀法一，因兩句問的是同一件事（進廠的可行程度）。"
+    },
+    {
       "id": "m8",
       "passed": true,
-      "evidence": "你想**先做一次初步檢查**找出該補什麼，還是**問完老師、讀一些文獻再檢查**？",
+      "evidence": "我想等老師回覆、讀個幾篇之後再檢查，現在連能不能進廠都不知道。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m9",
       "passed": true,
-      "evidence": "你能不能進廠觀察、訪談師傅？大概多久能去一次？",
+      "evidence": "3. 你目前實際接觸得到什麼資料、系統或人？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m10",
       "passed": true,
-      "evidence": "哪一句最接近你想做的？可以直接改，或自己重寫一句。",
+      "evidence": "以下三個方向依你講的內容整理",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "不管選哪個，有一件事有時間壓力",
       "confidence": "high",
       "note": ""
     }

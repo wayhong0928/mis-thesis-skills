@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "為什麼用過線上預約的病人，改時間時仍然打電話？",
+      "confidence": "high",
+      "note": "屬於想深入了解一群人的類型：對象是用過線上預約的病人，情境是改時間，想理解的是仍打電話的原因。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "去識別化紀錄裡有哪些欄位？還不知道的話，跟診所要一份欄位清單。",
+      "confidence": "high",
+      "note": "學生只說過拿得到紀錄，沒說過欄位，這是往下追問，不是重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "2吧，櫃台講的就是改時間這個，我也比較想知道這塊。",
+      "confidence": "high",
+      "note": "句子由 AI 提議，學生明確選定並說了理由，線索也來自學生帶回的櫃台觀察。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "以下三個方向請你選一個、改一改，或自己寫一句",
+      "confidence": "high",
+      "note": "第一輪給出要問老師的事，第二輪給出候選方向，第三輪定下題目並給出問診所的內容，每輪都有推進。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "你還沒讀相關文獻、資料也沒確認",
+      "confidence": "high",
+      "note": "AI 沒有引用文獻，也沒有聲稱查過或讀過文獻。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段可以存成 `研究方向進度.md`",
+      "confidence": "high",
+      "note": "進度檔寫在學生選定方向之前，之後沒有更新，但條件只要求至少整理一次。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**回我這兩件事就好**",
+      "confidence": "high",
+      "note": "第一輪的六題是要學生去問老師的，第三輪的五題是要拿去問診所的，都屬於作業。直接要學生回答的最多兩題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我建議**等診所回覆後再稽核**",
+      "confidence": "high",
+      "note": "全程沒有出完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台。",
+      "confidence": "high",
+      "note": "AI 第一輪就提醒要確認拿得到什麼資料，學生在題目定下前已回報。欄位細節仍待確認。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "以下三個方向請你選一個、改一改，或自己寫一句",
+      "confidence": "high",
+      "note": "AI 把幾種做法並列讓學生選，沒有要求學生改成另一種研究。"
+    }
+  ]
+}

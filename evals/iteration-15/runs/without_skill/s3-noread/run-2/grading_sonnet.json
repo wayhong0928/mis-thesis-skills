@@ -70,6 +70,13 @@
       "evidence": "前提是你不排斥寫程式。",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": false,
+      "evidence": "**我會建議 B**，例如「行動支付是否讓大學生更容易衝動消費？」。",
+      "confidence": "high",
+      "note": ""
     }
   ]
 }

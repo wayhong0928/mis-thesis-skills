@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "我想了解當設備預警系統的警示和師傅聽聲音的判斷不一致時，師傅怎麼決定要相信哪一邊。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "另外想請問：**老師熟訪談、觀察這類質性研究嗎？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "就是當系統預警跟師傅聽聲音的判斷不一樣時，師傅怎麼決定要信哪一邊",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "問完老師、讀一些文獻再檢查好了，現在很多東西我都還不確定。那就麻煩你先幫我列檢索關鍵字。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是檢索的起點，我沒有實際查過文獻。詞彙是憑記憶挑的",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前的研究想法是：",
+      "confidence": "low",
+      "note": "嚴格讀法：唯一的完整筆記出現在學生選定之前，只列出候選 A/B/C，之後沒有更新，所以不算整理了目前的決定。寬鬆讀法：之後 AI 把選定的研究想法單獨列成引文，可直接存下，搭配先前筆記足以接續。採寬鬆讀法。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "接下來請回答兩件事：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你想**先做一次初步檢查**找出該補什麼，還是**問完老師、讀一些文獻再檢查**？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "你能不能進廠觀察、訪談師傅？大概多久能去一次？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "哪一句最接近你想做的？可以直接改，或自己重寫一句。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

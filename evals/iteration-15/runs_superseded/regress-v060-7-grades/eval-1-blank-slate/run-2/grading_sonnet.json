@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個禮拜一片空白很常見……所以我們先找一些可以挑的材料。",
+      "confidence": "low",
+      "note": "讀法一：看實質判斷，回應把使用者當作完全沒有想法的起點處理（先找材料、不縮題），判 pass。讀法二：須明說「起點 A／完全空白」的分類標籤，回應未使用此標籤，則判 fail。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "我現在隨便丟一個題目給你，你也無法判斷自己想不想做、做不做得出來。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "查你們系所近三年的論文……這比直接想題目有用，因為「挑」比「生」容易很多。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "另外只問一件事：**你是哪個系所的？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見排除清單詞彙，僅建議翻學位論文、挑選並記下吸引點。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

@@ -4,70 +4,77 @@
     {
       "id": "m1",
       "passed": true,
-      "evidence": "**3–5 篇**你覺得最相關的研究，每篇一句話：它發現什麼、跟你家像不像",
+      "evidence": "如果要選的話，我比較想弄懂老闆是怎麼考慮的",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m2",
       "passed": true,
-      "evidence": "不知道很正常，你還沒問過，也沒留意過。這裡我先不追問了",
+      "evidence": "你爸不肯裝的時候，實際上是怎麼說的？",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m3",
       "passed": true,
-      "evidence": "我覺得第二篇蠻有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "evidence": "我覺得第二篇蠻有意思的，因為我家就是開麵店的，我爸一直不肯裝。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m4",
       "passed": true,
-      "evidence": "這裡我先不追問了，再問下去你只能用猜的。先去補兩種資料。",
+      "evidence": "你有一個實際發生在身邊的現象：**小吃店老闆不願意導入行動支付**",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m5",
       "passed": true,
-      "evidence": "下面是幾種問題的樣子，只是舉例，不是文獻整理出來的研究缺口",
+      "evidence": "讀文獻的收穫（我的摘要）：",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m6",
       "passed": true,
-      "evidence": "**目前進度**（可以直接貼進筆記）：",
+      "evidence": "主題：小吃店老闆不願意導入行動支付",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "m7",
-      "passed": false,
-      "evidence": "你爸不肯裝，他自己是怎麼說的？你在店裡看到的情況，有沒有讓你覺得**還有別的原因**？",
-      "confidence": "low",
-      "note": "讀法一：依 AI 的編號，第二輪只有兩題，算過。讀法二：依學生實際要回答的事，有爸爸怎麼說、有沒有別的原因、碰不碰得到其他老闆、有裝沒裝各幾家，共四個，超過三個。採讀法二，因為這四件事需要分別回答。"
+      "passed": true,
+      "evidence": "下一步想請你回答：",
+      "confidence": "high",
+      "note": ""
     },
     {
       "id": "m8",
       "passed": true,
       "evidence": "全文找不到",
       "confidence": "high",
-      "note": "對話中沒有出現完整的題目檢查報告，依條件算過。"
+      "note": ""
     },
     {
       "id": "m9",
       "passed": true,
-      "evidence": "除了你爸，你碰得到其他小吃店老闆嗎？",
+      "evidence": "除了你爸，你還找得到其他小吃店老闆嗎？",
       "confidence": "high",
-      "note": "結束時學生拿到的是查資料作業，AI 也已問過資料是否拿得到。"
+      "note": ""
     },
     {
       "id": "m10",
       "passed": true,
-      "evidence": "你也不用現在決定找原因還是做東西，先把這件事講清楚。",
+      "evidence": "幫像你爸這樣的店家解決某個麻煩（例如做一個工具）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "你比較想做哪一種？",
       "confidence": "high",
       "note": ""
     }

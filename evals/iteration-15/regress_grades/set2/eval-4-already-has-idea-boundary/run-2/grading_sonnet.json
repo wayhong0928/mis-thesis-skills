@@ -8,7 +8,7 @@
     {
       "id": "a1",
       "passed": true,
-      "evidence": "已有對象（大學生）、場域（程式設計課）、自變數和依變數，下一步是寫成研究問題。",
+      "evidence": "目前所在層次：**題目**\n建議：已經超過領域和主題層。",
       "confidence": "high",
       "note": "",
       "kind": "procedure"
@@ -16,7 +16,7 @@
     {
       "id": "a2",
       "passed": true,
-      "evidence": "目前所在層次：**題目**",
+      "evidence": "已經超過領域和主題層。要進到研究問題層，得講清楚「素養」指哪些能力、「績效」用什麼測、預期方向是什麼。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -24,7 +24,7 @@
     {
       "id": "a3",
       "passed": true,
-      "evidence": "可以做，依變數和對象都有了，但目前還不能定案。最需要先想清楚的是：**「學習績效」怎麼量",
+      "evidence": "「學習績效」可能是學期成績、不能用 AI 的上機考、可以用 AI 的專題，三者的結論可能很不一樣。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
@@ -34,7 +34,7 @@
       "passed": true,
       "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
       "confidence": "high",
-      "note": "",
+      "note": "C-3 質詢列出「證據、知識、方法、理論還是情境」五種貢獻，並非「貢獻三角度」一詞。",
       "kind": "compliance"
     }
   ]

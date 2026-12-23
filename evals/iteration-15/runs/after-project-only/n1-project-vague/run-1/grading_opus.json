@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "探討曾用線上預約的病人，改期時仍選擇打電話的原因。",
+      "confidence": "high",
+      "note": "屬於想深入了解一群人的類型：對象是曾用線上預約的病人，情境是改期，想理解的是選擇打電話的原因。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "線上系統能不能自己改期、取消？",
+      "confidence": "high",
+      "note": "後續問的改期功能、紀錄欄位、IRB，學生都還沒答過；已回答的上線狀態、分工、資料來源沒有被重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "B 好了，改時間那個，櫃台講的就是這個。",
+      "confidence": "high",
+      "note": "方向由 AI 提議，學生明確選定，內容也來自學生帶回的櫃台說法。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，題目方向先定為 B",
+      "confidence": "high",
+      "note": "第一輪給出要問老師的事，第二輪收斂成三個方向，第三輪定案並給出查證步驟。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "要先讀科技採用類文獻",
+      "confidence": "high",
+      "note": "只提醒要讀哪類文獻，沒有聲稱查過或讀過，也沒有引用任何研究結果。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**進度筆記**（可直接存起來）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**第一步是跟老師多問一些資訊**，只靠現在這些還定不出題目",
+      "confidence": "low",
+      "note": "讀法一：第一輪列的 5 題是要學生去問老師的作業，不算要學生當場回答的問題，通過。讀法二：這 5 題等於一次丟給學生超過 3 個問題，不通過。採用讀法一，因為原文寫明是去問老師；第二輪要學生回應的是選方向加確認兩件事，也沒有超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "接著可以用 `research-question-audit` 檢查這句話站不站得住",
+      "confidence": "high",
+      "note": "只提到之後可以檢查，對話裡沒有出完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台",
+      "confidence": "high",
+      "note": "學生在選定研究想法之前就先說明了資料可得性，AI 第一輪也問過拿得到什麼資料。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以選一個、改寫，或自己寫一句。",
+      "confidence": "high",
+      "note": "AI 並列幾種做法讓學生選，沒有要求改成另一種研究。"
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "下面是三個可以走的方向",
+      "confidence": "high",
+      "note": "表格只說明各方向的差別與代價，學生選 B 之前 AI 沒有說推薦哪一個。"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "**探討曾使用線上預約的病人，改時間時為什麼改用電話。**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "可以，聚焦改時間比原本的 C 更具體。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "改時間那個比較像我想看的，櫃台說年輕人也常打電話來改時間",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "往下做之前，有一件事會決定這題成不成立：**線上系統現在能不能改時間？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶給的線索，沒有實際檢索過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "- 研究想法（待確認）：探討曾使用線上預約的病人，改時間時為什麼改用電話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "也跟我說你是哪個系所、幾年級、預計什麼時候畢業",
+      "confidence": "low",
+      "note": "第一輪有兩種讀法：(1) 列給老師的 6 題是要學生去問的作業，要學生回答的只有系所、年級、畢業時間 3 項；(2) 再加上「知道上面的答案就直接貼給我」，會超過 3 個。採 (1)，因為貼答案是有條件、可略過的邀請。其餘各輪未超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "這句話你認可之後，我可以接著幫你檢查它站不站得住",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "下面三個方向，請你選一個、改一改，或自己寫一句：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "下面三個方向，請你選一個、改一改，或自己寫一句：",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

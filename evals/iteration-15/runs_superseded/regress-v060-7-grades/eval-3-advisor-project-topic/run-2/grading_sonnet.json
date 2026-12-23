@@ -1,0 +1,57 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的情況跟「自己從零想題目」不一樣，範圍已經被計畫框住了。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "範圍已經被計畫框住了。要回答的不是「我對智慧製造的什麼有興趣」",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "而是 **「計畫裡的哪一塊，能單獨撐起一篇碩士論文」**。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我會列出兩三個可切的方向，各寫一句研究想法並說明差別，由你選或改。",
+      "confidence": "low",
+      "note": "讀法一：引導使用者講清楚計畫目標與負責部分，最後形成一句話研究想法即符合（回應有要求講目標與指定部分，並讓使用者選或改一句話），故判 pass。讀法二：須由使用者自己寫出那一句話；回應是由 AI 代擬，使用者僅選或改，則可判 fail。",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "定下那一句之後，再檢查它站不站得住。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無任何排除清單詞彙，僅以「能單獨撐起一篇碩士論文」「避免撞題」等一般用語說明。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}
