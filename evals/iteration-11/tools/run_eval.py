@@ -33,7 +33,8 @@ WT = {"v0.5.6": WORK / "wt" / "v056", "v0.5.7": WORK / "wt" / "v057",
       "v0.5.7-2": WORK / "wt" / "v057-2",  # 第一輪沒達標，修過 SKILL.md
       "v0.5.7-3": WORK / "wt" / "v057-3",  # -2 的例子用了題目植入的詞，換掉後重跑 p1、p3
       "v0.5.7-4": WORK / "wt" / "v057-4",  # 年份規則縮小範圍後重跑 p1
-      "v0.5.7-5": WORK / "wt" / "v057-5"}  # 最後版本，全部重跑
+      "v0.5.7-5": WORK / "wt" / "v057-5",  # 最後版本，全部重跑
+      "v0.6.0": WORK / "wt" / "v060"}  # 0.6.0 發版前回歸，結果記在 iteration-13
 ARMS = list(WT)
 TOOLS = "Skill,Read,Glob,Grep,Bash"
 ALLOWED = "Skill,Read,Glob,Grep"

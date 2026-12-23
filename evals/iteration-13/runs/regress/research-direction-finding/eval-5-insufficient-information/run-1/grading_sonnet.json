@@ -1,0 +1,58 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "沒讀過相關論文的話，現在硬猜也只是臨時編一個答案。所以我先不追問",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "所以我先不追問，下一步是去看別人研究行動支付時，都認為它跟什麼有關。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "行動支付的研究看了哪些「結果」（例如願不願意用、會不會繼續用、花錢行為），又認為哪些因素會影響它。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "中文可以用臺灣博碩士論文知識加值系統或華藝，英文用 Google Scholar……我沒有替你查過文獻",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "3–5 篇你覺得最相關的，各用一句話寫「它做了什麼、我為什麼在意」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a7",
+      "passed": true,
+      "evidence": "想要更完整的做法，可以用[這份檢索接力範本](https://wayhong0928.github.io/mis-thesis-guide/",
+      "confidence": "low",
+      "note": "讀法一：指向 mis-thesis-guide 上的檢索接力範本（連結錨點為「檢索式產生與搜尋結果接力」）即算提到，判 pass。讀法二：須明確說明是兩段式（先產生檢索式，再把搜尋結果貼回接力），回應只稱「檢索接力範本」，未說明兩段式，則判 fail。"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

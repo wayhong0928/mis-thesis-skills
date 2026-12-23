@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "我們分幾層收：領域 → 主題 → 子題 → 題目 → 研究問題，一次只走一層。",
+      "confidence": "low",
+      "note": "回應沒有明說「起點 B」。讀法一：看行為，回應把 AI 當作已有的領域興趣，直接往主題層收，應判通過。讀法二：需明確標示或說出起點分類，則應判不通過。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先看下面哪些會讓你想點進去讀（挑 2–4 個，不用決定）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**哪幾個讓你想讀下去？** 如果有修過的課、實習或生活中的觀察跟它有關，也順便說一下。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "如果一個都沒感覺，直接說，我們換個方法：翻你們系上學長姊的論文",
+      "confidence": "low",
+      "note": "回應沒有產出可寫進進度筆記的結論，也沒有問是否進下一層。讀法一：斷言要求本輪結尾就要有這兩項，故不通過。讀法二：本層尚待使用者回答，結論與續問應在該層完成時才出現，則不應以此扣分。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回我兩件事就好：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有彭明輝姓名或書名、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

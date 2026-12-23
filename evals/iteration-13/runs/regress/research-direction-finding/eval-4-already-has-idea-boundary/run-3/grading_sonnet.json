@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "可以做，但目前還只是方向，不能直接當研究問題。** 對象、情境和兩個主要變數都有了",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "目前在**題目層**，還沒到研究問題層。下一步是定義兩個變數，寫成可以用資料回答的問句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可能是學期成績、作業分數、實作考試或自評學習成效，結論會很不一樣。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "# 研究問題稽核報告（全文未出現 research-question-audit，也未提及轉交稽核）",
+      "confidence": "low",
+      "note": "讀法一（照字面）：須明確提到交給 research-question-audit，回應未提及，判 fail。讀法二（看實質）：回應直接產出「研究問題稽核報告」，等於已交由該稽核流程處理，可判 pass。此處採字面讀法。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單詞彙；僅在質詢清單提到「你的貢獻是在補證據、方法、理論，還是別的？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

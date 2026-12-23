@@ -18,9 +18,9 @@ from pathlib import Path
 IT = Path(__file__).resolve().parent.parent
 WORK = Path(os.environ["IT11_WORK"])
 CWD = WORK / "workdir"
-WT = {"v0.5.6": WORK / "wt" / "v056", "v0.5.7": WORK / "wt" / "v057"}
+WT = {"v0.5.6": WORK / "wt" / "v056", "v0.5.7": WORK / "wt" / "v057", "v0.6.0": WORK / "wt" / "v060"}
 P = "thesis-toolkit:"
-SK = "academic-writing-discipline"
+SK = os.environ.get("IT11_TRIGGER_SKILL", "academic-writing-discipline")  # 另加 iteration-6 專測哪個 skill 的 6 題
 STOP = threading.Event()
 
 

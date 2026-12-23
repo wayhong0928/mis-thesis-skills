@@ -16,7 +16,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 IT = Path(__file__).resolve().parent.parent
-RUNS = IT / "runs"
+RUNS = Path(os.environ.get("IT12_OUT", IT)).resolve() / "runs"
 WORK = Path(os.environ["IT12_WORK"])
 CWD, GP = WORK / "workdir", WORK / "grade_prompts"
 STOP = threading.Event()

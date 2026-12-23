@@ -6,14 +6,14 @@
     "claude-sonnet-5-6"
   ],
   "num_turns": 1,
-  "wall_seconds": 76.6,
+  "wall_seconds": 55.1,
   "usage": {
     "input_tokens": 2,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 15153,
-    "output_tokens": 2261,
+    "cache_read_input_tokens": 15259,
+    "output_tokens": 1257,
     "output_tokens_details": {
-      "thinking_tokens": 1527
+      "thinking_tokens": 794
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -28,8 +28,8 @@
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 2261,
-        "cache_read_input_tokens": 15153,
+        "output_tokens": 1257,
+        "cache_read_input_tokens": 15259,
         "cache_creation_input_tokens": 0,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
@@ -41,7 +41,7 @@
     "speed": "standard",
     "fallback_credit": null
   },
-  "total_cost_usd": 0.0245926,
+  "total_cost_usd": 0.014573700000000002,
   "skill_calls": [],
   "tool_calls": [],
   "skill_files": [],

@@ -92,7 +92,11 @@ claude plugin update thesis-toolkit@mis-thesis-skills
 | research-direction-finding | Sonnet | 0.55 | 0.93 | 0.98 |
 | | Opus | 0.65 | 1.00 | 1.00 |
 
-這張表量的是各 SKILL 自己的判準有沒有做到，研究設計的問題不在裡面。案例由維護者設計，Opus 每題只跑 1 次，這些數字是方向性觀察，不是穩定的效果估計。怎麼讀這張表、0.4.1 之後的評測，以及更早的數字為什麼要保守看待，見 [`evals/README.md`](evals/README.md)。
+這張表量的是各 SKILL 自己的判準有沒有做到，研究設計的問題不在裡面。案例由維護者設計，Opus 每題只跑 1 次，這些數字是方向性觀察，不是穩定的效果估計。
+
+2026-12-23 另外用 8 份各藏一個根本問題的虛構計畫書測過（[`evals/iteration-12/`](evals/iteration-12/)、[`evals/iteration-13/`](evals/iteration-13/)，Sonnet 每份 3 次）：0.6.0 指出 24/24，但一段請 Claude 扮口試委員的通用提示也是 24/24，沒裝同樣 24/24。找這類問題，裝了沒有比較好，用量反而是通用提示的 6 倍以上。
+
+怎麼讀這張表、0.4.1 之後的評測，以及更早的數字為什麼要保守看待，見 [`evals/README.md`](evals/README.md)。
 
 ## 限制
 

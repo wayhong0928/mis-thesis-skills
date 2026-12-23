@@ -85,7 +85,11 @@ The latest round covering all three is [`evals/iteration-6/`](evals/iteration-6/
 | research-direction-finding | Sonnet | 0.55 | 0.93 | 0.98 |
 | | Opus | 0.65 | 1.00 | 1.00 |
 
-The table measures whether each skill meets its own criteria; research design problems are not part of it. The maintainer wrote the cases and Opus ran each only once, so read these numbers as direction, not stable effect sizes. How to read the table, evals after 0.4.1, and why earlier numbers deserve caution are in [`evals/README.md`](evals/README.md) (Chinese).
+The table measures whether each skill meets its own criteria; research design problems are not part of it. The maintainer wrote the cases and Opus ran each only once, so read these numbers as direction, not stable effect sizes.
+
+On 2026-12-23 we also tested eight fictional proposals, each hiding one problem that undermines the whole study ([`evals/iteration-12/`](evals/iteration-12/), [`evals/iteration-13/`](evals/iteration-13/); Sonnet, three runs per proposal). 0.6.0 caught 24/24, but so did a single generic prompt asking Claude to act as a committee member, and so did Claude with nothing installed. For this kind of problem the plugin did no better, and it used more than six times the tokens of the generic prompt.
+
+How to read the table, evals after 0.4.1, and why earlier numbers deserve caution are in [`evals/README.md`](evals/README.md) (Chinese).
 
 ## Limits
 

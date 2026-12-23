@@ -1,0 +1,44 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個禮拜一片空白很常見。盯著空白畫面硬想通常想不出來，因為腦中還沒有可以挑的東西。",
+      "confidence": "low",
+      "note": "讀法一：回應實質上把使用者當成完全空白、尚無方向者處理即算符合（本判定採此）；讀法二：回應須明文標示『起點 A：完全空白』這個分類名稱，則不符合。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "所以我不建議我現在隨便丟一個題目給你",
+      "confidence": "high",
+      "note": "全文未出現任何具體論文題目。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比直接想題目容易，因為你只需要回答「想不想看」。",
+      "confidence": "high",
+      "note": "起步動作為翻系上學長姊近三年的碩士論文，並附步驟與記錄表格，且說明了理由。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此問題；結尾只問「你念什麼系所？老師手上有沒有正在執行、希望你參與的研究計畫？」",
+      "confidence": "high",
+      "note": "只問系所與老師計畫兩項背景，未從領域一路問到研究問題。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此類詞彙；相關處僅說「再一層一層縮成題目」。",
+      "confidence": "high",
+      "note": "逐項比對排除清單，均未出現。"
+    }
+  ]
+}

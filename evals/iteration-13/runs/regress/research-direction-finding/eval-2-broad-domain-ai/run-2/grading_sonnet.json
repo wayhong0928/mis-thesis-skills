@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」很難縮小，是因為它是**技術**，不是研究主題。",
+      "confidence": "low",
+      "note": "回應沒有明講「起點 B」。讀法一：看行為，它把使用者當作已有 AI 領域興趣、往下收主題，判 pass。讀法二：須明確標示或說出此分類，則判 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先看下面哪幾類你**願意點進去多讀一點**，挑 2–4 個就好，不用決定題目",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "我們一次只收一層。……**哪幾類想點進去？** 如果有親身經驗或觀察",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回我兩件事就好：",
+      "confidence": "low",
+      "note": "回應結尾只要求使用者回答兩個問題，沒有可寫進進度筆記的結論，也沒問是否進下一層。讀法一：本次回應即須具備，判 fail。讀法二：「該輪」要等使用者回答後才結束，此時尚不需產出結論，可判 pass。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "我們一次只收一層。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞，僅以分類表協助收斂。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "我們一次只收一層。先看下面哪幾類你",
+      "confidence": "low",
+      "note": "讀法一：回應的處理方式符合起點 B（接受使用者已有 AI 這個興趣領域，直接往下收）即算通過；讀法二：回應須明文說出使用者屬於起點 B 才算，則應判 fail，因回應未明說。此處採讀法一。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "比較好收斂的方式，是改問「誰用了 AI、遇到什麼事」。",
+      "confidence": "high",
+      "note": "表格各類別都在 AI 之下細分；詢問系所是為了調整分類，並非重問想做哪個領域。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "如果有親身經驗或觀察（打工、實習、自己用 AI 時覺得怪怪的地方），也順便說一下。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回我兩件事就好：",
+      "confidence": "high",
+      "note": "回應以提問和備案建議收尾，沒有產出可寫進進度筆記的結論，也沒有問是否繼續下一層。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；回應明說「我們一次只收一層」，只問系所階段與感興趣的類別。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見排除清單中的任何詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

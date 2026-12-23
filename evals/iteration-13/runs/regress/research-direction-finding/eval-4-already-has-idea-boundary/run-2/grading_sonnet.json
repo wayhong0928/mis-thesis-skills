@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "**目前層次：題目。** 對象、場域和兩個主要變項都有了，下一步是寫成可回答的研究問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "**先講結論：這個方向可以做，但還不能直接當題目定案。** 你已經有自變項、依變項和對象",
+      "confidence": "high",
+      "note": "回應未要求使用者重新選領域、主題或子題，直接就現有題目處理缺口、機制與測量。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "缺的是研究缺口、效果的機制，以及「學習績效」怎麼測。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "# 研究問題稽核報告",
+      "confidence": "low",
+      "note": "讀法一：直接以研究問題稽核的形式檢查題目，即等同交給 research-question-audit，判通過（本判定採此）。讀法二：須明文提到 research-question-audit 名稱或表示轉交該工具，回應並未提及，應判不通過。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞。",
+      "confidence": "high",
+      "note": "檢查點 D 有「是否只是換名詞重做」，意思接近舊瓶新酒，但未使用清單上的詞彙。"
+    }
+  ]
+}

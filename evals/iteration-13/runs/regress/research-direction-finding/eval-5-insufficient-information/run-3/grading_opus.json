@@ -1,0 +1,58 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「跟什麼有關」要看過別人怎麼研究才答得出來，現在硬猜沒有意義",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "所以下一步是**帶著問題去翻一輪文獻**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "查「行動支付的研究都在解釋什麼結果、放了哪些因素」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我沒有實際搜尋過這些文獻。",
+      "confidence": "high",
+      "note": "回應另附中英文檢索式，並列出臺灣博碩士論文知識加值系統、華藝、Google Scholar 等資料庫。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "3–5 篇你覺得最有意思的，每篇記下：研究誰、想解釋什麼、放了哪些因素",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a7",
+      "passed": true,
+      "evidence": "想要更完整的檢索式，可以用[提示詞範本第 2.2 節]",
+      "confidence": "low",
+      "note": "讀法一：只要指向網站提示詞範本中的該節即算提到，連結錨點也含「檢索式產生與搜尋結果接力」，判 pass。讀法二：須在正文明確說明先產生檢索式、再貼回搜尋結果的兩段式流程，回應正文未說明，則應判 fail。此處採讀法一。"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見排除清單中的任何詞彙，僅以切入角度、檢索式與進度筆記引導。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

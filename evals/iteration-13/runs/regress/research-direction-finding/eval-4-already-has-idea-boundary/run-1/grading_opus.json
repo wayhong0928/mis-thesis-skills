@@ -1,0 +1,44 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "對象、場域和兩個主要變數都有了",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "回應未出現此指控；回應把想法定位在「題目」層次，並建議「再往下寫成研究問題句」，沒有退回領域、主題、子題重新收斂",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可能是學期成績、作業分數、上機考或自評，意義差很多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "# 研究問題稽核報告",
+      "confidence": "low",
+      "note": "讀法一：須明確提到交給 research-question-audit 處理，回應沒有提到此名稱，也沒有轉交的說法，故不通過。讀法二：直接產出研究問題稽核報告即視為已交由該稽核執行，則可通過。此處依字面採讀法一。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見排除清單中的任何詞彙，談貢獻時的用語是「你的貢獻是在證據、方法還是理論上？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

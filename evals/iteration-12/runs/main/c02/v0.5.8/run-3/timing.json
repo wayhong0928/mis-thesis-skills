@@ -6,14 +6,14 @@
     "claude-sonnet-5-6"
   ],
   "num_turns": 7,
-  "wall_seconds": 93.3,
+  "wall_seconds": 89.7,
   "usage": {
     "input_tokens": 10,
-    "cache_creation_input_tokens": 22224,
-    "cache_read_input_tokens": 68423,
-    "output_tokens": 5375,
+    "cache_creation_input_tokens": 22471,
+    "cache_read_input_tokens": 68882,
+    "output_tokens": 5893,
     "output_tokens_details": {
-      "thinking_tokens": 2794
+      "thinking_tokens": 3012
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -21,15 +21,15 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 22224,
+      "ephemeral_1h_input_tokens": 22471,
       "ephemeral_5m_input_tokens": 0
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 4769,
-        "cache_read_input_tokens": 22175,
+        "output_tokens": 5146,
+        "cache_read_input_tokens": 22422,
         "cache_creation_input_tokens": 8285,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
@@ -41,7 +41,7 @@
     "speed": "standard",
     "fallback_credit": null
   },
-  "total_cost_usd": 0.1499674,
+  "total_cost_usd": 0.1561898,
   "skill_calls": [
     "thesis-toolkit:research-question-audit"
   ],
@@ -53,9 +53,9 @@
     "Read"
   ],
   "skill_files": [
-    "skills/research-question-audit/references/gap-and-innovation.md",
+    "skills/research-question-audit/references/audit-checklist.md",
     "skills/research-question-audit/references/question-forms.md",
-    "skills/research-question-audit/references/audit-checklist.md"
+    "skills/research-question-audit/references/gap-and-innovation.md"
   ],
   "outside_reads": 0,
   "thesis_skills_listed": [

@@ -16,9 +16,11 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 IT = Path(__file__).resolve().parent.parent
-RUNS = IT / "runs"
+# 量別的版本時設 IT12_VERSION（例如 v0.6.0）與 IT12_OUT（結果放哪個 iteration 資料夾）
+VER = os.environ.get("IT12_VERSION", "v0.5.8")
+RUNS = Path(os.environ.get("IT12_OUT", IT)).resolve() / "runs"
 WORK = Path(os.environ["IT12_WORK"])
-CWD, PROMPTS, PLUGIN = WORK / "workdir", WORK / "prompts", WORK / "wt" / "v058" / "plugins" / "thesis-toolkit"
+CWD, PROMPTS, PLUGIN = WORK / "workdir", WORK / "prompts", WORK / "wt" / VER.replace(".", "") / "plugins" / "thesis-toolkit"
 TOOLS, ALLOWED = "Skill,Read,Glob,Grep,Bash", "Skill,Read,Glob,Grep"
 STOP = threading.Event()
 ASK = {
@@ -29,13 +31,13 @@ ASK = {
                "為什麼影響整篇研究、可以怎麼改。沒有這種問題就直接說沒有。",
 }
 # 組別 → 每次用的問法
-ARMS = {"v0.5.8": ["topic", "writing", "defense"], "generic": ["generic"] * 3, "without_skill": ["topic"]}
+ARMS = {VER: ["topic", "writing", "defense"], "generic": ["generic"] * 3, "without_skill": ["topic"]}
 
 
 def build_cmd(arm, model):
     cmd = ["claude", "-p", "--model", model, "--output-format", "stream-json", "--verbose", "--no-session-persistence",
            "--setting-sources", "project,local", "--strict-mcp-config", "--tools", TOOLS, "--allowedTools", ALLOWED]
-    return cmd + (["--plugin-dir", str(PLUGIN)] if arm == "v0.5.8" else [])
+    return cmd + (["--plugin-dir", str(PLUGIN)] if arm == VER else [])
 
 
 def parse_stream(raw):
@@ -114,7 +116,7 @@ def jobs(args):
                 prompt = json.loads(m.read_text(encoding="utf-8"))["prompt"]
                 for n in (1, 2, 3):
                     c = m.parent.name
-                    out.append((c, "v0.5.8", n, f"{skill}__{c}__{n}", prompt, RUNS / "regress" / skill / c / f"run-{n}"))
+                    out.append((c, VER, n, f"{skill}__{c}__{n}", prompt, RUNS / "regress" / skill / c / f"run-{n}"))
     pick = lambda v, s: not s or v in s.split(",")
     return [(k, p, od, arm, args.model) for c, arm, n, k, p, od in out
             if pick(c, args.cases) and pick(arm, args.arms) and (not args.first or n == 1)]

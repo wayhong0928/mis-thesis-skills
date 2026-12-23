@@ -1,0 +1,30 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「是否影響」沒有交代方向，而且「影響」帶因果意味……常見錯誤：RQ2 命中第 1 條（是非問句）。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "**RQ1：符合**。已寫出「正向預測」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有清單中的任何詞彙；相近處僅有「⑤換名詞重做」，不在清單內。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

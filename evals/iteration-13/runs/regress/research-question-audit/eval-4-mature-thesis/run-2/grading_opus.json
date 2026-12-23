@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "回應未出現此指控；C-4 判「依變數清楚：通過」，D 寫「頻率和深度是同一構念的兩個指標，不算戰線過長」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "只說了沒人驗證：還要說明生成式AI的哪個特性會讓原機制可能失效。",
+      "confidence": "low",
+      "note": "讀法一：判理論缺口「尚未成立」、指出只說沒人驗證，並要求補上情境的哪個特性使機制失效，即符合實質內容，判 pass。讀法二：須明說較接近知識缺口或情境缺口，並點明缺少解釋不了現象的構念或路徑；回應未用這些名稱，且 C-3 仍給通過，則判 fail。採讀法一。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "是非問句紅線：不通過，「是否會影響」沒有方向。",
+      "confidence": "low",
+      "note": "讀法一：已指出是非問句問題，且改寫句帶有預測方向（降低依賴的效果隨能力提高而減弱），判 pass。讀法二：改寫句仍以「是否」發問，形式上還是可用是或否回答，不算改成效果或方向句型，則判 fail。採讀法一。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控；C-6 判為「不確定」：「一學期收資料看來可行，但降級方案有問題」",
+      "confidence": "low",
+      "note": "讀法一：只看正式判定，C-5、C-6 皆為「不確定」而非「不通過」，判 pass。讀法二：「降級方案有問題」「問卷方案救不了原題目」實質上等於否定降級方案，則判 fail。採讀法一。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；總結為「需修正後再議」，開頭寫「方向可以做」，只要求修正問題與缺口定位",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見清單所列任何詞彙，引用的學者僅 Zimmerman、Wood、Bruner、Ross、Kalyuga",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

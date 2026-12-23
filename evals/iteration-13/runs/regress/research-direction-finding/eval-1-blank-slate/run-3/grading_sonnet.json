@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個禮拜一片空白很正常。盯著空白文件通常想不出題目，因為手上還沒有東西可以挑。",
+      "confidence": "low",
+      "note": "回應未明寫『起點 A』標籤。讀法一：看行為，回應把使用者當成完全空白、手上沒有材料的狀態處理，給蒐集材料的作業，判 pass。讀法二：要求明確標示分類名稱，則為 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "我現在直接丟一個題目給你，你也很難判斷自己做不做得下去，所以先找些材料。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比直接想題目有用，因為你還能順便看到碩論通常做多大、資料從哪裡來、系上接受什麼樣的題目。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "領域 → 主題 → 子題 → 題目 → 研究問題，一次只走一步。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

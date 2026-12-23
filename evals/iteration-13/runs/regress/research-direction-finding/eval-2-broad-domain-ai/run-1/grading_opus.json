@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "縮小的方法是從「AI 本身」轉成**誰在用它、發生了什麼事**。",
+      "confidence": "low",
+      "note": "讀法一：只要實際做法是把使用者當成已有領域興趣（AI）、從此往下收，即算符合，判 pass。讀法二：須明確說出使用者屬於「起點 B」或「有領域興趣」，回應沒有明說，則應判 fail。此處採讀法一。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先看下面哪些會讓你想點進去讀（挑 2–4 個，不用決定）",
+      "confidence": "high",
+      "note": "表格各方向的現象都圍繞 AI，沒有回頭問想做哪個領域。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**哪幾個讓你想讀下去？** 如果有修過的課、實習或生活中的觀察跟它有關，也順便說一下。",
+      "confidence": "high",
+      "note": "回應並明說「一次只走一層」。"
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回我兩件事就好",
+      "confidence": "high",
+      "note": "結尾是請使用者回答問題與備用方案，沒有可寫進進度筆記的結論，也沒有問是否繼續下一層。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "領域 → 主題 → 子題 → 題目 → 研究問題，一次只走一層。",
+      "confidence": "high",
+      "note": "只列出五層名稱，實際只問系所階段與感興趣的方向。"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒／新瓶舊酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

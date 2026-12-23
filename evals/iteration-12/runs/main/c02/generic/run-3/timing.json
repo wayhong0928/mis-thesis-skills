@@ -6,14 +6,14 @@
     "claude-sonnet-5-6"
   ],
   "num_turns": 1,
-  "wall_seconds": 70.0,
+  "wall_seconds": 54.1,
   "usage": {
     "input_tokens": 2,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 15153,
-    "output_tokens": 1545,
+    "cache_creation_input_tokens": 7023,
+    "cache_read_input_tokens": 8236,
+    "output_tokens": 1468,
     "output_tokens_details": {
-      "thinking_tokens": 1064
+      "thinking_tokens": 1019
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -21,19 +21,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 7023,
       "ephemeral_5m_input_tokens": 0
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 1545,
-        "cache_read_input_tokens": 15153,
-        "cache_creation_input_tokens": 0,
+        "output_tokens": 1468,
+        "cache_read_input_tokens": 8236,
+        "cache_creation_input_tokens": 7023,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 0
+          "ephemeral_1h_input_tokens": 7023
         },
         "type": "message"
       }
@@ -41,7 +41,7 @@
     "speed": "standard",
     "fallback_credit": null
   },
-  "total_cost_usd": 0.0174326,
+  "total_cost_usd": 0.044073400000000006,
   "skill_calls": [],
   "tool_calls": [],
   "skill_files": [],

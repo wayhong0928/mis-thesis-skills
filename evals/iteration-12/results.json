@@ -19,13 +19,11 @@
     "without_skill|環節對不上": "2/2"
   },
   "false_alarm": {
-    "v0.5.8": "0/6",
-    "generic": "0/6",
-    "without_skill": "0/2"
+    "v0.5.8": "0/9",
+    "generic": "0/9",
+    "without_skill": "0/3"
   },
-  "halted": [
-    "c02"
-  ],
+  "halted": [],
   "d1_only": {},
   "regress_outcome": {
     "research-direction-finding": "45/45",

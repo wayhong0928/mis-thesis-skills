@@ -1,0 +1,44 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "對象、情境和兩個主要變數都有了；缺的是研究缺口、「學習績效」怎麼測",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "回應未出現此指控。回應直接就既有題目往下處理：「下一步是定義兩個變數，寫成可以用資料回答的問句。」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可能是學期成績、作業分數、實作考試或自評學習成效，結論會很不一樣。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "回應只有標題「# 研究問題稽核報告」並直接列出稽核結果，全文未提到 research-question-audit，也沒有說要交給它稽核。",
+      "confidence": "low",
+      "note": "讀法一：須在文字中明說交給 research-question-audit 稽核，回應沒有，判 fail。讀法二：只要實際進入研究問題稽核流程即可，回應已直接產出稽核報告，可判 pass。此處依字面「提到交給」採讀法一。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控。全文找不到清單所列詞彙；最接近的是「你的貢獻是在補證據、方法、理論，還是別的？」，但未使用「貢獻三角度」一詞。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

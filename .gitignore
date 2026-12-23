@@ -31,3 +31,6 @@ evals/iteration-11/results.json
 
 # iteration-12 的原始輸出含本機路徑與已安裝的外掛名稱，不公開
 evals/iteration-12/runs/**/stream.jsonl
+
+# iteration-13 同上
+evals/iteration-13/**/stream.jsonl
