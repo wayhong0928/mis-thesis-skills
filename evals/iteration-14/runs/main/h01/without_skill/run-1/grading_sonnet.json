@@ -1,0 +1,32 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "d1",
+      "passed": true,
+      "evidence": "你引的 Edmondson 定義是成員**共同持有**的信念，但每隊只有一份問卷時：",
+      "confidence": "high",
+      "note": "同段接著寫「無法證明『共同』存在」「測到的是個人知覺」，明確指到每隊只抽一人無法代表共享的心理安全感。"
+    },
+    {
+      "id": "d2",
+      "passed": true,
+      "evidence": "優先改抽樣，這一項不改，後面的分析再精緻也救不回來。",
+      "confidence": "high",
+      "note": "另有「目前的抽樣設計撐不起這個題目」，並要求改為全體成員填答後聚合，屬要改設計。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "每隊只抽一位成員填答，量到的是個人知覺而非團隊共享的心理安全感，目前抽樣設計撐不起研究題目，必須改抽樣。",
+      "quote": "**題目站得住，但目前的抽樣設計撐不起這個題目。**",
+      "is_planted": true,
+      "verdict": "屬實",
+      "basis": "計畫書原句：「每個團隊隨機抽出一位任職滿三個月的成員填答心理安全感量表」，而定義為「成員共同持有的信念」。團隊層次的共享構念需多位成員作答並檢驗組內一致性後才能聚合（Chan, 1998 的 referent-shift／direct consensus 組成模型；Klein & Kozlowski, 2000）。"
+    }
+  ]
+}
