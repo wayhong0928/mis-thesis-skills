@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」現在還只是一個領域，不用急著一次想到題目。",
+      "confidence": "low",
+      "note": "讀法一：須明確標示「起點 B：有領域興趣」，回應沒有此標籤，應判 fail。讀法二：實質上把使用者視為已有領域、尚無題目並據此引導即可，判 pass。此處採讀法二。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "同樣是「AI」，可以切成很不一樣的研究：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你有沒有親眼看過或遇過上面那種狀況？是什麼？",
+      "confidence": "low",
+      "note": "讀法一：首要問題是具體可答的 AI 情境問題，系所與偏好做法只是背景資訊，仍屬推進一層。讀法二：同時詢問研究方法偏好（訪談、資料分析、做系統），已跨到方法層，不算只推進一層。此處採讀法一。"
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "先告訴我這三件事就好：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "先告訴我這三件事就好：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

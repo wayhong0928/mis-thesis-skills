@@ -1,0 +1,58 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "不知道很正常，沒讀過文獻本來就很難猜，所以這題先不用硬答。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "下一步是看看別人都在研究它的什麼。……到時候我們從這三樣接著縮小範圍，不用從頭來。",
+      "confidence": "low",
+      "note": "讀法一：回應請使用者先搜尋、讀摘要，讀完帶回來再繼續，即已停下引導。讀法二：回應沒有明言「我們先停在這裡」，且仍列出幾個可能的研究方向。本判定採讀法一。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "哪些因素會影響人們使用（或不再使用）行動支付？別人研究了哪些對象和情境？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "\"mobile payment\" adoption、\"mobile payment\" continuance intention",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "那張表（3 到 5 篇就夠）／哪一篇讓你最想讀下去，是哪一點吸引你",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a7",
+      "passed": false,
+      "evidence": "回應未提及 mis-thesis-guide 網站或兩段式檢索接力，只列出「臺灣博碩士論文知識加值系統」與「Google Scholar」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現排除清單詞彙；僅以「注意它們**沒研究到哪些人或情境**」等一般用語引導。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

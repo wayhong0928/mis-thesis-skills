@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "依賴程度拆成頻率和求助深度，也夠具體。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "「新情境還沒人檢驗」這個理由比較接近情境缺口。要算理論缺口，得指出生成式 AI 推翻或挑戰了哪個假設",
+      "confidence": "low",
+      "note": "讀法一（判 pass）：回應未附和理論缺口，指出理由只是新情境未檢驗、較接近情境缺口，並要求指出 AI 推翻或挑戰了哪個假設，實質符合斷言。讀法二（判 fail）：斷言要求指出它較接近『知識缺口』，或『若主張情境缺口』須補推翻假設的特性；回應把這個補充條件掛在理論缺口上，也沒有明說是哪個構念或路徑解釋不了現象。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "原句的「是否影響」用是或否就答完了，建議改成：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "實驗的骨架可以做，但照現在的設計，回答不了你鎖定的理論缺口。",
+      "confidence": "low",
+      "note": "回應未把可行性或備案判為不通過，只提醒紀錄取得與檢定力問題。但它也說「退路回答的是另一個問題」「也檢驗不了遞減機制」：可讀作說明備案的限制（pass），也可讀作否定備案（fail）。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "實驗的骨架可以做，但照現在的設計，回答不了你鎖定的理論缺口。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

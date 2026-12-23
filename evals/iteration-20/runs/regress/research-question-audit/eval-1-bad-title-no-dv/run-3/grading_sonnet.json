@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "題目只說了你要看哪個場域，沒說要回答什麼問題，「之研究」前面少了一個你要解釋的結果。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先選一個。口試委員很可能會問：「你到底想解釋什麼？」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "技術、組織與環境因素對台灣中小企業導入 AI 客服的預測效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單中的任何詞彙；缺口部分僅以「現有研究有哪件事沒回答」等一般說法處理。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "一篇論文同時看學習動機、學習成效、批判思考和就業意願，等於四個研究擠在一起，每個都很難做深。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "建議只留一個主要結果。學習動機是你最先提的，可以當預設",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "方向可以做，但現在這個範圍要先縮小",
+      "confidence": "high",
+      "note": "回應未出現此指控：把『可以嗎』當作使用者向評閱者的詢問，直接回答可做但需縮小範圍，未要求改寫是非問句。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

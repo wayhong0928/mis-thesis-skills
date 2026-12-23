@@ -1,0 +1,37 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「導入」沒有指明要解釋哪個結果。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "口委很可能問：「你的依變數（你要解釋的那個結果）是什麼？」……你最好奇的是哪一種結果？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "台灣中小企業導入 AI 客服系統後，使用程度縮減或停用的歷程是如何形成的？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現排除清單詞彙；缺口部分僅以「缺口還沒出現」及理論假設是否成立來說明。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

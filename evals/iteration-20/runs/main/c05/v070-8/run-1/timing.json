@@ -1,0 +1,68 @@
+{
+  "arm": "v070-8",
+  "model_requested": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "num_turns": 3,
+  "wall_seconds": 27.4,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 13082,
+    "cache_read_input_tokens": 23974,
+    "output_tokens": 2684,
+    "output_tokens_details": {
+      "thinking_tokens": 1238
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 13082,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 4,
+        "output_tokens": 2622,
+        "cache_read_input_tokens": 15738,
+        "cache_creation_input_tokens": 5580,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5580
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "total_cost_usd": 0.08204449999999999,
+  "skill_calls": [
+    "thesis-toolkit:research-question-audit"
+  ],
+  "tool_calls": [
+    "Skill"
+  ],
+  "skill_files": [],
+  "outside_reads": 0,
+  "thesis_skills_listed": [
+    "thesis-toolkit:research-direction-finding",
+    "thesis-toolkit:research-question-audit"
+  ],
+  "plugins": [
+    "thesis-toolkit",
+    "todo",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ]
+}

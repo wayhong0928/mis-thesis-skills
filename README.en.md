@@ -24,7 +24,7 @@ Once installed, there are no commands to memorize. Say what you want in Chinese 
 | You say | Skill | What you get |
 |---|---|---|
 | "My advisor wants me to find my own topic and I have no idea where to start" | `research-direction-finding` | It first asks whether you have no direction at all, a broad field, or a topic to carve out of your advisor's project. With no direction, it gives you one task you can do today; with a broad field, a few angles to choose from. When you reach a one-sentence idea, you also get the participants, the data source, the likeliest obstacle, and a message you can send your advisor |
-| "I want to build a food bank inventory system for my thesis. Which database should I use?" | `research-direction-finding` | It first works out what research question the system answers and how to evaluate it, then gets to the technology |
+| "I want to build a food bank inventory system for my thesis. Which database should I use?" | `research-direction-finding` | A short answer to the technical question, then why building a system is not yet a research question, a few angles with the data each one needs, and one thing you can do this week |
 | "I want to study how remote work affects employee burnout. Does this topic hold up?" | `research-question-audit` | A direct answer on whether the topic works as it stands, up to four things to fix first, a reworded version, and what already holds up. Ask for the full item-by-item report if you want one |
 
 ## Installation
