@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>盲選 8 組</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--ink:#22211f;--mute:#6d6a64;--line:#dcd9d2;--on:#1f5f8b}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1b1a;--card:#252523;--ink:#eceae5;--mute:#a5a29b;--line:#3d3c39;--on:#7db8e0}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{max-width:1500px;margin:auto;padding:20px 20px 110px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:19px}
+section{display:none}section.on{display:block}
+.who{background:var(--card);border-left:4px solid var(--on);padding:4px 18px;margin-bottom:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 20px 16px;min-width:0;max-height:max(420px,calc(100vh - 350px));overflow:auto}
+article h3:first-child{position:sticky;top:0;background:var(--card);margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+article h1{font-size:19px}article h2{font-size:17px}article h3{font-size:16px}
+.student{margin:14px 0;padding:2px 14px;background:var(--bg);border-radius:8px}
+table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid var(--line);padding:4px 8px;text-align:left}
+pre{white-space:pre-wrap;background:var(--bg);padding:10px}
+blockquote{margin:0;padding-left:12px;border-left:3px solid var(--line);color:var(--mute)}
+footer{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:12px 20px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{font:inherit;padding:8px 20px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+button.sel{background:var(--on);color:var(--card);border-color:var(--on)}
+button:focus-visible{outline:3px solid var(--on);outline-offset:2px}
+#out{font-family:monospace;user-select:all}
+@media(max-width:800px){.two{grid-template-columns:1fr}article{max-height:none}}
+</style>
+<main>
+<h1>哪一份更能幫這位學生做好下一步？</h1>
+<!--CARDS-->
+</main>
+<footer>
+<button id="prev">上一組</button>
+<button data-v="左">左邊比較好</button><button data-v="差不多">差不多</button><button data-v="右">右邊比較好</button>
+<button id="next">下一組</button>
+<span id="out"></span><button id="copy" hidden>複製答案</button>
+</footer>
+<script>
+const S=[...document.querySelectorAll('section')],K='it17-blind';let i=0,a={};
+try{a=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const txt=()=>S.map((_,k)=>a[k+1]?`${k+1}${a[k+1]}`:'').filter(Boolean).join(' ');
+function show(){S.forEach((s,k)=>s.classList.toggle('on',k===i));
+document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('sel',a[i+1]===b.dataset.v));
+prev.disabled=i===0;next.disabled=i===S.length-1;
+const n=Object.keys(a).length;out.textContent=n===8?txt():`已選 ${n}／8`;copy.hidden=n<8}
+const prev=document.getElementById('prev'),next=document.getElementById('next'),out=document.getElementById('out'),copy=document.getElementById('copy');
+const go=d=>{i=Math.max(0,Math.min(S.length-1,i+d));show();scrollTo(0,0)};
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{a[i+1]=b.dataset.v;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}show()});
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(txt());copy.textContent='已複製'}catch(e){getSelection().selectAllChildren(out);copy.textContent='請按 Ctrl+C'}};
+show();
+</script>
+</html>
