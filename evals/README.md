@@ -41,9 +41,9 @@
 
 ## 每個 SKILL 留著的理由
 
-- `research-direction-finding`：一次收一層，把排除的選項記下來；資訊不足時停下來請使用者去讀文獻，沒裝時模型會繼續追問。依據是 iteration-6（0.55 對 0.98，用的是 SKILL 自己的判準）。
+- `research-direction-finding`：一次收一層；資訊不足時停下來請使用者去讀文獻，沒裝時模型會繼續追問。依據是 iteration-6（0.55 對 0.98，用的是 SKILL 自己的判準）。
 - `research-question-audit`：固定檢查缺口定位、句型與「台灣還沒人做」這類理由。依據是 iteration-6（0.67 對 1.00，同上）；找根本問題則和通用提示分不出高下。
-- `academic-writing-discipline`：檢查腳本抓字面錯誤很穩（iteration-11 是 15/15，沒有腳本的 0.5.6 是 9/15），另有台灣用語與「不要把合格的寫法判錯」的規則。
+- `academic-writing-discipline`：先跑檢查腳本並補了規則之後，字面錯誤抓到 15/15，沒先跑腳本的 0.5.6 是 9/15（iteration-11，同一批題目重測，偏樂觀），另有台灣用語與「不要把合格的寫法判錯」的規則。
 - `thesis-roadmap`：指出階段與網站頁面。只測過觸發，輸出品質沒有評測。
 
 ## iteration-5 以前

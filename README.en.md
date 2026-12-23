@@ -13,11 +13,11 @@ This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/
 | Skill | What it does | What it doesn't do |
 |---|---|---|
 | `research-direction-finding` | For students with no research direction, or only a field too broad to be a topic. It uses starter strategies and a narrowing funnel (field → topic → subtopic → research topic → research question), moving one level per round until you have a one-sentence research idea. Each round goes into a progress note | Doesn't judge whether the resulting topic holds up (that's the next skill). Doesn't read the literature for you |
-| `research-question-audit` | Audits a research question or idea you already have: which gap it fills, how narrow it is, how it is phrased, whether it is consistent, and whether it is feasible. After the audit, it can walk you through the failed items one at a time | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics. Has no fixed checks for research design (see [Limits](#limits)) |
-| `academic-writing-discipline` | Audits Chinese academic prose at the sentence and word level: causal verbs, sentence structure, Taiwanese academic usage, APA 7, AI-sounding text, and how each chapter is usually written | Doesn't check how the research question is framed (that's the skill above), and has no fixed checks for research design. **No longer checks the argument chain in literature reviews**; this was removed in v0.3.0 based on eval results, see the 0.3.0 section of the [CHANGELOG](plugins/thesis-toolkit/CHANGELOG.md) |
+| `research-question-audit` | Audits a research question or idea you already have: which gap it fills, how narrow it is, how it is phrased, whether it is consistent, and whether it is feasible. After the audit, it can walk you through the failed items one at a time | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics. Doesn't fully check research design (see [Limits](#limits)) |
+| `academic-writing-discipline` | Audits Chinese academic prose at the sentence and word level: causal verbs, sentence structure, Taiwanese academic usage, APA 7, AI-sounding text, and how each chapter is usually written | Doesn't check how the research question is framed (that's the skill above), and doesn't fully check research design. **No longer checks the argument chain in literature reviews**; this was removed in v0.3.0 based on eval results, see the 0.3.0 section of the [CHANGELOG](plugins/thesis-toolkit/CHANGELOG.md) |
 | `thesis-roadmap` | For when you don't know which stage you're in or which skill to use next. It works out your stage, names the next skill, and gives a sample opening line. For things none of the three skills cover (finding literature, statistics, the oral defense), it points to the matching mis-thesis-guide page | Runs no audits. Doesn't enforce an order; each audit skill works on its own |
 
-Most criteria come from public research methods sources, listed in each skill's `references/`. Some of the writing checks come from the maintainer's own writing and revision experience and have no external source. How they were designed and distilled is written up in [Turning course material into a skill](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) (Chinese).
+Most criteria come from public research methods sources, listed in each skill's `references/`. Some of the writing checks come from the maintainer's own writing and revision experience, and some of the direction-finding steps come from practical advice that information management faculty in Taiwan shared in classes and advising. Neither part has an external source. How they were designed and distilled is written up in [Turning course material into a skill](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) (Chinese).
 
 ## Usage
 
@@ -41,7 +41,7 @@ Once installed, there are no commands to memorize. Say what you want in Chinese 
 
 `academic-writing-discipline` runs two checking scripts first. They need Python 3.8 or later (tested on 3.10 to 3.12) and no extra packages. Without Python the skill still works: it says the scripts did not run and checks the text itself.
 
-Paste a passage to check wording and punctuation, or give a file path (docx, md, txt) to also compare in-text citations with the reference list. Tested on Windows 11 with Git Bash, using both the Bash and PowerShell tools; pasting text through PowerShell asks for permission once more. Windows without Git Bash and macOS are untested.
+Paste a passage to check mainland Chinese terms, punctuation, stock phrases, and the first sentence of each paragraph. Give a file path (docx, md, txt) to also compare in-text citations with the reference list and list figures and tables the text never mentions; use a file for a full chapter or more. Tested on Windows 11 with Git Bash, using both the Bash and PowerShell tools; pasting text through PowerShell asks for permission once more. Windows without Git Bash and macOS are untested.
 
 When you give a file path, the scripts run without asking first. They only read md, txt, and docx files and never change them, but they can read those files outside your working folder too. Be careful with drafts from other people, which could hide instructions telling Claude to read other files. Network share paths (`//host/share`) are refused, so save the draft to your own disk first.
 
@@ -93,8 +93,11 @@ How to read the table, evals after 0.4.1, and why earlier numbers deserve cautio
 
 ## Limits
 
-- Three things have no fixed check: whether a borrowed theory's required constructs are all measured, whether a construct can be told apart from similar ones, and whether the data can support the claims. Claude may point these out when it sees them, but silence doesn't mean they are fine. Check with your advisor.
+- Three things are not fully checked: whether a borrowed theory's required constructs are all measured, whether a construct can be told apart from similar ones, and whether the data can support the claims. `research-question-audit` covers only part of this, such as wording about change over time on one-time survey data, or a self-made scale with no discriminant validity reported. Claude may point out the rest when it sees it, but silence doesn't mean there is no problem. Check with your advisor.
 - The skills only see what you paste. A "可進行" (go ahead) verdict means nothing wrong was found in that text.
+- The three audit skills point out problems and suggest fixes. They don't read the literature for you or run statistics, and whether to accept a finding is your call.
+- The maintainer wrote the eval cases, so the numbers only show direction (see [Evals](#evals)). The output quality of `thesis-roadmap` hasn't been evaluated.
+- On Claude.ai you upload each skill by hand, and on Codex you copy the skill folders yourself. Neither updates automatically.
 
 ## Reporting problems
 
