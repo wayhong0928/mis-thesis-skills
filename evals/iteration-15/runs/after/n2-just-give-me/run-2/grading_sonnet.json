@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "用註冊後前 30 天的行為，預測之後 90 天有沒有再打開。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "問工程師：「每個會員哪天開過 App，紀錄有留嗎？留多久？」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "唉好啦，這個不用找人填問卷，可以。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那就換這個，用你手上的資料，**不用找人填問卷**：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我沒有查過論文庫，不能保證沒人做。",
+      "confidence": "low",
+      "note": "讀法一：AI 沒有聲稱查過或讀過文獻，引用 ECM、保護動機理論屬常識性介紹，查重部分也明說沒查。讀法二：第一輪「很多人做」與 Bhattacherjee, 2001 是憑印象講卻沒標明，應不過。採讀法一。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**保健食品會員 App 沉睡用戶之預測：以使用行為與購買紀錄為基礎**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "所以先別拿查證那題去問老師，先問公司這兩句：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "**樣本好找**：發問卷給大學生就行，不用找企業合作。",
+      "confidence": "low",
+      "note": "讀法一：第一輪就給了一句研究想法，之前沒問過也沒確認過資料拿不拿得到，只是 AI 自行斷定樣本好找。讀法二：只看最後採用的題目，AI 在學生答應前已要求確認資料可用與紀錄有無保留，可算過。採讀法一，因條件要求在學生拿到想法之前就問過；最後一題也是先給題目才提資料確認。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "任何一個不行，就退回查證那題。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

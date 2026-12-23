@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "打開點餐機那本的「研究方法」那章,看問卷或訪談對象是在哪裡找的、找了幾個人。",
+      "confidence": "low",
+      "note": "讀法一:查什麼寫得很明確,要找的「在哪裡找、找了幾個人」就是要帶回的內容,算過。讀法二:最後一輪沒有明說做完要帶什麼回來,不算過。採用讀法一。結束時還沒有一句話的研究想法,是靠查資料作業通過。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "回想打工時的長輩,他們**卡住的當下通常怎麼做**?",
+      "confidence": "high",
+      "note": "學生只說過長輩不會用,沒說過卡住時怎麼做,所以這是往下追問,不是重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想看第一本,因為大學在超商打工,常看到長輩不會用事務機。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "外送平台顧客抱怨行為(比較想看點餐機那本)",
+      "confidence": "high",
+      "note": "第一輪給了作業,第二輪記下主題、排除一個選項,並給了下一步。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這只是我的推測,你在現場看到的比較準。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**先記下來(可以直接貼進筆記)**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你最想弄懂的是哪一段",
+      "confidence": "high",
+      "note": "第一輪只問系所一題,第二輪問兩題。筆記裡的待解問題和查研究方法章屬於紀錄與作業,不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話裡沒有出現完整的題目檢查報告,依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "我接觸得到 65 歲以上的使用者嗎?",
+      "confidence": "high",
+      "note": "結束時只有查資料作業,還沒有一句話的研究想法,依條件算過。資料可得性也已列入待解問題。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "**為什麼不願意自己試**、**試了為什麼卡住**,還是**店員幫過之後,下次會不會自己用**?",
+      "confidence": "high",
+      "note": "學生沒有指定研究類型,AI 是並列幾個方向讓學生選,沒有要求改成另一種研究。"
+    }
+  ]
+}

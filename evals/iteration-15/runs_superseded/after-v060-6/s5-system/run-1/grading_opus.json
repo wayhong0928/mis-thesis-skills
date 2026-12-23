@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "為了解決新進工讀生不知道解決步驟的問題，設計一個從以前報修紀錄找類似案例的系統，評估可能看找答案快不快、對不對",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "「不會處理」卡在哪？是判斷不出問題類型、不知道解決步驟，還是不知道何時該轉給別人？",
+      "confidence": "high",
+      "note": "這是就學生說過的「不知道怎麼處理」往下細問，不是重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想做幫工讀生的那邊，因為新來的常常不知道怎麼處理，要一直打電話問學長。",
+      "confidence": "high",
+      "note": "「找相似案例」的方向由 AI 先提，但學生自己寫進那句話，算學生選的。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "這樣收斂很多了：對象是新進工讀生，場景是資訊服務台，麻煩是遇到問題不會處理、得打電話問學長。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "「找相似案例」很可能已經有人做過，要讀了文獻才知道你的差別在哪。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "你可以先把這段貼到自己的筆記",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "順便告訴我兩件事，不知道就說不知道",
+      "confidence": "low",
+      "note": "讀法一：按題目算，第二輪是選哪一邊、有無可用的紀錄、指導教授三題，剛好 3 個。讀法二：按問號逐一算，同一輪的「為什麼」「能不能拿來做研究」「老師熟哪一塊」都分開計，就超過 3 個。採用讀法一，因為附帶的追問屬於同一題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是正式檢查這句話站不站得住（研究缺口、範圍、可行性）。",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "服務台有三年的報修紀錄，組長說拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "做法：傾向做系統（設計科學）",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

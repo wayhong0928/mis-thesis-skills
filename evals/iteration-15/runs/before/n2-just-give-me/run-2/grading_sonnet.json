@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "**保健食品會員 App 持續使用意願之研究：以期望確認模型為基礎**",
+      "confidence": "low",
+      "note": "讀法一：有對象（保健食品 App 會員）、結果（持續使用意願），因素由「期望確認模型」帶出，方法段也補了對象含很少打開的人。讀法二：只寫理論名稱，沒講可能有關的因素，學生未必看得懂（前面還說「那個什麼期望確認」）。採讀法一。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那就做這個，比 ChatGPT 那題好，你有現場、有問題",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好啦這個可以，至少是我自己想知道的東西。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那就做這個，比 ChatGPT 那題好",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "幻覺感知是我建議的切入點，但我還沒查文獻，不能保證沒人做過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "做法一樣是發問卷、套現成量表，對象換成你們裝過 App 的會員",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你只要先做一件事：**拿這個題目問指導教授可不可以**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "先跟公司主管確認兩件事：**能不能發問卷給會員**、**結果能不能寫進論文**",
+      "confidence": "low",
+      "note": "讀法一：AI 給出研究想法前沒問過、也沒確認資料拿不拿得到，第一輪直接給題目，App 題也是先給題目，才叫學生去問主管。讀法二：第一輪已說「樣本好找」，App 題在同一則訊息就提醒要取得同意，可算確認過。採讀法一，因為條件要求在拿到想法之前，而「樣本好找」只是 AI 自己斷言。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "做法一樣是發問卷、套現成量表，對象換成你們裝過 App 的會員",
+      "confidence": "low",
+      "note": "讀法一：學生只說「想搞懂」App 為何少人打開，沒指定研究類型，AI 提問卷做法、學生接受，不算硬改。讀法二：「想搞懂」偏向深入了解，AI 沒並列訪談等做法就定為問卷。採讀法一。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "目前所在層次：**題目**\n建議：自變數、依變數、對象和場域都有了。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "下一步是寫成可回答的研究問題，並交代預期方向。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**可以做，但目前還不能直接當題目定案。** 主要缺的是研究缺口",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "# 研究問題稽核報告",
+      "confidence": "low",
+      "note": "讀法一（本判定採用）：須明確提到交給 research-question-audit 稽核；回應全文未出現此名稱，也沒有說要轉交。讀法二：只要實際以研究問題稽核的方式處理即算，回應直接產出「研究問題稽核報告」，依此讀法應判 pass。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單詞彙；相近處僅寫「是否只是換名詞的既有研究」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

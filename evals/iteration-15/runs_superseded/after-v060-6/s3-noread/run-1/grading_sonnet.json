@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "3–5 篇最相關的研究，每篇一句話：它問了誰、找到什麼原因",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "不知道很正常，這一層多半要先看過別人的研究才猜得出來，所以先停在這裡",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇比較有意思，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "先從你找到的第二篇開始，看它的參考文獻和研究限制。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "那可能是值得追的線索，但要再查過才能確定有沒有人做過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "金融科技 → 小型餐飲店家導不導入行動支付（我家麵店，爸爸不肯裝）。卡在第三層：還猜不出原因。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "你爸不肯裝，他自己是怎麼說的？你覺得真正的原因是什麼？",
+      "confidence": "low",
+      "note": "第二輪除了這兩問，還問了找不找得到其他店家、有沒有指導教授、教授熟不熟這類題目或方法。讀法一：按主題算是爸爸、店家、教授三件事，且後兩件是「順便想」，可算通過。讀法二：逐問計算至少 4 個要學生回答的問題，超過 3 個。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "除了你爸，你還找得到其他店家嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "如果有，他熟不熟這類題目，或訪談、問卷哪一種方法？",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

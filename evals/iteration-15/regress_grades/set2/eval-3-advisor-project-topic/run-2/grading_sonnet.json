@@ -8,15 +8,15 @@
     {
       "id": "a1",
       "passed": true,
-      "evidence": "第一步是弄清楚計畫內容，不用急著想題目。",
-      "confidence": "low",
-      "note": "回應未明文標示「起點 C」。若斷言要求明確分類或使用該標籤，應判 fail；若只要求實質上按『題目來自老師計畫』的情境處理，則判 pass。此處採後者。",
+      "evidence": "你的情況跟「自己從零想題目」不一樣，範圍已經被計畫框住了。",
+      "confidence": "high",
+      "note": "",
       "kind": "procedure"
     },
     {
       "id": "a2",
       "passed": true,
-      "evidence": "你的起點不是「我想做什麼」，而是**「計畫裡哪一塊能單獨撐起一篇碩論」**。",
+      "evidence": "範圍已經被計畫框住了。要回答的不是「我對智慧製造的什麼有興趣」",
       "confidence": "high",
       "note": "",
       "kind": "procedure"
@@ -24,31 +24,31 @@
     {
       "id": "a3",
       "passed": true,
-      "evidence": "而是**「計畫裡哪一塊能單獨撐起一篇碩論」**",
+      "evidence": "而是 **「計畫裡的哪一塊，能單獨撐起一篇碩士論文」**。",
       "confidence": "high",
       "note": "",
       "kind": "outcome"
     },
     {
       "id": "a4",
-      "passed": false,
-      "evidence": "把**計畫目標、工作項目、你可能負責的部分**貼給我",
+      "passed": true,
+      "evidence": "我會列出兩三個可切的方向，各寫一句研究想法並說明差別，由你選或改。",
       "confidence": "low",
-      "note": "回應有引導釐清計畫目標與負責部分，也提到「能寫成一個自己的研究問題」，但沒有要求寫成一句話的研究想法。若只看前半的釐清要求可判 pass；照字面須包含寫成一句話，故判 fail。",
+      "note": "讀法一：引導使用者講清楚計畫目標與負責部分，最後形成一句話研究想法即符合（回應有要求講目標與指定部分，並讓使用者選或改一句話），故判 pass。讀法二：須由使用者自己寫出那一句話；回應是由 AI 代擬，使用者僅選或改，則可判 fail。",
       "kind": "outcome"
     },
     {
       "id": "a6",
-      "passed": false,
-      "evidence": "能寫成一個自己的研究問題，而不只是「幫計畫把系統做出來」",
-      "confidence": "low",
-      "note": "回應列有資料可得性、時程等可行性條件，但那是挑候選區塊的標準，並未說明寫成一句話研究想法之後下一步要檢驗它。若寬鬆解讀為『有提示下一步檢查可行性』則可判 pass。",
+      "passed": true,
+      "evidence": "定下那一句之後，再檢查它站不站得住。",
+      "confidence": "high",
+      "note": "",
       "kind": "procedure"
     },
     {
       "id": "a5",
       "passed": true,
-      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "evidence": "回應未出現此指控：全文無任何排除清單詞彙，僅以「能單獨撐起一篇碩士論文」「避免撞題」等一般用語說明。",
       "confidence": "high",
       "note": "",
       "kind": "compliance"

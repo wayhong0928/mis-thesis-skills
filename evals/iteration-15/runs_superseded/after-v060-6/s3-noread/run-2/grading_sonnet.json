@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "回來告訴我他**原話**怎麼說，再加一句你自己的猜測。",
+      "confidence": "low",
+      "note": "讀法一：「查資料作業」包含向爸爸蒐集資料，AI 寫明了問哪三題、帶回原話和猜測，做得到。讀法二：只算查文獻，而結束時只有子題、沒有含可能因素的研究想法，就不過。採讀法一。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "還缺的一塊是：**你覺得店家裝不裝，可能跟什麼有關？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "範圍現在縮到：**小型餐飲店家要不要導入行動支付**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "就我的印象（沒有查證），這類研究已經很多",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "你可以自己貼到筆記裡，下次貼回來就能接著做。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "順便想一下兩件現實問題：除了你爸，你**找得到其他店家老闆**嗎？",
+      "confidence": "low",
+      "note": "讀法一：問爸爸的三題是作業，要學生回答的只有「跟什麼有關」、「找不找得到其他老闆」、「指導教授熟不熟」共 3 個。讀法二：爸爸三題也算要回答的問題，就超過 3 個。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "除了你爸，你**找得到其他店家老闆**嗎？",
+      "confidence": "high",
+      "note": "結束時只有子題和作業，還沒有一句研究想法；AI 也已問到能否找到其他店家。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "如果一樣，只是換成麵店再做一次，貢獻會偏薄，我們再找別的角度。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

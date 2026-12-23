@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "**3～5 篇**最相關的論文，每篇一句話：它做了什麼、跟你想做的有什麼關係",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "現在缺的是資訊，我先不往下問了。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想看第一本，因為我在超商打工時，很多長輩都不會用事務機",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步是讀文獻，看別人發現高齡者**卡在哪些地方**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "有沒有人做過**超商事務機**？（我沒有查過，不知道有沒有）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前可以先記成這樣，直接貼進 Notion 或 Obsidian 就行",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**那位長輩要辦什麼事、卡在哪裡、後來怎麼解決？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "- 子題：（待定）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

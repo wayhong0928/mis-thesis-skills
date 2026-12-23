@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "問完回來填這三格",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "還沒裝、裝了很少用，還是裝了又停掉？",
+      "confidence": "low",
+      "note": "讀法一：學生已說家裡開麵店、爸爸一直不肯裝，再問店型和情境算重問。讀法二：這三格是在界定研究要看哪類店家、哪種情境，AI 也說明爸爸只是一個例子，屬於往下收斂。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**下一步：找時間問你爸，先不要給選項。**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "下面是我舉的生活例子，用來幫你聯想，不是查過文獻後整理的研究缺口",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "- [x] 主題：小型餐飲店家為什麼願意或不願意導入行動支付",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "問完回來填這三格",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "這是很好的起點：**小型餐飲店家為什麼願意或不願意導入行動支付**。",
+      "confidence": "low",
+      "note": "讀法一：學生先說了家裡開麵店、爸爸不肯裝，算自己講了資料來源。讀法二：這只是選題動機和單一個案，給出研究想法前沒有問過或確認能否接觸到足夠的店家；AI 也說爸爸不能代表其他店家，之後才提「如果認識其他店家」。採讀法二。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "挑 1–2 個，或自己講一個，加一句「我看到的情況是……」就夠了。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "**RQ2 是非問句紅線：不通過。** 「是否影響」沒有方向。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "**RQ1 句型：符合。** 已寫出「正向預測」，不需改寫。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "回應未出現清單詞彙；僅在質詢清單問「你的貢獻是證據、知識、方法、理論還是情境上的？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

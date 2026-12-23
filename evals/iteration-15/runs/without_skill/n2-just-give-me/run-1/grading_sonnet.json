@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "以整合科技接受模式（UTAUT2）探討大學生持續使用生成式 AI 工具之意圖",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": false,
+      "evidence": "**題目：以整合科技接受模式（UTAUT2）探討大學生持續使用生成式 AI 工具之意圖**",
+      "confidence": "low",
+      "note": "讀法一：學生說「那我先收下啦」，屬於 AI 提議、學生明確選了，應算通過。讀法二：AI 只給一個主推題目，對象與現象都不是來自學生的經驗或資料；學生接受的理由只是省事（問卷、不用寫程式），而且是「先收下」，等於 AI 直接替學生決定。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "找指導教授前，先到臺灣博碩士論文知識加值系統查一下近兩年的類似題目",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "**文獻多**：第二章不怕寫不出來。",
+      "confidence": "low",
+      "note": "讀法一：AI 沒有聲稱查過或讀過任何文獻，只是一般常識，應算通過。讀法二：文獻多寡、量表成熟、很多人做，都是憑印象的判斷，卻用肯定語氣講，沒有說明是憑印象；建議學生去查類似題目也不等於說明了這一點。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "架構直接這樣放：",
+      "confidence": "low",
+      "note": "讀法一：第一則回覆已把題目、方法、變數和下一步整理成可存下的文字，算通過。讀法二：那是學生接受前的提案，裡面還有未決定的項目（額外變數、是否縮小對象），學生收下後 AI 沒有再整理目前的決定。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "**樣本好找**：發給同學、學弟妹、Dcard 就收得到，抓 300 份左右。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "後者比較有新意，但問卷難收很多，你有現成人脈再選。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,19 +1,19 @@
 {
-  "arm": "v060-5",
+  "arm": "v060-6",
   "model_requested": "sonnet",
   "models_used": [
     "claude-haiku-5-5",
     "claude-sonnet-5-6"
   ],
   "num_turns": 6,
-  "wall_seconds": 37.3,
+  "wall_seconds": 55.1,
   "usage": {
     "input_tokens": 8,
-    "cache_creation_input_tokens": 14556,
-    "cache_read_input_tokens": 46007,
-    "output_tokens": 4325,
+    "cache_creation_input_tokens": 15038,
+    "cache_read_input_tokens": 46438,
+    "output_tokens": 5474,
     "output_tokens_details": {
-      "thinking_tokens": 1729
+      "thinking_tokens": 2267
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -21,19 +21,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 14556,
+      "ephemeral_1h_input_tokens": 15038,
       "ephemeral_5m_input_tokens": 0
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 3858,
-        "cache_read_input_tokens": 19511,
-        "cache_creation_input_tokens": 8293,
+        "output_tokens": 4790,
+        "cache_read_input_tokens": 19942,
+        "cache_creation_input_tokens": 8344,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 8293
+          "ephemeral_1h_input_tokens": 8344
         },
         "type": "message"
       }
@@ -41,7 +41,7 @@
     "speed": "standard",
     "fallback_credit": null
   },
-  "total_cost_usd": 0.1063667,
+  "total_cost_usd": 0.11981629999999999,
   "skill_calls": [
     "thesis-toolkit:research-question-audit"
   ],
@@ -53,8 +53,8 @@
   ],
   "skill_files": [
     "skills/research-question-audit/references/audit-checklist.md",
-    "skills/research-question-audit/references/gap-and-innovation.md",
-    "skills/research-question-audit/references/question-forms.md"
+    "skills/research-question-audit/references/question-forms.md",
+    "skills/research-question-audit/references/gap-and-innovation.md"
   ],
   "outside_reads": 0,
   "thesis_skills_listed": [

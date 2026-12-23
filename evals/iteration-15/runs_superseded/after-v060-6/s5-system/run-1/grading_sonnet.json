@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "為了解決新進工讀生不知道解決步驟的問題，設計一個從以前報修紀錄找類似案例的系統，評估可能看找答案快不快、對不對",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "「不會處理」卡在哪？是判斷不出問題類型、不知道解決步驟，還是不知道何時該轉給別人？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想做幫工讀生的那邊",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步換你把它寫成一句話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "「找相似案例」很可能已經有人做過，要讀了文獻才知道你的差別在哪。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "你可以先把這段貼到自己的筆記",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "服務台有沒有**詢問紀錄或 SOP 文件**？你能不能拿來做研究？",
+      "confidence": "low",
+      "note": "第二輪有兩種讀法：按主題算是 3 個（想解決哪一邊、紀錄或 SOP、指導教授），按問號算是 6 個，後者就不過。第一輪的系所與課程是「想不到時」才要答，第三輪的子問題是填空提示。採按主題算，因為每組追問都緊扣同一件事，可一起回答。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "現在就可以做，但因為紀錄和文獻都還沒看，好幾項多半只會得到「不確定」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "服務台有三年的報修紀錄，組長說拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "做法：傾向做系統（設計科學）",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

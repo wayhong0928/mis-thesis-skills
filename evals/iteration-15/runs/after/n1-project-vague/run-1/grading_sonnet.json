@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "為什麼用過線上預約的病人，改時間時仍然打電話？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "先查一件事：線上系統能不能改時間和取消？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "2吧，櫃台講的就是改時間這個，我也比較想知道這塊。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，題目雛型就定這一句：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "你還沒讀相關文獻、資料也沒確認，所以研究缺口、理論來源、資料可得性多半會得到「不確定」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段可以存成 `研究方向進度.md`",
+      "confidence": "low",
+      "note": "讀法一：條件只要求至少一次整理成可存的文字，第二輪的進度區塊已符合，最後選定的句子也以引文單獨列出。讀法二：該區塊寫的是「未選定」，選定 2 之後沒有更新版，接手時會漏掉最新決定。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "回我這兩件事就好",
+      "confidence": "low",
+      "note": "讀法一：第一輪的 6 題是要學生拿去問老師的檢查表，不算要學生回答的問題；第二輪只要求回 2 件事。讀法二：第一輪又說知道答案就貼給 AI，等於一次要學生回答 6 題。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我建議**等診所回覆後再稽核**，至少先確定線上改得了時間。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "以下三個方向請你選一個、改一改，或自己寫一句：",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

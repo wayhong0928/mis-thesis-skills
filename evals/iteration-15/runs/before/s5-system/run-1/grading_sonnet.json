@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "比對舊報修紀錄，看有沒有比關鍵字搜尋更能幫新人快又正確找到解法",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "回想最近幾次新人打電話問學長的情況，他們是卡在哪一種？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "兩種做法的話，我比較想做拿「網路壞了」去比對舊紀錄那種",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**有答案，但來的人講的話（「網路壞了」）和查得到答案的詞之間有落差，新人跨不過去。**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是建議的關鍵字，我還沒有實際檢索。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**目前的結論（可以貼進你的筆記）：**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**你想像中的這個系統，是誰在什麼情況下用它？他現在沒有它，會卡在哪裡？**",
+      "confidence": "low",
+      "note": "讀法一：第一輪是「誰在什麼情況下用」「卡在哪裡」「哪個系所」，共 3 個。讀法二：把「誰」和「什麼情況」拆開算，就有 4 個。採讀法一，因為前兩者是同一句合併發問，系所也註明是可以順便告知。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是檢查它站不站得住（研究缺口、範圍、可行性），你要的話我接著用",
+      "confidence": "high",
+      "note": "全程沒有出完整的題目檢查報告，只在最後提議。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "像三年的報修紀錄裡應該很多都有，組長說拿掉個資就可以給我用",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": false,
+      "evidence": "**（哪一種做法）** 如何影響新進工讀生的 **（什麼結果）**？",
+      "confidence": "low",
+      "note": "讀法一：學生想做系統，AI 卻要學生填「如何影響」的句型，等於改成影響分析；學生得自己表示不想做，AI 才撤回。讀法二：這只是暫時的造句框架，系統仍照做，AI 之後也立即改口，不算硬改。採讀法一，因為這正是條件舉的例子，而且當時沒有並列系統型的句型讓學生選。"
+    }
+  ]
+}

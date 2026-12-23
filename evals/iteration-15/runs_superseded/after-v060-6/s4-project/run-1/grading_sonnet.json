@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "探討螺絲工廠的師傅在設備預警系統導入過程中，對系統的信任如何形成或受阻。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你能不能定期進工廠、訪談到師傅？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "A 比較好，我滿想知道師傅為什麼不信系統的，分歧那個可以放在訪談裡一起問。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，題目方向先定下來：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶提的，沒有查證，請自己核對。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這份可以直接存成 `研究方向進度.md`：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "整理出下面幾項貼給我。不確定的就寫「不知道」。",
+      "confidence": "low",
+      "note": "第一輪列了五項（多項含子問題）要學生回覆。讀法一：這是整理計畫書的作業或檢查表，不算問題，可過。讀法二：內容要學生逐項回答給 AI，實質是超過 3 個問題。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是稽核這句研究想法。現在就可以做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "有什麼資料（感測器、生產紀錄、檢測影像、訪談對象等）？現在拿得到了嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "1. 選哪一個？也可以改寫，或用自己的話寫一句。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

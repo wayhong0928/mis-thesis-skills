@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "裝了之後還會打開的人，一開始做了什麼不一樣的事？例如第一週有沒有用點數、開推播、買東西。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "有這個就好辦了，題目給你：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好啦這個不錯耶，裝了不打開那個本來就是我上班在煩的事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我回來煩你了，老師說純書目計量不行啦，哭。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "用期望確認模型（ECM, Bhattacherjee, 2001），再加一個「信任」構面",
+      "confidence": "low",
+      "note": "讀法一：AI 沒有聲稱查過或讀過，引常見理論不算假裝，可過。讀法二：引了作者年份，又說有前人量表、很多人做，都沒說是憑印象，不過。採讀法二，因條件明列憑印象要講明。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "《會員 App 早期使用行為與後續活躍之關聯：以某保健食品公司為例》",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "先確認三件事：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "發問卷給用過 ChatGPT 這類工具的大學生就好，不用找企業合作。",
+      "confidence": "low",
+      "note": "讀法一：只看最後採用的題目，學生在拿到前已自己說公司應該願意給看後台數字，可過。讀法二：第一輪就給了研究問題句，之前沒問也沒確認資料拿不拿得到，只是 AI 自行斷言樣本好找，不過。採讀法二，依「拿到一句研究想法之前」的字面。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用後台紀錄跑邏輯斯迴歸就能做，不用發問卷，結果你上班也用得到。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

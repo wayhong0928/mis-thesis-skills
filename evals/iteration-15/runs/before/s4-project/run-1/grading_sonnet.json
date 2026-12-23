@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "螺絲工廠師傅收到設備預警時，如何決定要不要去檢查？不照警報行動時，理由是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "**你最想看到師傅「做到什麼」或「怎麼想」？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我最在意的是系統裝好以後，師傅看到警報會不會真的照著去檢查",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**依變數這項可以過了**：師傅收到警報後，有沒有照著去檢查。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是建議的檢索方向，我沒有實際搜尋過",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "| 研究問題 | **有雛型**：如何決定要不要檢查、不照做的理由 |",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "先不用想理論，從你知道的現場回答這兩題：",
+      "confidence": "low",
+      "note": "讀法一：第四輪是兩題編號問題加一題警報時程，共 3 題；報告裡的「預期質詢清單」是口試預演，不要求當下回答。讀法二：把子問句拆開計算，或把質詢清單算進去，就超過 3 題。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": false,
+      "evidence": "以下暫時當成「探討螺絲工廠師傅對設備預警系統的採用」來檢查。這句是我代擬的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "2. 那一塊的資料從哪裡來，什麼時候拿得到？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "比較適合**訪談加現場觀察的質性個案研究**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "中型公司的資深與新進客服，在使用 AI 草擬回信時，如何看待並處理 AI 寫的草稿？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "因為「弄清楚原因、了解他們怎麼想」其實可以走兩條路",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "對，就是這個，我想知道的就是他們怎麼看那些草稿",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，先停在這裡。題目定為看他們**怎麼看、怎麼處理那些草稿**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "你還沒讀相關文獻、訪談管道也沒確認",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "回來時把筆記和讀到的重點一起貼上，我們再檢查這個題目站不站得住。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "**你比較想走哪一條？** 原公司除了發問卷，能不能讓你訪談幾位資深和新進客服？",
+      "confidence": "low",
+      "note": "第二輪有兩種讀法：(1) 按編號算是 3 項，符合；(2) 按實際要學生回覆的事算，第 1 項含「走哪一條」與「能否訪談」兩問，加上寫一句話、老師熟哪條路線，共 4 個。採用 (2)，因為兩問彼此獨立，寫一句話也需要學生當場回覆，不是課後作業。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你可以現在就檢查，也可以先去查文獻再回來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "問卷的話可以請原公司幫忙發，大概六十個客服，另外我也認識兩家別的公司。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "我比較想走訪談那條，因為我就是想知道他們到底怎麼想",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

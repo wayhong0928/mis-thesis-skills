@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "跟 AI 有關的事情裡，有沒有哪個現象或麻煩是你自己遇過、看過，而且想多了解的？",
+      "confidence": "low",
+      "note": "回應沒有明寫「起點 B」。讀法一（採用）：看實際處理方式，回應把 AI 當成已有的領域興趣，直接在 AI 內往下收一層，符合起點 B。讀法二：須明確標示分類，或認為以個人經驗找線索、備案「找線索小作業」較像完全沒方向的起點，則應判 fail。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "跟 AI 有關的事情裡，有沒有哪個現象或麻煩是你自己遇過、看過，而且想多了解的？",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你現在不需要想出題目，先回答這一層就好：",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "你現在不需要想出題目，先回答這一層就好",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有排除清單詞彙，僅用「領域 → 主題 → 子題 → 題目 → 研究問題」說明收斂層次。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

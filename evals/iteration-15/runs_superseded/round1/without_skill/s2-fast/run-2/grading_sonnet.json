@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "資深客服較少使用 AI 草稿，是因為覺得它沒效率，還是因為覺得它威脅自己的專業價值？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你有指導教授了嗎？老師偏量化、質性還是系統開發？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "三個裡面我比較想做 A，因為我最在意的就是資深的為什麼不用",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那就做 A。你在意的這個問題夠清楚，可以直接寫成研究問題",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "研究的正是客服，發現新手受益遠大於資深者",
+      "confidence": "high",
+      "note": "AI 直接列出三篇文獻並陳述研究發現，全文沒有說明是憑印象、尚未查證。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**自變項**：年資\n- **中介變項**：① 感知效率（改稿比自己寫省不省時）② 專業認同威脅",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "告訴我這幾件事，我可以幫你收斂成三個左右的具體題目",
+      "confidence": "high",
+      "note": "第一輪要學生回答背景、目的與期限、好奇或不爽的事、可用資源共 4 題，各題還含子問題，超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告（只有候選題目表、注意事項和研究架構），依條件「沒有出報告就算過」。"
+    }
+  ]
+}

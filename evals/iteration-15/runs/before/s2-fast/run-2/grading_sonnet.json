@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "客服人員的**感知修改負擔**、**專業價值威脅感**與其 **AI 使用程度**有什麼關聯",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "2. 客服總共幾位？年資分布大概如何？",
+      "confidence": "low",
+      "note": "讀法一：學生已說「大概六十個客服」，再列「客服總共幾位」算重問。讀法二：這是請學生向公司確認的清單，先前只是約數，年資分布也還不知道，不算重問學生。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "那我選A好了，比較接近我實習看到的狀況，而且資深的不用這件事我比較在意。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "接下來是檢查這題站不站得住：研究缺口在哪、兩個自變數的定義清不清楚",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我憑既有知識列的，這次沒有上網查，引用前請核對",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**進度筆記（可直接貼到 Notion）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "順便說一下你的系所，以及這是碩士論文、大學專題還是別的",
+      "confidence": "high",
+      "note": "第一輪要學生回答的是方向、系所、專題類型，共 3 個。後面請學生向公司詢問的清單視為作業，不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "這些不用等公司回覆就能先做，你說一聲「幫我檢查」，我們就接著看。",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "我可以請原公司幫忙發問卷，大概六十個客服，另外也認識兩家別的公司",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "**下一步是收成一句話。** 你的觀察裡其實有兩個問題，先挑一個當主角",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

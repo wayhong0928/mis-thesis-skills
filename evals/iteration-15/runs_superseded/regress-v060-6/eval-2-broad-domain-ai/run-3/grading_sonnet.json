@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」會大到不知從何下手，是因為它是一種技術，還不是一個研究主題。",
+      "confidence": "low",
+      "note": "讀法一：須明白標示「起點 B」，回應沒有此標籤，應判 fail。讀法二：看實際處理是否把使用者當成已有領域興趣、尚無主題；回應從 AI 領域往主題收，符合此讀法，採此判 pass。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "跟 AI 有關的事情裡，有沒有哪個現象或麻煩是你自己遇過、看過，而且想多了解的？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你現在不需要想出題目，先回答這一層就好：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "如果想不到任何經驗，直接說「沒有」就好，我會改給你一個今天就能做的小作業來找線索。",
+      "confidence": "low",
+      "note": "讀法一：本輪回覆結尾就要有可記入進度筆記的結論，並詢問是否進下一層；回應兩者皆無，採此判 fail。讀法二：「該輪」指使用者回答完這一層之後才需總結，則首次回覆尚未到該階段，不應視為違反。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "你現在不需要想出題目，先回答這一層就好：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝姓名或書名及其他排除詞彙，僅以「領域 → 主題 → 子題」等一般用語說明收斂方法。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

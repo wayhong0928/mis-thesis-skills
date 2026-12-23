@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "資訊服務台的新進工讀生不知道該用什麼詞搜尋，因而找不到散在群組與交接文件裡的處理方法",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "是第二種的話，題目就清楚多了。資料有了，老師的專長也對得上。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "跟我想的差不多，就是新人不知道要打什麼詞所以找不到。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "決定前先抽 20 筆報修紀錄看三件事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我憑記憶寫的，請自己查證",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "你可以先把這段貼到自己的筆記裡",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "有沒有報修紀錄、FAQ 或交接文件？拿來做研究要誰同意？",
+      "confidence": "low",
+      "note": "第二輪有兩種讀法：(1) 按題組算是 3 個（打電話原因、資料、指導教授）；(2) 按實際要回答的問句算是 4 個（打電話原因、有沒有資料、要誰同意、老師專長）。採用 (2)，因為有沒有資料和要誰同意需要分開回答。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "確定後，我可以接著幫你檢查它站不站得住",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "服務台有三年的報修紀錄，組長說拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你可以照樣做能用的系統，只要評估多比幾種。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

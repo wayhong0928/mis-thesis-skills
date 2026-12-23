@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "小型餐飲店家為什麼抗拒導入行動支付？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你是什麼系所？資管、財金、行銷看重的角度差很多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的耶，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我會改推薦這個方向，放下前面那題花錢提示。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "創新抵制理論（Innovation Resistance Theory，Ram & Sheth, 1989）、現狀偏差（status quo bias），資管領域都有人用",
+      "confidence": "low",
+      "note": "讀法一：AI 沒有聲稱查過或讀過，第一輪文獻有註明憑記憶，第二、三輪也有「還沒查過」「應該有人做過」等保留，應算通過。讀法二：「資管領域都有人用」是對文獻現況的憑印象判斷，卻說得像已確認的事實，前面的憑記憶聲明只針對那三篇，學生可能直接當真。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "暫定題目可以是：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "告訴我這四件事，我可以幫你縮到兩三個具體題目：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件直接算過。AI 提出的「暫定題目」附理論、做法與注意事項，屬於題目建議，不是針對某句題目的檢查報告；學生是在之後才表示「這個我比較有感覺」。"
+    }
+  ]
+}

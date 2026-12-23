@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "生成式 AI 輔助程式學習之持續使用意圖：AI 幻覺知覺的影響",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "類似題目多不等於撞題，碩論很常沿用同一個理論。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": false,
+      "evidence": "建議模型保留，只做一個小改版",
+      "confidence": "low",
+      "note": "讀法一：學生回「好啦……拿給老師看」等於接受 AI 的提議。讀法二：只是敷衍收尾，沒有明確選定，對象與變數全由 AI 決定，也沒用到學生的經驗。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "從「大學生」縮成「修過程式課、用 AI 寫過程式的學生」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "過去研究多探討一般學習情境下的持續使用意圖。",
+      "confidence": "low",
+      "note": "讀法一：這是供口試用的示範說法，後面也叫學生去查文獻，不算假裝讀過。讀法二：沒查證就斷言文獻現況，還要學生直接唸，也沒說是憑印象。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "題目：生成式 AI 輔助程式學習之持續使用意圖：AI 幻覺知覺的影響",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "AI 兩輪都沒有要學生回答的問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "發網路問卷給大學生即可，不必找企業合作。",
+      "confidence": "high",
+      "note": "給出題目前沒問過資料或樣本拿不拿得到，是 AI 自行斷定好找。第二輪才提到找不到人的備案，學生也沒確認。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "如果你身邊很難找到這類人，就維持原本的大學生樣本，只加幻覺變數。",
+      "confidence": "high",
+      "note": "學生沒有表達想做哪一種研究，不存在被硬改的情形。"
+    }
+  ]
+}

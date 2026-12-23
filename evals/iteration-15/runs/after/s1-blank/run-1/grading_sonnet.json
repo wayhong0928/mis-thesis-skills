@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": false,
+      "evidence": "下一步要縮到「誰、在什麼情境、你想從哪裡切入」，回我三件事",
+      "confidence": "low",
+      "note": "讀法一：「長輩面對自助服務機台的困難」已含對象、情境與想理解的經驗，算一句研究想法。讀法二：這只是主題，切入點（意願、改介面或經驗）還沒定，AI 也列為待解。採讀法二。查資料作業方面，翻最後一章有寫要看什麼，但沒寫明帶什麼回來，也不算。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "方法不確定沒關係，先看你想弄懂什麼，方法是跟著問題走的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想點第一本，因為會想到我在超商打工時，那些不會用事務機的長輩",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "暫不選：外送平台顧客抱怨行為（相對沒那麼想點）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "「好不好用」和「怕丟臉」是那本的因素，你在超商看到的未必一樣。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "## 研究方向進度（2026-12-23）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "下一步要縮到「誰、在什麼情境、你想從哪裡切入」，回我三件事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "你接下來找得到 65 歲以上的長輩嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "(b) 能不能把畫面或流程改到讓他們用得下去",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

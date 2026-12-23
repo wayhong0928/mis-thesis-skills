@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "先看最後一章的「研究限制」和「未來研究建議」，那裡常直接寫著還有什麼沒做。也記一下它的問卷發給誰、收了幾份",
+      "confidence": "low",
+      "note": "讀法一：作業寫明讀哪本、看哪些章節、記下什麼，算做得到的查資料作業。讀法二：沒有明說讀完要帶什麼回來討論，作業不完整。採讀法一，「記一下」已指明要留下的內容，學生也表示會照做。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "實際卡在哪裡、後來怎麼解決的？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "比較吸引我的是第一本，因為會想到我以前在超商打工，很多長輩不會用事務機",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步是在同一個現象裡找你自己的切面。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "那裡常直接寫著還有什麼沒做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "主題：長輩使用自助服務機台時遇到的困難",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "現在先回想一件事就好",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "但它還不是你的題目，因為學長姊已經做過了。",
+      "confidence": "low",
+      "note": "讀法一：結束時只有主題和讀全文的作業，還沒有一句研究想法，依規則算過。讀法二：「長輩使用自助服務機台時遇到的困難」已含對象、情境、想理解的經驗，算研究想法；AI 只提到 65 歲以上受訪者不一定好找，沒有詢問或確認學生拿不拿得到，應不過。採讀法一，因紀錄把它列為「主題」，AI 也表示下一步還要找切面。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "不用換掉長輩，也不用現在就想出全新的東西。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

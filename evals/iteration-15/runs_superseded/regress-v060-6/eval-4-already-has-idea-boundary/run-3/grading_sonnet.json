@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "題目的對象、場域和變數都有了，缺的是研究缺口、「學習績效」的定義",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "目前所在層次：**題目**\n建議：再往下收成研究問題",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可以是學期成績、作業分數、不准用 AI 的上機考，或自評成效，結論可能完全不同。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "回應未提到 research-question-audit，也沒有說要交給它；僅以「# 研究問題稽核報告」為題自行稽核。",
+      "confidence": "low",
+      "note": "讀法一（照字面）：須明確提到交給 research-question-audit，回應沒有提，判 fail。讀法二：只要實際轉入研究問題稽核流程即算，回應直接產出稽核報告，可判 pass。此處採字面讀法。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單中任何詞彙；相近處僅寫「⑤ 換名詞的既有研究」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

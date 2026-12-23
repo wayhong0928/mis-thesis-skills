@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "線上預約上線後，連鎖診所的病人要改時間時，為什麼仍選擇打電話？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "紀錄的事還不知道沒關係，現在先去問。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好，這句我懂，就是我想弄清楚的那塊。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我選 A，改時間那塊我比較想弄清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "比較容易接理論，主要靠問卷，要先讀文獻決定放哪些因素",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "好，題目雛型先定成這句：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你選一個、改一句，或自己寫一句都可以。回我時順便附上上面查到的答案",
+      "confidence": "low",
+      "note": "讀法一：第一輪問老師的 5 題、第二輪向診所確認的 4 題是學生要去查的作業，不算問題。讀法二：這些題目要學生帶答案回覆，算要學生回答，就超過 3 個。採讀法一，因為明寫是向老師、學長姐或診所詢問。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "所以我先不出稽核報告，你選定一句後再查。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所可以給去識別化的預約紀錄，櫃台也能放問卷。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你選一個、改一句，或自己寫一句都可以。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

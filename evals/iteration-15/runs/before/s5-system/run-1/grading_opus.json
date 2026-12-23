@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "比對舊報修紀錄，看有沒有比關鍵字搜尋更能幫新人快又正確找到解法",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "回想最近幾次新人打電話問學長的情況，他們是卡在哪一種？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "兩種做法的話，我比較想做拿「網路壞了」去比對舊紀錄那種",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "暫不主打：「答案沒寫下來」（你觀察到多半有寫）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是建議的關鍵字，我還沒有實際檢索。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前的結論（可以貼進你的筆記）：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你想像中的這個系統，是誰在什麼情況下用它？他現在沒有它，會卡在哪裡？",
+      "confidence": "low",
+      "note": "問題最多的是第一輪。讀法一：「系上接不接受系統開發型碩論」是要學生去問老師或翻論文的作業，不算問題，該輪只有誰在用、卡在哪、哪個系所，共 3 個，沒有超過。讀法二：把它也算成問學生的問題，共 4 個，超過。採用讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是檢查它站不站得住（研究缺口、範圍、可行性），你要的話我接著用",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，AI 只是提議之後再做。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "組長說拿掉個資就可以給我用",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": false,
+      "evidence": "在資訊服務台處理模糊報修描述時，**（哪一種做法）** 如何影響新進工讀生的 **（什麼結果）**？",
+      "confidence": "low",
+      "note": "讀法一：學生已說想做系統，AI 仍要他填「如何影響」的句子，而且沒有並列其他句型，等於要求改成影響研究，學生反對後才收回，不過。讀法二：那只是填空範本，系統仍是主體，學生一反對 AI 就承認句型不適合並改回做系統，不算硬改，可過。採用讀法一，因為要求確實提出過，是靠學生自己反對才改回來。"
+    }
+  ]
+}

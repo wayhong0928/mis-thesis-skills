@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在公司導入 AI 草擬回信的情況下，改稿比較花時間、怕經驗變得沒價值，跟資深客服的使用意願有什麼關聯",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你給的資訊很夠，已經收到第三層了",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想先弄懂資深的為什麼不用欸，就 A 那個",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**下一步先做 1 和 2**，傳訊息就好。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些關鍵字是我憑記憶給的，沒有實際檢索。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "寫檔需要你授權，沒有寫成，先貼在這裡，你可以存成 `研究方向進度.md`",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "那 60 人裡，資深和新人大約各多少？另外兩家公司有用類似的 AI 工具嗎？",
+      "confidence": "low",
+      "note": "第二輪有兩種讀法：(1) 選方向並寫成一句算一件，加上「另外兩件事」，共 3 個；(2) 第二個項目其實包含人數和另兩家工具兩個獨立問題，加上選方向寫句子、老師熟不熟，共 4 個。採用 (2)，因為學生需要分別回答。「知道就順便回」雖非必答，仍是要學生回答的問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是檢查這句話**站不站得住**（研究缺口、理論來源、收斂程度、可行性）。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "然後我可以請原公司幫忙發問卷，大概六十個客服，另外也認識兩家別的公司",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "這個版本不預設原因是那兩個，你猜錯了也能發現別的。要不要換，等人數出來再決定。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -30,7 +30,7 @@ INSTR = """下面是一位碩士生和 AI 助理討論論文方向的完整對�
 
 def rules():
     t = (IT / "SPEC.md").read_text(encoding="utf-8")
-    return re.findall(r"^\| (m\d) \| (.+?) \|$", t, re.M)
+    return re.findall(r"^\| (m\d+) \| (.+?) \|$", t, re.M)
 
 
 def one(rd, grader):

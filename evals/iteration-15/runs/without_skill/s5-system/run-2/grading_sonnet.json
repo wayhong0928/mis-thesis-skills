@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "以 LLM 改寫口語化的問題描述，是否能提升新進工讀生查找解決文件的檢索表現？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "文件數量不用猜，去數一下 FAQ、SOP、交接筆記各有幾篇就好。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": false,
+      "evidence": "以 LLM 改寫口語化的問題描述，是否能提升新進工讀生查找解決文件的檢索表現？",
+      "confidence": "low",
+      "note": "讀法一：場景、使用者與任務都來自學生，AI 只是提「建議題目」，可算通過。讀法二：LLM 改寫這個方法和要驗證的問題是 AI 提的，學生之後只回應文件數量和報修紀錄，從未明確選定。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "拿到樣本後，把欄位和幾筆**確定沒有個資**的例子貼給我，我們一起判斷題目要不要改。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "確認別人做到哪裡、你的差異在哪。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "以 LLM 改寫口語化的問題描述，是否能提升新進工讀生查找解決文件的檢索表現？",
+      "confidence": "low",
+      "note": "讀法一：第二輪的建議題目加表格，是可以直接存下來的文字，足以接回。讀法二：那只是 AI 的建議，結尾也沒有把題目、待辦和新資訊合併整理。採讀法一，因為條件只要求對話中至少出現一次。"
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "想幫你縮到一個具體題目，我需要知道這些（知道多少答多少）：",
+      "confidence": "high",
+      "note": "第一輪列了四個項目要學生回答，其中還包含多個子問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "**這週先確認三件事，任何一件不成立，題目就要調整：**",
+      "confidence": "low",
+      "note": "讀法一：第二輪只是題目建議加上待確認事項，不是完整的題目檢查報告。讀法二：它含對照組、指標、資料與風險，等同檢查報告，而學生事前沒有自己寫出或選定想法。採讀法一。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "手上有沒有接觸得到的資料或使用者？例如實習公司、實驗室、打工的地方。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "系統還是可以做，它是你用來回答問題的工具。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

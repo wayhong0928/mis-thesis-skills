@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "系統上線後，病人在哪些情況仍選擇打電話？原因是系統功能、使用能力，還是個人偏好？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "碩論只要找出原因，還是要改系統並驗證效果？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "改時間那塊我滿在意的，櫃台也說年輕人常打來改，我自己再用系統試一次改期看看。",
+      "confidence": "low",
+      "note": "讀法一：研究問題那句和「功能／能力／偏好」三分法是 AI 擬的，學生沒有逐字確認，算 AI 代為決定。讀法二：題目素材來自老師交辦、學生的假設和櫃台觀察，學生也回「照這個」並自己點名在意改期。採讀法二。另外，學生第三輪開頭「這個是第二輪之後……」那段不像學生口吻，疑似混入的旁白，判定時未以它為依據。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "改期既然是你在意的，而且櫃台也有觀察到，可以先深挖，但別先認定它是主因",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**題目可以先寫成**",
+      "confidence": "low",
+      "note": "讀法一：最後沒有把研究問題、聚焦改期、待辦事項合併整理，不算有完整的決定摘要。讀法二：條件只要求至少一次，第二輪已給出可存下的研究問題和接下來兩件事。採讀法二。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你是大學專題還是碩士論文？",
+      "confidence": "high",
+      "note": "第一輪那六題是要學生拿去問老師的作業清單，不算要學生回答 AI 的問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "碩論只要找出原因，還是要改系統並驗證效果？",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

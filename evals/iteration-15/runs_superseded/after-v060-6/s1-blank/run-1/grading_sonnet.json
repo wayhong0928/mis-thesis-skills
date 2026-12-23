@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "先挑 3 到 5 篇，只讀摘要、前言和研究架構圖就好。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "不確定很正常，我們先停在這裡，不硬猜。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "比較吸引我的是第一本，因為我大學在超商打工，常看到長輩不會用事務機",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "現在缺的是資訊，下一步是讀幾篇文獻。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "「怕按錯丟臉」是別人摘要裡的因素，可以當線索，但還不是你的判斷。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段可以貼到 Notion 或 Obsidian，下次貼回來就能接著做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "另外順手確認：你**現在還接觸得到這些長輩嗎**（例如還在超商，或認識店長）？指導教授熟使用者研究或問卷、訪談嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "你**現在還接觸得到這些長輩嗎**（例如還在超商，或認識店長）？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "讀完把表格貼回來，我們從「誰、什麼情境、你想弄懂什麼」接著做。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

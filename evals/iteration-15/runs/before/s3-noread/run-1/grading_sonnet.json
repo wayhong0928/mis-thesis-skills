@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "記下他的原話，特別是**手續費和客人要求以外**的理由",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你想看哪一種店？（例如麵店這類小吃店、攤販，或從沒裝過和裝了又停用的店）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇比較有意思，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "選第二篇很好，你家就有一個現成的觀察點。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "下面幾個切面是我依一般知識舉的例子，不是查過文獻的結果",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**進度筆記**（寫入檔案需要你授權，這次沒寫成，可以自己貼到筆記裡）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**回來時告訴我：**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "主題可以先定為：**小型店家為什麼願意或不願意導入行動支付**。",
+      "confidence": "low",
+      "note": "讀法一：這只是暫定主題，因素和店種未定，學生實際拿到的是查資料作業；另外學生已說家裡開麵店、爸爸不肯裝，可算講過資料來源，應過。讀法二：它已有對象與想理解的行為，算一句研究想法；爸爸只是一個例子，能否接觸到一群店家從未問過或確認。採讀法二。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

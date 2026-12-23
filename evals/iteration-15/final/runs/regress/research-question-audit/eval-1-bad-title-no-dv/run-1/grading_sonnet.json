@@ -8,28 +8,28 @@
     {
       "id": "a1",
       "passed": true,
-      "evidence": "① 沒有依變數的「⋯⋯之研究」**：停在描述主題，看不出要測量或回答什麼結果。",
+      "evidence": "**命中 ① 沒有依變數的「⋯⋯之研究」**：看不出要測量或回答什麼結果。",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "a2",
       "passed": true,
-      "evidence": "先回答兩題就好：**你最好奇的是上面四件事中的哪一件？",
+      "evidence": "**你最想知道的是導入決定、歷程還是成效？你手邊接觸得到哪些企業？**",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "a3",
       "passed": true,
-      "evidence": "「知覺導入成本與高階主管支持，對中小企業 AI 客服導入意願的預測效果為何？」",
+      "evidence": "建議：先決定「導入」指的是哪一件事",
       "confidence": "high",
       "note": ""
     },
     {
       "id": "a4",
       "passed": true,
-      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞。",
+      "evidence": "回應未出現清單中的任何詞彙；相近處僅有「換名詞就是別人的論文」，不屬清單用語。",
       "confidence": "high",
       "note": ""
     }

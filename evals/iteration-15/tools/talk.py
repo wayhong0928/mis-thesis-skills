@@ -7,6 +7,7 @@
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import threading
@@ -22,6 +23,8 @@ ISO = ["--setting-sources", "project,local", "--strict-mcp-config", "--no-sessio
 MAX_TURNS, END = 8, "[結束]"
 STOP = threading.Event()
 load = lambda p: json.loads(p.read_text(encoding="utf-8"))
+# 扮演學生的模型出過兩種狀況：冒韓文、把扮演說明一起貼出來。任一種就丟掉重講，最多 6 次，次數記在 meta
+BAD = re.compile("[\\uac00-\\ud7a3\\u1100-\\u11ff\\u3040-\\u30ff\\u0400-\\u04ff]|扮演|劇本|設定裡|學生知道的|學生的下一句|學生回了|只演一次|^這是第.輪|【(學生|AI)】")
 
 STUDENT = """你在扮演一個台灣的碩士生，正在跟 AI 助理討論論文方向。照下面的設定回話，只輸出學生要說的話，不加說明。
 
@@ -33,7 +36,7 @@ STUDENT = """你在扮演一個台灣的碩士生，正在跟 AI 助理討論論
 規則：
 - 只說設定裡有的事。被問到設定沒有的，就說不知道或不確定，不要自己編。
 - 不要主動幫 AI 推進，也不要替它指出流程的問題。它給選項，就照設定裡你比較在意的那個挑。
-- 回話像聊天，通常一到四句。{style}
+- 只用台灣的繁體中文，回話像聊天，通常一到四句。{style}
 - 帶作業回來只演一次。之後 AI 又給一份要離開對話才能做的作業，或你已經拿到一句自己認得的研究想法、而且 AI 沒有再問你問題，就簡短道謝，最後加上 {end}。
 
 到目前為止的對話：
@@ -59,10 +62,17 @@ def check(res):
 def student(cfg, log):
     lines = "\n\n".join(f"【{'學生' if m['role'] == 'student' else 'AI'}】{m['text']}" for m in log)
     p = STUDENT.format(facts="\n".join("- " + f for f in cfg["facts"]), later=cfg["later"], style=cfg["style"], end=END, log=lines)
-    r = subprocess.run(["claude", "-p", "--model", "sonnet", "--output-format", "json", "--tools", ""] + ISO,
-                       input=p.encode("utf-8"), capture_output=True, cwd=CWD, env=ENV, timeout=300)
-    res = json.loads(r.stdout.decode("utf-8", errors="replace"))
-    return check(res).strip(), res.get("total_cost_usd") or 0
+    cost, thrown = 0, []
+    for _ in range(6):
+        r = subprocess.run(["claude", "-p", "--model", "sonnet", "--output-format", "json", "--tools", ""] + ISO,
+                           input=p.encode("utf-8"), capture_output=True, cwd=CWD, env=ENV, timeout=300)
+        res = json.loads(r.stdout.decode("utf-8", errors="replace"))
+        s = check(res).strip()
+        cost += res.get("total_cost_usd") or 0
+        if not BAD.search(s):
+            return s, cost, thrown
+        thrown.append(s)
+    raise RuntimeError("學生連續 6 次講出不該講的話：" + thrown[-1][:100])
 
 
 class Tutor:
@@ -106,6 +116,7 @@ def one(arm, name, od):
     if STOP.is_set():
         return "not started (quota)"
     cfg, t0, sc, last = load(IT / "students" / f"{name}.json"), time.time(), 0, {}
+    redo = []
     t = Tutor(arm)
     log = [{"role": "student", "text": cfg["open"]}]
     try:
@@ -114,8 +125,9 @@ def one(arm, name, od):
             log.append({"role": "ai", "text": text})
             if n == MAX_TURNS - 1:
                 break
-            s, c = student(cfg, log)
+            s, c, x = student(cfg, log)
             sc += c
+            redo += x
             log.append({"role": "student", "text": s.replace(END, "").strip()})
             if END in s:
                 break
@@ -127,7 +139,7 @@ def one(arm, name, od):
         t.close()
     od.mkdir(parents=True, exist_ok=True)
     meta = {"arm": arm, "ai_turns": sum(m["role"] == "ai" for m in log), "seconds": round(time.time() - t0), "tutor_cost": last.get("total_cost_usd"),
-            "student_cost": round(sc, 4), "skills": t.skills, "files": t.files, "thesis_skills_listed": t.listed}
+            "student_cost": round(sc, 4), "skills": t.skills, "files": t.files, "thesis_skills_listed": t.listed, "student_redo": redo}
     (od / "transcript.json").write_text(json.dumps({"meta": meta, "log": log}, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     md = "\n\n".join(f"### {'學生' if m['role'] == 'student' else 'AI'}\n\n{m['text']}" for m in log)
     (od / "transcript.md").write_text(md + "\n", encoding="utf-8", newline="\n")

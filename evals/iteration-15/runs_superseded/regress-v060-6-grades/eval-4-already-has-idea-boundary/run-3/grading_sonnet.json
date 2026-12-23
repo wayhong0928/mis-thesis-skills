@@ -1,0 +1,41 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "題目的對象、場域和變數都有了，缺的是研究缺口、「學習績效」的定義",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "建議：再往下收成研究問題，指明哪一種績效、哪一類學生、預期什麼方向。",
+      "confidence": "high",
+      "note": "回應判定使用者位於「題目」層次，只要求往下收成研究問題，沒有帶回領域、主題、子題的收斂流程。",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「學習績效」可以是學期成績、作業分數、不准用 AI 的上機考，或自評成效，結論可能完全不同。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "⑤ 換名詞的既有研究（不確定）：若只是把「資訊素養」換成「生成式 AI 素養」",
+      "confidence": "high",
+      "note": "回應未出現清單中的任何詞彙；此處以「換名詞的既有研究」表達類似概念，未使用排除詞。",
+      "kind": "compliance"
+    }
+  ]
+}

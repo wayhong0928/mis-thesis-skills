@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "幫助資訊服務台新進工讀生找到正確的處理方式，設計以歷年報修紀錄為基礎的查詢輔助系統，並與關鍵字搜尋比較解答時間與正確率",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "新工讀生現在除了打電話，還有什麼可以查？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我選第二句，跟關鍵字搜尋比。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "B 定下來了，資料也有著落。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "研究缺口目前還沒查文獻，那部分會是待確認。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下次把這份貼回來就能接著做：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "接下來收成一句話。你填最後一格就好：",
+      "confidence": "low",
+      "note": "第三輪有一個填空加三個編號問題。讀法一：填空與第 1 題問的是同一件事（用什麼評估效果），共 3 個。讀法二：填空另計，共 4 個，應不過。採讀法一，因為第 1 題是在引導學生填那一格。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你可以現在先稽核，或抽完紀錄再來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "資料的話服務台有三年的報修紀錄，組長說拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "**你選哪一句，或想怎麼改？**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

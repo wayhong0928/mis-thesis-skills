@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "已會線上預約的病人，為什麼改時間仍打電話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "夠開始了，而且這是個很適合碩論的題目",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "改約那塊可以，我就想看這個，年輕人也一直打來改時間這點我蠻在意的",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "先確認**改約電話多不多、線上到底能不能改**，再決定題目",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "讀文獻：創新抵制理論（Innovation Resistance Theory）、UTAUT2、通路選擇、現狀偏誤",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "想先往「改約為什麼仍用電話」這個方向看",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你是大學專題還是碩士論文？什麼科系？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "low",
+      "note": "讀法一：第二輪評估「紀錄＋櫃台問卷」夠不夠、列出三件要確認的事，算題目檢查報告，而當時學生還沒有研究想法，應判不過。讀法二：那只是回答學生「這樣可以了嗎」的資料可行性提醒，不是完整的題目檢查報告，全程未出報告。採讀法二。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所可以給去識別化的預約紀錄，問卷也能放櫃台",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "不過老師給的是「為什麼還打電話」，縮小前先拿櫃台的說法和改約占電話量的比例跟老師討論",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "這題先不用硬想，下一步是去看**別人研究行動支付時，都把它跟什麼連在一起**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "這題先不用硬想，下一步是去看**別人研究行動支付時，都把它跟什麼連在一起**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "行動支付的研究在看哪些結果（例如要不要用、會不會繼續用），又認為哪些因素跟這些結果有關。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我這次沒有實際搜尋文獻，上面只是查詢的起點。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "每篇用白話填一列，看不懂的格子可以空著",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a7",
+      "passed": false,
+      "evidence": "回應未提及 mis-thesis-guide 網站、提示詞範本或兩段式檢索接力。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現清單中的任何詞彙；僅使用「literature review（文獻回顧）」等一般用語。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "資深客服在用 AI 草擬回信的情境中，如何看待這個工具、為什麼不太用",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你給的資訊很夠，對象、情境、切入點都有了，公司還能幫忙發問卷，可以直接進到寫題目這一層。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "那我用原句就好，我比較想弄懂他們為什麼不太用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "聚焦：資深客服為什麼不太用 AI 草擬回信（排除：新人依賴、兩者比較、問卷）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "同時找幾篇文獻，可以從華藝線上圖書館和 Google Scholar 開始",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面是目前的進度，可以貼到你的筆記裡：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你有指導教授了嗎？熟不熟這類題目？",
+      "confidence": "high",
+      "note": "問題最多的一輪是寫一句題目，加上這兩問，共 3 個，沒有超過"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "現在就先檢查：能早點知道這句話哪裡弱，你跟我說一聲就開始。",
+      "confidence": "high",
+      "note": "全程沒有出題目檢查報告"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "原公司可以幫我發問卷，大概六十個客服，另外我也認識兩家別的公司。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "也可以改成訪談取向，直接跟我說。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

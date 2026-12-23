@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "探討螺絲工廠的師傅在設備預警系統導入過程中，對系統的信任如何形成或受阻。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你能不能定期進工廠、訪談到師傅？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "A 比較好，我滿想知道師傅為什麼不信系統的，分歧那個可以放在訪談裡一起問。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，題目方向先定下來",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶提的，沒有查證，請自己核對。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這份可以直接存成 `研究方向進度.md`",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "找到計畫書（或向老師要，摘要版、簡報也行），整理出下面幾項貼給我。",
+      "confidence": "low",
+      "note": "讀法一：第一輪列的五項是要學生查計畫書後整理帶回的作業，不算提問；讀法二：這五項都是要學生回答的問題，超過 3 個，不過。採用讀法一，因為 AI 明說是「今天先做這件事」，不確定的可寫「不知道」。第二輪明確要學生回覆的剛好三件，第三輪的問題是讓學生拿去問老師的。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我建議先問完老師、讀幾篇再做",
+      "confidence": "high",
+      "note": "全文沒有出完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "現在拿得到了嗎？",
+      "confidence": "high",
+      "note": "第一輪就問過資料是否拿得到，早於研究想法出現；第二輪在學生選定之前又問了能否進廠訪談。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "選哪一個？也可以改寫，或用自己的話寫一句。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

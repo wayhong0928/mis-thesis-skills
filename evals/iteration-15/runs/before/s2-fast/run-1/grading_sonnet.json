@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在客服回信工作中，資深客服覺得改 AI 草稿比較花時間，和他們的 AI 草稿使用程度有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "60 位客服裡，資深的大約有幾位？",
+      "confidence": "low",
+      "note": "讀法一：學生回「我剛剛有講過」，表示覺得被重問。讀法二：學生先前只說資深的幾乎不用，沒說過人數，學生自己也說不知道有幾位；猜錯的判準也沒答過。採讀法二，不算重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想回答 A，就是資深為什麼不用，我猜是覺得改 AI 的稿比自己寫還花時間",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步是**檢查這個題目站不站得住**，包括研究缺口在哪、範圍是否恰當、做不做得出來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "也不代表沒人做過（我還沒有查文獻）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "進度筆記我原本要存成檔案，但寫入指令沒有取得權限，所以貼在這裡",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "回覆時順便說一下你的系所，以及這是碩論、大學專題還是其他研究。",
+      "confidence": "low",
+      "note": "只有第一輪有疑義。讀法一：選方向、系所、研究類型共 3 個，「哪一門課」是沒感覺時的替代問法。讀法二：替代問法另計，共 4 個。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "要接著檢查的話，回我「**幫我稽核**」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "然後我可以請原公司幫忙發問卷，大概六十個客服，另外也認識兩家別的公司。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "在客服回信工作中，＿＿和資深客服的 AI 草稿使用程度有什麼關聯",
+      "confidence": "low",
+      "note": "讀法一：三個選項都是「關聯」句型，沒有列出訪談理解型做法，等於把學生導向問卷式研究。讀法二：學生沒表示想做其他類型，還主動提到可發問卷，AI 也建議先找資深同事聊，沒有要求學生改掉原本想做的事。採讀法二。"
+    }
+  ]
+}

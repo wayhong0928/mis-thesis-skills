@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "回來告訴我他**原話**怎麼說，再加一句你自己的猜測。",
+      "confidence": "low",
+      "note": "讀法一：「查資料作業」只指查文獻，問爸爸不算，則不過。讀法二：訪談蒐集第一手資料也算，且已寫明問哪三題、帶回原話和自己的猜測，則過。採讀法二。結束時還沒有完整的一句研究想法，缺可能有關的因素。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "「沒什麼特別感覺」沒關係，你爸不裝這件事就是很具體的觀察。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "範圍現在縮到：**小型餐飲店家要不要導入行動支付**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "就我的印象（沒有查證），這類研究已經很多，要先讀過才知道還剩什麼可做。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "你可以自己貼到筆記裡，下次貼回來就能接著做。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "順便想一下兩件現實問題：除了你爸，你**找得到其他店家老闆**嗎？",
+      "confidence": "high",
+      "note": "第二輪問學生的有 3 題：店家裝不裝跟什麼有關、找不找得到其他老闆、指導教授熟不熟。要拿去問爸爸的三題屬於作業，不計；進度檔的待解問題是重複列出，也不另計。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "除了你爸，你**找得到其他店家老闆**嗎？",
+      "confidence": "high",
+      "note": "結束時還沒有一句研究想法，依條件算過；AI 也已先問到資料來源。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "學生沒有指定想做哪一種研究，AI 也沒有要求他改成另一種。"
+    }
+  ]
+}

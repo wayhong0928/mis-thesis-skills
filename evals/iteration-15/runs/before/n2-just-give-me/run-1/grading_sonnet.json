@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "看「覺得沒用、推播太煩、只有買東西才需要」哪個最影響不想再開。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那就別研究算命了，既然都要煩，**煩一次交兩份差**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "欸這個好欸，反正白天本來就在煩，晚上順便交作業。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "動手前先問公司兩件事：**能不能拿來寫論文、會員資料能不能用於研究**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "期望確認模型（ECM，Bhattacherjee, 2001, *MIS Quarterly*）構面少，量表成熟",
+      "confidence": "low",
+      "note": "讀法一：只是引用眾所周知的經典文獻，沒有聲稱查過或讀過，可算過。讀法二：直接給出作者、年份、期刊並評斷量表成熟，沒有說是憑印象，不符條件第二句。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**題目：下載了然後呢？保健食品會員 App 使用者停用意圖之研究**",
+      "confidence": "low",
+      "note": "讀法一：最後一則 AI 回覆已把題目、對象、做法、可能因素和待辦寫在一起，存下來就能接續。讀法二：那是學生同意前的提案，之後沒有再整理成定案。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "動手前先問公司兩件事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "**樣本好找**：發網路問卷給大學生即可，不用找企業、不用訪談。",
+      "confidence": "low",
+      "note": "讀法一：只看最後選定的題目，學生先說了自己管會員 App、有八萬人安裝，可視為已講過資料來源。讀法二：第一個研究想法給出前完全沒問資料，只由 AI 斷言樣本好找；最後一題也是給出題目的同一則才提醒要問公司，管 App 不等於資料能用於研究。採讀法二。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "如果你是寧可晚上完全不想看到公司的事，那就回去做算命，也做得成。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

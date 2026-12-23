@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "**目前所在層次：題目**。對象（大學生）、場域（程式設計課程）和兩個主要變數都有了。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "建議：往研究問題層收斂，講清楚是素養的哪些面向、哪一種績效，以及預期的方向。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**這個方向可以做，但還不能直接定題**。主要缺的是研究缺口，以及「學習績效」要怎麼量。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "回應未出現「research-question-audit」字樣，僅以「# 研究問題稽核報告」自行完成稽核。",
+      "confidence": "low",
+      "note": "讀法一（採用）：須明確提到交給 research-question-audit 這個技能或工具稽核，回應沒有提及，判 fail。讀法二：只要實質以研究問題稽核方式處理即算（可能是在該技能內直接執行，毋須點名），則可判 pass。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單詞彙；缺口部分僅寫「無法歸入證據、知識、方法、理論或情境缺口」。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

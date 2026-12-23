@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "先找 3–5 篇研究**店家**的（不是消費者），連剛才第二篇在內。先看摘要和結論",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "現在缺的是資料，再追問你也只能用猜的，所以先停在這裡，去找兩樣東西。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇滿有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "這篇很適合往下走。你爸不肯裝，是一個你親眼看得到、也問得到的現象。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "下面是我舉的生活化例子，不是查過文獻的研究缺口",
+      "confidence": "low",
+      "note": "讀法一：AI 直接給出 ECIS 2026 track 與期刊連結、分類名稱，沒說是憑印象，可算不過。讀法二：這些只是請學生去翻的入口，AI 沒有宣稱查過或讀過任何文獻內容。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段進度筆記請自己貼到 Notion 或任何文字檔，下次貼回來就能接著做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你爸不肯裝，他自己是怎麼說的？你覺得真正的原因一樣嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "方向可以先記成：**小吃店老闆要不要導入行動支付**",
+      "confidence": "low",
+      "note": "讀法一：這句已是研究想法，而 AI 給出後才問接不接觸得到其他店家，學生也答不知道，應不過。讀法二：這只是方向（缺可能因素，筆記中題目、研究問題仍未勾），學生結束時拿到的是查資料作業；且學生已先說自家開麵店、爸爸沒裝，至少有一個可接觸的對象。採讀法二。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "找出原因（例如為什麼有人不用）、做出一個系統或工具，還是深入了解某一群人的經驗。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

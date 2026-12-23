@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "**你現在先做兩件事**：實際操作一次線上改期（含當天改），再向診所要預約紀錄的欄位清單。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "**線上系統能不能改時間？** 如果不能，或有限制（例如當天不能改），打電話的原因有一部分就很明顯了。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "改時間那個，就 A 吧。櫃台也說很多是打來改時間的",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我會先看 **A**，但前提是系統能線上改期，而且紀錄分得出管道和改期。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "理論名稱是我憑記憶提的，沒有查證，請找文獻核對。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**需修正後再議**：方向清楚，但缺口和資料都還沒確認。",
+      "confidence": "low",
+      "note": "讀法一：最後的稽核報告列出研究句、RQ1/RQ2、未確認事項與下一步，可直接存下。讀法二：它是檢查報告，沒有精簡的「目前決定」摘要，學生得自己整理。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你是碩士、博士還是大學專題？已經知道上面哪幾項了嗎？",
+      "confidence": "low",
+      "note": "讀法一：第一輪的六項是要拿去問老師的清單，第二輪的三件事是要去查的作業，報告的質詢清單是預先準備用，都不算當輪要學生回答的問題。讀法二：「已經知道上面哪幾項」等於要學生逐項回答六題，或第二輪三件事加選方向共四題，就超過上限。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "改時間那個，就 A 吧。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所可以給去識別化的預約紀錄，櫃台也能放問卷",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你選一個、改一個，或自己寫一句，我再幫你完整稽核缺口、可行性和方法。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

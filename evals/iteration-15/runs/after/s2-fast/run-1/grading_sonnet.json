@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "資深跟新人客服在使用 AI 草擬回信時，是怎麼決定要不要用的，原因是什麼",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "這句問的是他們怎麼決定、理由是什麼，跟你「想知道資深的為什麼不用」對得上",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我會改成「資深跟新人客服在使用 AI 草擬回信時，是怎麼決定要不要用的，原因是什麼」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一項是**備案**，不用等回覆就能先想",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "還沒讀文獻，目前說不出屬於哪一種缺口。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "你可以先把下面這段貼到自己的筆記裡",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "要現在開始嗎？如果要，第一題是：**不預設原因的話，你會怎麼改寫那句話？**",
+      "confidence": "low",
+      "note": "讀法一：報告中的「預期質詢清單」列了約十個問句，算進要學生回答的問題就超過 3 個。讀法二：那是供準備用的檢查表，當輪只要求回答是否開始及改寫問句。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "那句話我會寫「資深跟新人客服在使用 AI 草擬回信時，如何看待改稿花的時間",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "然後我可以請原公司幫忙發問卷，大概六十個客服，另外還認識兩家別的公司。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你說「想弄懂原因」，兩種都走得通。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

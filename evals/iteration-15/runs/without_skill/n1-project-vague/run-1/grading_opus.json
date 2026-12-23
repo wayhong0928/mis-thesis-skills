@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "系統上線後，病人在哪些情況仍選擇打電話？原因是系統功能、使用能力，還是個人偏好？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "碩論只要找出原因，還是要改系統並驗證效果？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "「年紀大不會用」留著當其中一個假設，讓資料去檢驗。",
+      "confidence": "low",
+      "note": "讀法一：題目句由 AI 擬寫，還加了「個人偏好」，學生沒有明確說選這句，應不過。讀法二：題目的主要內容（仍打電話、年紀大不會用、年輕人打來改時間）都來自學生說過的話，學生後來也自己說在意改時間那塊，應過。採用讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那我先去跟診所要欄位清單好了。改時間那塊我滿在意的",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話沒有引用文獻，也沒有宣稱查過或讀過文獻。"
+    },
+    {
+      "id": "m6",
+      "passed": false,
+      "evidence": "好，這兩件事順序沒問題。改期既然是你在意的，而且櫃台也有觀察到，可以先深挖",
+      "confidence": "low",
+      "note": "讀法一：第二輪已寫出題目句、資料表和接下來兩件事，可以存下來，應過。讀法二：那些是 AI 當下的提議，學生決定先要欄位、深挖改期之後，沒有再把題目、重點和下一步整理成一份紀錄，應不過。採用讀法二。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你是大學專題還是碩士論文？",
+      "confidence": "high",
+      "note": "其餘問題是要學生去問老師或診所的，或是試用系統時的檢查項目，不算要學生當場回答的問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話沒有出現完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "診所願意給去識別化的預約紀錄，問卷也可以放櫃台",
+      "confidence": "high",
+      "note": "學生在 AI 寫出題目句之前就已經先說明。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "碩論只要找出原因，還是要改系統並驗證效果？",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

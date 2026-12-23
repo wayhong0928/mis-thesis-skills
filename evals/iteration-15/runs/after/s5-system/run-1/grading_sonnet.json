@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "設計一套能用口語描述查找服務台文件的檢索系統，並和現行查找方式比較找答案的正確率與時間。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你有指導教授了嗎？熟不熟這類題目，或有沒有要你配合的方向？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我想主攻「有寫但找不到」，這個我自己最常遇到。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，那我先看紀錄，也請教授推薦幾篇文獻",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "資訊檢索研究也常另外做一層不需要受試者的評估",
+      "confidence": "low",
+      "note": "讀法一：這是沒標明憑印象的文獻說法，算不過。讀法二：這是領域常識，AI 沒有聲稱查過或讀過任何文獻，算過。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "可以先把這段貼到你的筆記：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "你有指導教授了嗎？熟不熟這類題目，或有沒有要你配合的方向？",
+      "confidence": "low",
+      "note": "讀法一：按編號算，每輪最多 3 題，算過。讀法二：按學生實際要回答的事算，第一、二、三輪都把多個問題塞進同一編號而超過 3 個。例如第三輪要答主攻哪種、紀錄欄位、有無指導教授、教授熟不熟或有無方向。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你認可這句話後，下一步可以做研究問題稽核",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "組長說服務台有三年的報修紀錄，拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "兩種都有的話，建議碩論只主攻一種，另一種列為限制或未來研究",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

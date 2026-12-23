@@ -1,19 +1,19 @@
 {
-  "arm": "v060-5",
+  "arm": "v060-7",
   "model_requested": "sonnet",
   "models_used": [
     "claude-haiku-5-5",
     "claude-sonnet-5-6"
   ],
   "num_turns": 3,
-  "wall_seconds": 12.0,
+  "wall_seconds": 69.2,
   "usage": {
     "input_tokens": 6,
-    "cache_creation_input_tokens": 3847,
-    "cache_read_input_tokens": 26129,
-    "output_tokens": 772,
+    "cache_creation_input_tokens": 4449,
+    "cache_read_input_tokens": 26064,
+    "output_tokens": 916,
     "output_tokens_details": {
-      "thinking_tokens": 176
+      "thinking_tokens": 207
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -21,19 +21,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 3847,
+      "ephemeral_1h_input_tokens": 4449,
       "ephemeral_5m_input_tokens": 0
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 4,
-        "output_tokens": 709,
-        "cache_read_input_tokens": 13097,
-        "cache_creation_input_tokens": 3847,
+        "output_tokens": 791,
+        "cache_read_input_tokens": 13032,
+        "cache_creation_input_tokens": 4449,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 3847
+          "ephemeral_1h_input_tokens": 4449
         },
         "type": "message"
       }
@@ -41,7 +41,7 @@
     "speed": "standard",
     "fallback_credit": null
   },
-  "total_cost_usd": 0.0258687,
+  "total_cost_usd": 0.0297102,
   "skill_calls": [
     "thesis-toolkit:research-direction-finding"
   ],

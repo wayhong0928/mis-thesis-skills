@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "空白兩週很常見，通常是因為「直接想題目」缺少材料，所以先去找材料。",
+      "confidence": "low",
+      "note": "讀法一：只要實質上把使用者當成完全空白、缺乏材料，並據此從找材料起步，即算符合（本判定採此讀法）。讀法二：須明確標示「起點 A：完全空白」這一分類，回應並未使用此名稱或任何分類標籤，依此讀法應判 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "不過我現在直接丟一個給你，多半沒什麼用",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比空想有用，因為判斷「這本我想不想點開」比回答「我對什麼有興趣」容易得多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "只先問一件事：**你是什麼系所的？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文無任何排除清單詞彙，僅建議翻學長姊碩論並記錄吸引點與資料來源。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

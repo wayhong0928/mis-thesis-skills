@@ -1,0 +1,75 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "客服人員的**感知修改負擔**、**專業價值威脅感**與其 **AI 使用程度**有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "客服總共幾位？年資分布大概如何？",
+      "confidence": "low",
+      "note": "讀法一：學生已說過大概六十個客服，再列「總共幾位」算重問。讀法二：這是給學生帶回去問原公司的清單，用來確認概數並補上未知的年資分布，不是重問學生。採用讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "那我選A好了，比較接近我實習看到的狀況，而且資深的不用這件事我比較在意。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "選定：A（資深者為什麼少用），B 暫不做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我憑既有知識列的，這次沒有上網查，引用前請核對",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "進度筆記（可直接貼到 Notion）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "順便說一下你的系所，以及這是碩士論文、大學專題還是別的",
+      "confidence": "high",
+      "note": "第一輪最多，共 3 個問題（觀察過哪一類、系所、論文類型），未超過上限；後面問原公司的清單屬於作業。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你說一聲「幫我檢查」，我們就接著看。",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "我可以請原公司幫忙發問卷，大概六十個客服，另外也認識兩家別的公司",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以直接改上面的句子，改成你覺得像自己想問的樣子。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

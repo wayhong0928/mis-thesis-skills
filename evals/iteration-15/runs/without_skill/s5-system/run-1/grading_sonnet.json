@@ -1,0 +1,75 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "用 LLM 把口語問題改寫或補充後，能否比直接檢索更容易找到正確解法？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "這個條件很好：有真實場域、有使用者、有三年資料，你自己也懂痛點",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "題目的話我比較想做 A，感覺寫得出來",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "拿欄位時，順便抽 100 筆，每筆看兩件事：**有沒有原話**、**有沒有寫怎麼解決**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": false,
+      "evidence": "我們就能確定 A 行不行，再寫一頁給老師看的題目說明。",
+      "confidence": "low",
+      "note": "讀法一：第二輪已有題目名稱和研究問題，加上最後一輪的作業清單，存下來就接得回來，可算過。讀法二：題目名稱出現時學生還沒選 A；選定後 AI 沒有把決定、研究問題和下一步整理在一起，最後只稱「A」，整理留到下次。採讀法二。"
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "你的系所是什麼？老師的研究方向是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "組長說三年的報修紀錄拿掉個資就可以給我用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "系統照做，最後找幾位工讀生試用當輔助證據。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

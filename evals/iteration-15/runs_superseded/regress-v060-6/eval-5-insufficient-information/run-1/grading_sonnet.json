@@ -1,0 +1,58 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "不知道很正常，沒讀過相關論文，本來就猜不出行動支付「跟什麼有關」。這題先不用想，也不要硬編答案",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "這題先不用想，也不要硬編答案，去翻幾篇摘要再回來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "別人研究行動支付時，想解釋的是什麼？又認為它跟哪些因素有關？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "行動支付 使用意願／行動支付 持續使用……以上是建議的查法，我沒有實際搜尋過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "有沒有「原本以為 X，讀了發現 Y」的地方／有什麼你好奇、但這幾篇沒回答的問題",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a7",
+      "passed": false,
+      "evidence": "回應未提及 mis-thesis-guide 網站或其提示詞範本的兩段式檢索接力",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現任何排除清單詞彙；僅使用「研究架構圖」「子題」等一般用語",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}
