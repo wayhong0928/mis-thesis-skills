@@ -13,7 +13,7 @@ This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/
 | Skill | What it does | What it doesn't do |
 |---|---|---|
 | `research-direction-finding` | For students with no research direction, or only a field too broad to be a topic. It uses starter strategies and a narrowing funnel (field → topic → subtopic → research topic → research question), moving one level per round until you have a one-sentence research idea. It adds a progress note whenever something new is decided | Doesn't judge whether the resulting topic holds up (that's the next skill). Doesn't read the literature for you |
-| `research-question-audit` | Audits a research question or idea you already have: which gap it fills, how narrow it is, how it is phrased, whether it is consistent, and whether it is feasible. After the audit, it can walk you through the failed items one at a time | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics. Doesn't fully check research design (see [Limits](#limits)) |
+| `research-question-audit` | Audits a research question or idea you already have: which gap it fills, how narrow it is, how it is phrased, whether it is consistent, and whether it is feasible. If you want to go on and revise, it works through one item at a time and ends with a revised research question | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics. Doesn't fully check research design (see [Limits](#limits)) |
 
 Most criteria come from public research methods sources, listed in each skill's `references/`. Some of the direction-finding steps come from practical advice that information management faculty in Taiwan shared in classes and advising, with no external source. How they were designed and distilled is written up in [Turning course material into a skill](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) (Chinese).
 
@@ -23,13 +23,15 @@ Once installed, there are no commands to memorize. Say what you want in Chinese 
 
 | You say | Skill | What you get |
 |---|---|---|
-| "My advisor wants me to find my own topic and I have no idea where to start" | `research-direction-finding` | With no direction, one task you can do today; with a broad field, a few angles to choose from; with a topic to carve out of your advisor's project, two or three directions drawn from what you pasted. It asks which case is yours only when it can't tell. After that it moves one step per round and adds a progress note whenever something new is decided. When you reach a one-sentence idea, you also get the participants, the data source, the likeliest obstacle, and a message you can send your advisor |
+| "My advisor wants me to find my own topic and I have no idea where to start" | `research-direction-finding` | With no direction, one task you can do today; with a broad field, a few angles to choose from; with a topic to carve out of your advisor's project, it asks you to paste the project description and then draws two or three directions from it. It asks which case is yours only when it can't tell. After that it moves one step per round and adds a progress note whenever something new is decided. When you reach a one-sentence idea, you also get the participants, the data source, the likeliest obstacle, and a message you can send your advisor |
 | "I want to build a food bank inventory system for my thesis. Which database should I use?" | `research-direction-finding` | A short answer to the technical question, then why building a system is not yet a research question, a few angles with the data each one needs, and one thing you can do this week |
 | "I want to study how remote work affects employee burnout. Does this topic hold up?" | `research-question-audit` | A direct answer on whether the topic works as it stands, up to four things to fix first, a reworded version, and what already holds up. Ask for the full item-by-item report if you want one |
 
 ## Installation
 
 ### Claude Code
+
+Type these in the Claude Code prompt, one line at a time:
 
 ```
 /plugin marketplace add wayhong0928/mis-thesis-skills
@@ -62,7 +64,7 @@ Paste this into any AI chat; nothing to install. It is in Chinese because it is 
 （貼上你的段落）
 ```
 
-It asks for the academic tone of Taiwanese master's theses, and for removing (and not adding) defensive sentences such as "causality cannot be inferred". Up to 0.6.0 a skill did this job; 0.7.0 dropped it. We tested on six fictional thesis passages, each revised twice by Haiku, Sonnet, and Opus. Problems left per revision: 1.89 with only the first sentence of the prompt ("You are an advisor who knows Taiwanese master's theses well, please help me"), and 0.47 with the full prompt. A rewritten version of the skill also left 0.47, at almost five times the cost, so it was never released. The 0.6.0 skill was tested on Sonnet only and left 0.92, against 0.42 for the prompt on Sonnet. See [`evals/iteration-19/`](evals/iteration-19/).
+It asks for the academic tone of Taiwanese master's theses, for replacing mainland Chinese terms and translated-sounding phrasing, and for removing (and not adding) defensive sentences such as "causality cannot be inferred". Up to 0.6.0 a skill did this job; 0.7.0 dropped it. We tested on six fictional thesis passages with these problems planted in them, each revised twice by Haiku, Sonnet, and Opus. Problems left per revision: 1.89 with only the first sentence of the prompt ("You are an advisor who knows Taiwanese master's theses well, please help me"), and 0.47 with the full prompt. A rewritten version of the skill also left 0.47, at almost five times the cost, so it was never released. The 0.6.0 skill was tested on Sonnet only and left 0.92, against 0.42 for the prompt on Sonnet. See [`evals/iteration-19/`](evals/iteration-19/).
 
 ## Updating
 
@@ -95,11 +97,11 @@ The table shows whether each skill meets its own criteria, not whether it beats 
 | research-question-audit | 4 | 0 | 1 | Kept |
 | research-direction-finding | 3 | 1 | 1 | One short of the bar, kept by the maintainer |
 
-In one pair per skill, the skill never triggered, so that answer came from Claude without it: the audit pair won, the direction pair lost. Counting only the four pairs where it did trigger, the audit skill won 3 and lost 1, and the direction skill won 3 and tied 1. The opening that failed to trigger the direction skill was "I want to build a system for my thesis"; 0.7.0 now covers it.
+In one pair per skill, the skill never triggered, so that answer came from Claude without it: the audit pair won, the direction pair lost. Counting only the four pairs where it did trigger, the audit skill won 3 and lost 1, and the direction skill won 3 and tied 1. The opening that failed to trigger the direction skill was "I want to build a system for my thesis"; it was covered before release.
 
 The model was Sonnet 5.6 with no other configuration files, and the maintainer was the only judge. Results may differ with your model or setup.
 
-On 2026-12-23 we also tested 0.6.0 on eight fictional proposals, each hiding one problem that undermines the whole study ([`evals/iteration-12/`](evals/iteration-12/), [`evals/iteration-13/`](evals/iteration-13/); Sonnet, three runs per proposal). It caught 24/24, but so did a single generic prompt asking Claude to act as a committee member, and so did Claude with nothing installed. For this kind of problem the plugin did no better, and it used more than six times the tokens of the generic prompt.
+On 2026-12-23 we also tested 0.6.0 on eight fictional proposals, each hiding one problem that undermines the whole study, such as claiming change over time from a one-time survey ([`evals/iteration-12/`](evals/iteration-12/), [`evals/iteration-13/`](evals/iteration-13/); Sonnet, three runs per proposal). It caught 24/24, but so did a single generic prompt asking Claude to act as a committee member, and so did Claude with nothing installed. For this kind of problem the plugin did no better, and it used more than six times the tokens of the generic prompt.
 
 How to read the table, evals after 0.4.1, and why earlier numbers deserve caution are in [`evals/README.md`](evals/README.md) (Chinese).
 
@@ -125,6 +127,8 @@ MIT License, see [LICENSE](LICENSE). The license covers the maintainer's origina
 |---|---|
 | [mis-thesis-guide](https://wayhong0928.github.io/mis-thesis-guide/) | A knowledge base on research methods and thesis writing, for looking up concepts and criteria |
 | [One-hour quickstart](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart.html) | Students who only use the ChatGPT, Claude, or Gemini web apps and want a thesis assistant set up in an hour (there's also a [Claude Code and Codex version](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart-agent.html)) |
+| [md-to-slides](https://wayhong0928.github.io/md-to-slides/) | Students who want to write slides in Markdown, with sample decks to start from |
+| [AI Agent Notes](https://wayhong0928.github.io/ai-agent-notes/) | Anyone who wants the concepts and setup behind AI agent tools such as Claude and Codex |
 | [thesis-notes-template](https://github.com/wayhong0928/thesis-notes-template) | Students who want to take literature notes in Obsidian with a ready-made template and filling rules |
 | [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) | Students using Claude Code or Codex who want AI to help narrow a direction and check a topic |
 | [claude-workflow-template](https://github.com/wayhong0928/claude-workflow-template) | Students using Claude Code on a thesis or research project who want a ready-made workflow setup: session handoff, dispatch templates, independent verification |

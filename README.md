@@ -14,13 +14,15 @@
 
 | 你說 | 叫用 | 它回 |
 |---|---|---|
-| 「老師叫我自己想題目，我完全沒方向」 | `research-direction-finding` | 完全沒方向的話，先給一項今天就能做的作業；有大方向就給幾個切入角度；題目要從老師的計畫延伸，就從你貼的內容列兩三個方向給你選。看不出你是哪一種才會先問。之後一輪推進一步，有新決定時附進度筆記，收出一句話時附對象、資料來源、最可能卡住的事和可以傳給老師的訊息 |
+| 「老師叫我自己想題目，我完全沒方向」 | `research-direction-finding` | 完全沒方向的話，先給一項今天就能做的作業；有大方向就給幾個切入角度；題目要從老師的計畫延伸，先請你貼計畫內容，再從裡面列兩三個方向給你選。看不出你是哪一種才會先問。之後一輪推進一步，有新決定時附進度筆記，收出一句話時附對象、資料來源、最可能卡住的事和可以傳給老師的訊息 |
 | 「我想做一個食物銀行的庫存系統當論文，資料庫用哪個好？」 | `research-direction-finding` | 先簡短回答技術問題，再說明做一個系統還不算研究問題，給你幾個切入角度、各要什麼資料，以及這週就能做的一件事 |
 | 「我想研究遠距工作對員工倦怠的影響，幫我看這個題目站不站得住」 | `research-question-audit` | 先直接說這個題目現在能不能做，再講最多四件要先處理的事、改成什麼樣子，以及已經站得住的地方。想要逐項的完整報告，跟它說一聲就有 |
 
 ## 安裝方式
 
 ### Claude Code
+
+在 Claude Code 的對話框輸入，一次一行：
 
 ```
 /plugin marketplace add wayhong0928/mis-thesis-skills
@@ -46,7 +48,7 @@ Codex 也支援開放的 [Agent Skills](https://agentskills.io/) 格式，讀取
 | SKILL | 管什麼 | 不管什麼 |
 |---|---|---|
 | `research-direction-finding` | 完全沒有研究方向、或只有一個大到不能當題目的領域興趣時，用起步策略與收斂漏斗（領域→主題→子題→題目→研究問題）一次推進一層，收出一句話的研究想法；有新決定時附進度筆記 | 不稽核收出來的題目站不站得住腳（那是下一個 SKILL）；不代替使用者讀文獻 |
-| `research-question-audit` | 稽核已經想出來的研究問題／研究想法，檢查缺口定位、收斂程度、句型、前後一致與可行性；跑完稽核後可進入逐項引導模式，一項一項幫你想清楚該怎麼回答 | 不會替你從零發想題目；不涉及問卷題項編寫、統計分析實跑等執行細節；研究設計沒有完整檢查，見「限制」 |
+| `research-question-audit` | 稽核已經想出來的研究問題／研究想法，檢查缺口定位、收斂程度、句型、前後一致與可行性；你想接著改的話，一次陪你改一項，最後給一份改好的研究問題 | 不會替你從零發想題目；不涉及問卷題項編寫、統計分析實跑等執行細節；研究設計沒有完整檢查，見「限制」 |
 
 判準多數取自公開的學術方法學資源，出處在各 SKILL 的 `references/`；研究方向收斂有一部分是資管領域教師在課堂與指導場合分享的實務經驗，沒有外部出處。設計與提煉過程記錄在[〈把教材做成 SKILL〉](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html)。
 
@@ -77,9 +79,9 @@ claude plugin update thesis-toolkit@mis-thesis-skills
 
 ## 評測
 
-兩個 SKILL 都用 Anthropic 官方的 [skill-creator](https://github.com/anthropics/skills) 流程跑過評測：設計測試案例、比較「有無 SKILL」兩臂的輸出、逐條斷言評分。
+兩個 SKILL 都用 Anthropic 官方的 [skill-creator](https://github.com/anthropics/skills) 流程跑過評測：設計測試案例，比較裝了和沒裝 SKILL 的回答，再照事先列好的條件逐條評分。
 
-2026-09-28 的 [`evals/iteration-6/`](evals/iteration-6/)：Sonnet 5 每題 3 次、Opus 5.5 每題 1 次，下表是「使用者實際拿到的東西對不對」這類斷言的通過率。
+2026-09-28 的 [`evals/iteration-6/`](evals/iteration-6/)：Sonnet 5 每題 3 次、Opus 5.5 每題 1 次，下表是「使用者實際拿到的東西對不對」這類條件的通過率。
 
 | SKILL | 模型 | 沒裝 | 0.3.0 | 0.4.0 |
 |---|---|---|---|---|
@@ -88,24 +90,24 @@ claude plugin update thesis-toolkit@mis-thesis-skills
 | research-direction-finding | Sonnet | 0.55 | 0.93 | 0.98 |
 | | Opus | 0.65 | 1.00 | 1.00 |
 
-這張表量的是各 SKILL 自己的判準有沒有做到，不等於比一般提示詞好用。所以 0.7.0 另外做了盲選（[`evals/iteration-18/`](evals/iteration-18/)）：同一個學生的問題，一份由 SKILL 回，一份由一句通用提示「你是熟悉台灣碩士論文的指導老師，請幫我」回，維護者遮住來源選比較有用的那份，每個 SKILL 5 組，事先訂好贏 4 組才留。
+這張表量的是各 SKILL 自己的判準有沒有做到，不等於比一般提示詞好用。所以 0.7.0 開發時另外做了盲選（[`evals/iteration-18/`](evals/iteration-18/)）：同一個學生的問題，一份由 SKILL 回，一份由一句通用提示「你是熟悉台灣碩士論文的指導老師，請幫我」回，維護者遮住來源選比較有用的那份，每個 SKILL 5 組，事先訂好贏 4 組才留。
 
 | SKILL | 贏 | 差不多 | 輸 | 去留 |
 |---|---|---|---|---|
 | research-question-audit | 4 | 0 | 1 | 留 |
 | research-direction-finding | 3 | 1 | 1 | 差一組沒過，維護者決定留下 |
 
-兩個 SKILL 各有一組沒被叫用，那組比的其實是沒用 SKILL 的回答：檢查題目那組贏，找方向那組輸。只看有叫用的 4 組，檢查題目 3 勝 1 敗，找方向 3 勝 1 平。找方向沒叫到的是「想做一個系統當論文」這種開場，0.7.0 已經補上。
+兩個 SKILL 各有一組沒被叫用，那組比的其實是沒用 SKILL 的回答：檢查題目那組贏，找方向那組輸。只看有叫用的 4 組，檢查題目 3 勝 1 敗，找方向 3 勝 1 平。找方向沒叫到的是「想做一個系統當論文」這種開場，發布前已經補上。
 
 受測的是 Sonnet 5.6，環境沒有其他設定檔，選的人只有維護者一位。你的模型或設定不同，結果可能不一樣。
 
-2026-12-23 另外用 8 份各藏一個根本問題的虛構計畫書測過 0.6.0（[`evals/iteration-12/`](evals/iteration-12/)、[`evals/iteration-13/`](evals/iteration-13/)，Sonnet 每份 3 次）：指出 24/24，但請 Claude 扮口試委員的通用提示也是 24/24，沒裝同樣 24/24。找這類問題，裝了沒有比較好，用量反而是通用提示的 6 倍以上。
+2026-12-23 另外用 8 份虛構計畫書測過 0.6.0（[`evals/iteration-12/`](evals/iteration-12/)、[`evals/iteration-13/`](evals/iteration-13/)，Sonnet 每份 3 次），每份各藏一個會動搖整篇研究的問題，例如只發一次問卷卻主張變化：指出 24/24，但請 Claude 扮口試委員的通用提示也是 24/24，沒裝同樣 24/24。只想找這類問題，用通用提示就夠，裝了沒有比較好，token 用量反而是 6 倍以上。
 
 怎麼讀這張表、0.4.1 之後的評測，以及更早的數字為什麼要保守看待，見 [`evals/README.md`](evals/README.md)。
 
 ## 限制
 
-- 有三件事沒有完整檢查：借用的理論有沒有測齊必要構念、構念和相近概念分不分得開、資料設計撐不撐得起主張。`research-question-audit` 只碰得到一部分，例如時態和資料設計不符、自編量表沒報區辨效度。其他的 Claude 看到了可能會說，但沒說不代表沒問題，請和指導教授確認。
+- 有三件事沒有完整檢查：借用的理論有沒有測齊必要構念、構念和相近概念分不分得開、資料設計撐不撐得起主張。`research-question-audit` 只碰得到一部分，例如只發一次問卷卻寫成隨時間變化、自編量表沒報區辨效度。其他的 Claude 看到了可能會說，但沒說不代表沒問題，請和指導教授確認。
 - 只看你貼的內容。它說可以做，代表貼的這一段沒查出問題。
 - 兩個 SKILL 只指出問題、給改法，不替你讀文獻，也不跑統計。稽核結果要不要採用，仍要你自己判斷。
 - 評測案例由維護者設計，數字是方向性觀察（見上一節）。
@@ -134,12 +136,4 @@ MIT License，詳見 [LICENSE](LICENSE)。授權範圍是站方原創的文字�
 [看整套流程怎麼走](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-thesis-stages.html)
 <!-- family:cards:end -->
 
-## 同系列
-
-| 資源 | 適合誰 |
-|---|---|
-| [mis-thesis-guide](https://wayhong0928.github.io/mis-thesis-guide/) | 研究方法與論文寫作的知識庫，查觀念、查判準 |
-| [一小時上手](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart.html) | 只用 ChatGPT、Claude、Gemini 網頁版，想在一小時內建好論文助手（另有 [Claude Code、Codex 版](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart-agent.html)） |
-| [thesis-notes-template](https://github.com/wayhong0928/thesis-notes-template) | 想用 Obsidian 做文獻筆記，要現成的模板和填寫規則 |
-| [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) | 用 Claude Code 或 Codex，想讓 AI 陪你收斂方向、檢查題目 |
-| [claude-workflow-template](https://github.com/wayhong0928/claude-workflow-template) | 用 Claude Code 做論文或研究專案，想要現成的工作流程設定：接續進度、派工模板、獨立驗收 |
+只用 ChatGPT、Claude、Gemini 網頁版的話，可以從[一小時上手](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart.html)開始，另有 [Claude Code、Codex 版](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart-agent.html)。

@@ -1,15 +1,15 @@
 # 評測紀錄
 
-0.7.0 留下 `research-direction-finding` 和 `research-question-audit` 兩個 SKILL，另外兩個已移除，它們的評測紀錄照留。都用 Anthropic 官方的 [skill-creator](https://github.com/anthropics/skills) 流程跑過評測：設計測試案例、比較「有無 SKILL」兩臂的輸出、逐條斷言評分。各輪的設定與評分方式寫在該輪資料夾的 README 或 SPEC。
+0.7.0 留下 `research-direction-finding` 和 `research-question-audit` 兩個 SKILL，另外兩個已移除，它們的評測紀錄照留。iteration-6 和更早的幾輪用 Anthropic 官方的 [skill-creator](https://github.com/anthropics/skills) 流程：設計測試案例、比較「有無 SKILL」兩臂的輸出、逐條斷言評分；之後各輪依要回答的問題另訂做法。各輪的設定與評分方式寫在該輪資料夾的 README 或 SPEC。
 
 ## iteration-6（2026-09-28，三個 SKILL）
 
-18 個案例，Sonnet 5 每題 3 次、Opus 5.5 每題 1 次，比較沒裝、0.3.0、0.4.0 三個版本。數字表在專案根目錄的 README；完整設定、逐題數字、評分者一致率（96.4%）與限制，見 [`iteration-6/README.md`](iteration-6/README.md)。
+18 個案例，Sonnet 5 每題 3 次、Opus 5.5 每題 1 次，比較沒裝、0.3.0、0.4.0 三個版本。專案根目錄的 README 只列現在還留著的兩個 SKILL，共 11 個案例；三個 SKILL 的數字表、設定、逐題數字、評分者一致率（96.4%）與限制，見 [`iteration-6/README.md`](iteration-6/README.md)。
 
-讀那張表時要知道的事：
+讀三個 SKILL 的那張表時要知道的事，下面第一點的前三個例子講的是已移除的學術寫作檢查：
 
 - 效益主要來自在地規則與「不要把合格的地方判成錯」。沒裝 SKILL 的模型會對已經改好的段落挑出不存在的錯誤、把合格的「影響」判成因果越線、抓不到「判別效度」「模型擬合」這類大陸統計術語，也會在使用者資訊不足時繼續追問。
-- Opus 5.5 沒裝 SKILL 也答得不差，差距比 Sonnet 小，但仍有 +0.20 到 +0.35。
+- Opus 5.5 沒裝 SKILL 也答得不差，差距比 Sonnet 小，但仍有 +0.20 到 +0.35，現在留著的兩個是 +0.27 和 +0.35。
 - 案例由維護者設計，Opus 每題只跑 1 次，這些數字是方向性觀察，不是穩定的效果估計。
 
 ## iteration-7、iteration-8（2026-10-05，只測 academic-writing-discipline）
@@ -53,7 +53,7 @@
 
 ## iteration-17、iteration-18（2026-12-23，每個 SKILL 該不該留）
 
-- [`iteration-17/`](iteration-17/)：12 位虛構學生，走找方向、檢查題目、問下一步、檢查寫作四段，比 SKILL、短版和一句通用提示。模型評分和維護者的選擇只有 5.5/8 一致，沒到事先訂的 6，所以不採用，改由維護者盲選。找方向、檢查題目、檢查寫作各 5 組都只贏 3 組，沒到 4 組的門檻。流程導覽移除。
+- [`iteration-17/`](iteration-17/)：12 位虛構學生，走找方向、檢查題目、問下一步、檢查寫作四段，比 SKILL、短版和一句通用提示；問下一步沒有短版。模型評分和維護者的選擇只有 5.5/8 一致，沒到事先訂的 6，所以不採用，改由維護者盲選。找方向、檢查題目、檢查寫作各 5 組都只贏 3 組，沒到 4 組的門檻。流程導覽移除。
 - [`iteration-18/`](iteration-18/)：三個 SKILL 改成先直接回答、只講命中的項目，再用 15 題新題目盲選一次。檢查題目 4 勝 1 敗，找方向 3 勝 1 平 1 敗，檢查寫作 1 勝 4 敗。檢查題目和找方向各有一組 SKILL 沒被叫用，只看有叫用的是 3 勝 1 敗與 3 勝 1 平。選的人只有維護者一位，每段 5 組只看得出大差距。
 
 ## iteration-19（2026-12-23，學術寫作檢查對提示詞）
@@ -66,8 +66,8 @@
 
 ## 每個 SKILL 留著的理由
 
-- `research-direction-finding`：一次收一層；資訊不足時停下來請使用者去讀文獻，沒裝時模型會繼續追問。依據是 iteration-6（0.55 對 0.98，用的是 SKILL 自己的判準）。
-- `research-question-audit`：固定檢查缺口定位、句型與「台灣還沒人做」這類理由。依據是 iteration-6（0.67 對 1.00，同上）；找根本問題則和通用提示分不出高下。
+- `research-direction-finding`：一次收一層；資訊不足時停下來請使用者去讀文獻，沒裝時模型會繼續追問。依據是 iteration-6（Sonnet 0.55 對 0.98，用的是 SKILL 自己的判準）。
+- `research-question-audit`：固定檢查缺口定位、句型與「台灣還沒人做」這類理由。依據是 iteration-6（Sonnet 0.67 對 1.00，同上）；找根本問題則和通用提示分不出高下。
 
 上面兩個都在 iteration-18 和通用提示盲選比過：檢查題目 4 勝 1 敗，找方向 3 勝 1 平 1 敗，後者差一組沒過門檻，由維護者決定留下。
 
