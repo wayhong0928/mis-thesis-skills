@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""iteration-17 跑完之後用的：chain 連續走三段、blind 產生維護者盲選頁、sum 彙整。
+"""iteration-17 跑完之後用的：chain 連續走三段、blind／blind2 產生維護者盲選頁、sum 彙整。
 
-用法：IT12_WORK=<repo 外的資料夾> python report17.py chain | blind | sum [--answers "1左 2右 3差不多 ..."]
+用法：IT12_WORK=<repo 外的資料夾> python report17.py chain | blind | blind2 | sum [--answers "1左 2右 3差不多 ..."]
 """
 import argparse
 import html
@@ -70,7 +70,8 @@ MD = MarkdownIt("commonmark", {"html": False, "breaks": True}).enable("table")
 
 
 def md(t):
-    return MD.render(t)
+    # 粗體緊貼中文標點時 CommonMark 不認，轉完再補
+    return R.re.sub(r"\*\*([^*\n]+?)\*\*", r"<strong>\1</strong>", MD.render(t))
 
 
 def side(st, sid, arm):
@@ -114,6 +115,54 @@ def called(st, sid):
     return bool(R.load(d / "transcript.json")["meta"]["skills"] if st == "direction" else R.load(d / "timing.json")["skill_calls"])
 
 
+FUNC = {"research-question-audit": "研究問題檢查", "academic-writing-discipline": "學術寫作檢查", "research-direction-finding": "研究方向引導", "thesis-roadmap": "論文流程導覽"}
+
+
+def mask2(t):
+    """第二輪的遮名：名稱換成功能名稱，檢查點字母留著，不留下沒頭沒尾的字。"""
+    t = R.re.sub(r"thesis-toolkit[:：]", "", t)
+    for k, v in FUNC.items():
+        t = R.re.sub(rf"`?{k}`?", v, t)
+    t = R.re.sub(r"(?m)^.*(check_text\.py|check_citations\.py|grep-checks\.sh).*\n?", "", t)
+    return R.re.sub(r"(?i)\bskill\b", "工具", t.replace("thesis-toolkit", "這套工具"))
+
+
+def pairs2():
+    rnd, out = random.Random("it17-blind-2"), []
+    seen = {(p["stage"], p["sid"]) for p in R.load(BL / "key.json")}
+    for st in ("direction", "question", "writing"):
+        ok = [i for i in R.S if (st, i) not in seen and called(st, i)]
+        if st == "direction":
+            ids = rnd.sample(ok, 4)
+        else:
+            clean = [i for i in ok if R.S[i][st]["kind"].startswith("沒有")]
+            ids = rnd.sample(clean, 2) + rnd.sample([i for i in ok if i not in clean], 2)
+            rnd.shuffle(ids)
+        lefts = ["tool", "tool", "generic", "generic"]
+        rnd.shuffle(lefts)
+        out += [{"stage": st, "sid": i, "left": l, "right": "generic" if l == "tool" else "tool"} for i, l in zip(ids, lefts)]
+    return out
+
+
+def side2(st, sid, arm):
+    d = R.RUNS / st / sid / arm
+    if st != "direction":
+        return md(mask2((d / "response.md").read_text(encoding="utf-8")))
+    return "".join(f'<div class="{m["role"]}"><b>{"學生" if m["role"] == "student" else "AI"}</b>{md(mask2(m["text"]))}</div>' for m in R.load(d / "transcript.json")["log"])
+
+
+def blind2():
+    ps, cards = pairs2(), []
+    for n, p in enumerate(ps, 1):
+        s, st = R.S[p["sid"]][p["stage"]], p["stage"]
+        who = f"<p>學生一開口說：{html.escape(s['open'])}</p><p>他的背景，AI 一開始看不到：{html.escape('；'.join(s['facts']))}</p>" if st == "direction" else md(s["prompt"])
+        cards.append(f'<section data-n="{n}"><h2>第 {n} 組，共 {len(ps)} 組：{STAGE[st]}</h2><div class="who">{who}</div><div class="two"><article><h3>左</h3>{side2(st, p["sid"], p["left"])}</article><article><h3>右</h3>{side2(st, p["sid"], p["right"])}</article></div></section>')
+    (BL / "key2.json").write_text(json.dumps(ps, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    t = (R.IT / "tools" / "blind2.html").read_text(encoding="utf-8").replace("<!--CARDS-->", "\n".join(cards))
+    (BL / "盲選第二輪.html").write_text(t, encoding="utf-8", newline="\n")
+    print(len(ps), "組已寫出")
+
+
 def summary(answers):
     if answers:
         got, pts = dict(R.re.findall(r"(\d)\s*(左|右|差不多)", answers)), 0
@@ -145,12 +194,14 @@ def summary(answers):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["chain", "blind", "sum"])
+    ap.add_argument("what", choices=["chain", "blind", "blind2", "sum"])
     ap.add_argument("--answers", default="")
     a = ap.parse_args()
     if a.what == "chain":
         R.pool(chain, [(i, m) for i in ("p01", "p04", "p08") for m in ("tool", "lite", "generic")], 9)
     elif a.what == "blind":
         blind()
+    elif a.what == "blind2":
+        blind2()
     else:
         summary(a.answers)

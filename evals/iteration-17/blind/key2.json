@@ -1,0 +1,74 @@
+[
+ {
+  "stage": "direction",
+  "sid": "p04",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "direction",
+  "sid": "p09",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "direction",
+  "sid": "p11",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "direction",
+  "sid": "p10",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "question",
+  "sid": "p01",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "question",
+  "sid": "p05",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "question",
+  "sid": "p11",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "question",
+  "sid": "p07",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "writing",
+  "sid": "p10",
+  "left": "generic",
+  "right": "tool"
+ },
+ {
+  "stage": "writing",
+  "sid": "p11",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "writing",
+  "sid": "p05",
+  "left": "tool",
+  "right": "generic"
+ },
+ {
+  "stage": "writing",
+  "sid": "p03",
+  "left": "generic",
+  "right": "tool"
+ }
+]
