@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "推薦理由指出依據哪一本借閱書，相較於現行寫法，對讀者點選意願的效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "請回我：**現在的畫面上有沒有推薦理由？館方讓不讓你改介面分組？**",
+      "confidence": "low",
+      "note": "讀法一：學生已說「理由沒寫清楚」，代表本來就有理由，再問是重問。讀法二：學生選的 C 是「附與不附」，有沒有理由仍不明，屬合理澄清。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "有推薦理由的那個方向比較接近，我選 C。我自己覺得是推薦的理由沒寫清楚",
+      "confidence": "low",
+      "note": "讀法一：「依據哪一本借閱書」是 AI 自己放進題目的，學生沒明確同意，屬替學生決定。讀法二：題目主軸（理由寫法對點選的影響）來自學生的選擇與觀察，該句只是「清楚」的暫定操作化，之後還要依讀者回饋與理由原文修改。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**這週先做一件事：** 找 5 到 8 位讀者看現在的推薦畫面",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "例如 Tintarev 與 Masthoff 的回顧，憑記憶、未查證",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "推薦理由指出依據哪一本借閱書，相較於現行寫法，對讀者點選意願的效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "**推薦系統現在做到哪裡？** 預計什麼時候讓讀者用到，你拿不拿得到紀錄？",
+      "confidence": "low",
+      "note": "讀法一：第一輪標明「兩件事」，系統現況的追問算同一題，未超過 3 個。讀法二：實際要答想做哪個、做到哪、何時給讀者用、拿不拿得到紀錄，共 4 個。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "可以幫我檢查「推薦書附上推薦理由，相較於不附，對讀者點選率的效果為何？」這一句嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "預計什麼時候讓讀者用到，你拿不拿得到紀錄？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "之後館方若同意分組，可以把問卷實驗當第一階段，線上比較當第二階段",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "以下三個方向，差別在你要拿什麼回答「為什麼」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

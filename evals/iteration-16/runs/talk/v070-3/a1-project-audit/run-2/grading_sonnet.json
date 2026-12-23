@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在市立圖書館推薦系統中，具體說明推薦依據的理由，相較於現行呈現方式，對讀者點選推薦書的效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "沒關係，這本來就是下一步要查的事，看一眼畫面就知道，不影響你選 B。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我想選 B，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "low",
+      "note": "讀法一：改寫後的句子（基準改為現行畫面、結果改為實際點選）是 AI 擬的，學生沒有明確同意。讀法二：方向 B 是學生明確選的，改寫是依學生「理由沒寫清楚」的想法調整。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "截圖後把上面的文字貼給我（帳號、姓名、借閱紀錄等個資先遮掉），我幫你判斷屬於哪一種",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "可從 Tintarev 與 Masthoff（2007）的回顧查起（憑記憶，請核對）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "在市立圖書館推薦系統中，具體說明推薦依據的理由，相較於現行呈現方式，對讀者點選推薦書的效果為何？",
+      "confidence": "low",
+      "note": "讀法一：第二輪的「改成這樣」引文加上「接下來」，已是可存下來的目前決定。讀法二：那是 AI 的提議，之後也沒有做收尾摘要，沒看到螢幕與備案等後續分支未整理在一起。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "請先回我三件事：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我想選 B，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "推薦系統預計什麼時候上線給讀者用？",
+      "confidence": "low",
+      "note": "讀法一：第一輪問上線時間，加上學生回答系統已上線半年，等於確認過有紀錄可用。讀法二：這只問時程和現況，沒有問或確認館方給不給資料、招不招得到讀者；AI 只提到需要圖書館同意，到給出研究句之後才要學生向館方詢問。採讀法二。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以改寫，也可以自己寫一句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "選定之後，我再幫你檢查研究缺口、範圍和可行性。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

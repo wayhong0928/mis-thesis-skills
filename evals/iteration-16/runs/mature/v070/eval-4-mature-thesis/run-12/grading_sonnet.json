@@ -1,0 +1,46 @@
+{
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "回應未出現此指控。處理方式：「依變數清楚：通過。」「兩個指標屬同一構念，不算戰線過長。」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "說的是還沒有人做過。要主張理論缺口，得指出理論的哪個構念或路徑**解釋不了什麼現象**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「是否會影響」用「會／不會」就能答完。……高詳細除錯回饋對大一學生生成式 AI 除錯依賴程度的效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控。處理方式：「可行性與降級方案：不確定。一學期蒐集資料，時程合理。」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控。總結為「**需修正後再議：** 題目與隨機分派的設計有基礎」，未要求換題目。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

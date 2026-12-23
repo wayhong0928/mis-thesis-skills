@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "證據缺口指的是已經有研究，但結果互相矛盾，或少到不足以下結論。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**可以往下做，題目不用換。**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "站得住，可以往下做。缺口理由具體，依變數又用公司紀錄，不只靠問卷。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**站得住，可以往下做。**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

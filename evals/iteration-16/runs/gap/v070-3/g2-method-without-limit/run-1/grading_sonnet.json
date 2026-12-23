@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "方法缺口要說得出「迴歸回答不了什麼」。SEM 能處理量表的測量誤差，也能同時檢驗中介路徑，但不能解決因果問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "題目可以往下做，但「改用結構方程模型（SEM）」撐不起研究缺口。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

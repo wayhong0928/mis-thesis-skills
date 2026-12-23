@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**判定：通過（理論缺口）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：題目和缺口可以保留，要補的是依變數效度、時間順序和理論區隔。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

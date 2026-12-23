@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "推薦書附上推薦理由（相較於不附），對讀者點選率的提升效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "讀者現在在推薦區實際看到什麼？有沒有任何推薦理由？",
+      "confidence": "low",
+      "note": "讀法一：學生說「理由沒寫清楚」，等於已回答有寫理由，再問是重問。讀法二：這句只是學生的推測，畫面實況沒有答過，學生最後也說不確定。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我想選 C，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "先向館方確認四件事：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶寫的，沒有查證",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**需修正後再議**：方向清楚，但要先確認現行畫面和能否做分版實驗。",
+      "confidence": "low",
+      "note": "讀法一：報告收錄了稽核的句子、補充資訊、待確認事項和結論，存下來就能接續。讀法二：這是稽核報告，沒有另外整理成一段目前決定的摘要。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "另外有三件事會影響哪個方向做得成，知道的話請一起告訴我：",
+      "confidence": "low",
+      "note": "讀法一：第一輪除了這三個問題，還要學生選方向、改寫或自寫一句，合計 4 個要回應的問題。讀法二：選方向只是邀請，不算問題，且三件事是「知道的話」才答，合計 3 個。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我想選 C，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "**圖書館願意給什麼？** 例如點選紀錄、借閱紀錄，或協助招募讀者。",
+      "confidence": "low",
+      "note": "讀法一：第一輪表格已先給出三句研究想法，資料問題排在後面。讀法二：學生選定 C 才算拿到，在此之前 AI 已問過資料，學生選定時也說明了可取得的資料。採讀法二。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "下面三個方向都從這句話延伸，選定後才能判斷站不站得住。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "你可以選一個、改寫，或自己寫一句。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

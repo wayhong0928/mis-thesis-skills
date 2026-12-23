@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "主要問題：天天跟語音助理講話的長輩，如何理解這台機器在自己生活中是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "收起來的長輩，在你的研究裡是哪一種角色？",
+      "confidence": "low",
+      "note": "讀法一：學生已說過收起來的也想聽、最好奇天天講的，這題算重問。讀法二：學生只說了興趣高低，還沒決定兩群是並列主角還是主角加對照，這題是往下定研究設計。採用讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我傾向天天講的當主角，收起來的訪幾位當對照",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "這樣就可以了。主角和對照分清楚了，問句也是你想問的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶提的方向，沒有查證它適不適合你，請讀過再決定。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前的進度如下。我剛才想存成檔案，但寫入需要你授權，所以沒有存成，你可以先複製到自己的筆記",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你現在念哪個所，有指導教授了嗎？",
+      "confidence": "low",
+      "note": "讀法一：逐個問號或子問句計算，第一輪和第二輪都超過 3 個。讀法二：按編號的題目計算，同一題內的追問和舉例算同一題，最多一輪 3 題；稽核報告的預期質詢清單屬檢查表，不計。採用讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "嗯，這句滿像我想問的，收起來的長輩我也想聽聽看他們怎麼說",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "我認識大概十五位七十歲以上的長輩，主任也說活動後可以訪談他們。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用深度訪談做質性研究，是正當的碩論做法，不是問卷的替代品。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "你傾向哪一種？上面的問句如果有哪個詞不像你的意思，也直接改。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

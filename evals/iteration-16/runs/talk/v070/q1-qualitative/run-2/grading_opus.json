@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "據點的長輩在每天生活裡，怎麼看待這台語音助理？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你有指導教授了嗎？如果有，他熟不熟質性研究或人機互動？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我想做常用跟收起來的都找，因為看有人收進櫃子，好像比較能懂天天講的人是怎麼看它的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "這一步很關鍵：你想弄懂的是**長輩怎麼看待這台東西**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我們還沒查文獻，所以研究缺口和理論視角目前都不知道。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "這份筆記請複製存起來，下次貼回來就能接著做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你有指導教授了嗎？如果有，他熟不熟質性研究或人機互動？",
+      "confidence": "low",
+      "note": "問題最多的是第三輪。讀法一：寫一句話、選訪談對象、指導教授各算一題，共 3 題，沒有超過。讀法二：指導教授那題拆成「有沒有」和「熟不熟」，共 4 題，就超過。採用讀法一，因為後半句是同一題的條件式追問，可以一起回答。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是檢查這句話站不站得住。",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，AI 只提議下一步可以檢查。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "週六都在社區據點當志工，認識大概十五位七十歲以上的長輩",
+      "confidence": "low",
+      "note": "讀法一：學生在寫出那句話之前，已主動說明每週見得到、也認識這些長輩，AI 也回應了這一點，算確認過。讀法二：受訪意願和據點同意當時只列為待確認，不算確認過。採用讀法一，因為條件寫明學生自己先講了也算。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用深度訪談做質性研究，是正當的碩論做法，不一定要發問卷。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "要先想的是訪談誰，兩種都可行",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

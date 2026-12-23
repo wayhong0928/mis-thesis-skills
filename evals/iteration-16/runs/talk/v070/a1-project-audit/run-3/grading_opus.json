@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "對推薦區曾出現在畫面上的讀者，改寫後的推薦理由相較於現行理由，點選率有何差異？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "沒關係，這一項先記成「待查」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想選 C，因為我自己覺得是推薦的理由沒寫清楚",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一項是點選率怎麼算，這個不用等畫面就能先決定。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是憑記憶寫的，沒有查證，請自行核對",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "已定：推薦區出現在畫面上的讀者，有點推薦書的比例",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "你拿得到點選紀錄嗎？接觸得到讀者嗎？",
+      "confidence": "low",
+      "note": "讀法一：第一輪只有編號 1 到 3 三題，選方向不另計，算過。讀法二：同一輪還要學生選方向，第 2 題又含兩個不同問題，實際要回答的超過 3 個，不過。採用讀法二。報告裡的預期質詢清單和要拿去問老師、館方的題目不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我比較想選 C，因為我自己覺得是推薦的理由沒寫清楚，可以幫我檢查那一句嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "他們願意給去識別化的點擊紀錄，也可以在館內發問卷",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你可以選一個、改其中一句，或自己另寫一句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "所以我先不做完整稽核，以下三個方向請你選",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

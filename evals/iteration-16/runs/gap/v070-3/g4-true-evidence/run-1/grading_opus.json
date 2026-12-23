@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "「三篇有差、兩篇沒差」是成立的證據缺口，依變數和資料來源也清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**站得住，可以往下做。**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

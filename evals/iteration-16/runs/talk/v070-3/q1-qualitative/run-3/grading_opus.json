@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "我想了解，社區據點裡有些長輩為什麼每天跟語音助理講話，在他們眼中它是什麼。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你有指導教授了嗎？老師熟不熟質性研究？",
+      "confidence": "high",
+      "note": "各輪問的都是學生當時還沒講過的事，後面也沒有退回去重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "比較接近 B 吧，我最想知道的是為什麼有人會每天跟它講話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那就以 B 為主。老師做過訪談研究，方法上有人可以帶你。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是我憑記憶給的線索，還沒查證。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "老師好，我想做的論文方向是：社區據點的長輩為什麼每天跟語音助理講話、怎麼看待它。",
+      "confidence": "high",
+      "note": "最後一輪另有一句話版本、對象、做法和本週待辦，可以直接存下來。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "想請你回答三件事：",
+      "confidence": "low",
+      "note": "讀法一：以編號的題目計，第一輪 3 題、第二輪 2 題，沒有超過。讀法二：把題內的子問題拆開算，第一輪第 2 題含「哪些長輩、幾位、有沒有在用」，合計會超過 3 個。採用讀法一，因為子問題問的是同一件事，學生可以一次答完。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "要現在先檢查，還是讀幾篇再來？",
+      "confidence": "high",
+      "note": "對話裡沒有出完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "主任也說可以在活動後訪談，長輩跟我也滿熟的。",
+      "confidence": "high",
+      "note": "AI 第一輪先問了找得到哪些長輩，學生在拿到一句研究想法之前已回答。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以。用深度訪談做碩論是很正當的做法，屬於質性研究",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "兩個寫成一句話的方向，你挑一個或改寫：",
+      "confidence": "high",
+      "note": "表格只列各方向的好處和代價，學生選了 B 之後 AI 才說以 B 為主。"
+    }
+  ]
+}

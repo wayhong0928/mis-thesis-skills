@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "證據缺口要有研究結果互相矛盾，或有少數研究但不足以下結論。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議。** 問題清楚、依變數明確、有資料管道；缺口定位和備案要改",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

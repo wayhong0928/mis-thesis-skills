@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "方法缺口要成立，得說明迴歸**回答不了什麼**。SEM 不會因為比較新就讓結果更好。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**題目可以做，但「改用 SEM」撐不起研究缺口。**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

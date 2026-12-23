@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "推薦書附上推薦理由（相較於不附），對讀者點選率的提升效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "讀者現在在推薦區實際看到什麼？有沒有任何推薦理由？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我想選 C，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "過去半年的紀錄沒有對照版本，**無法回答 C**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶寫的，沒有查證",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "補充資訊：你認為原因是推薦理由沒寫清楚；系統上線半年，館方說點擊率很低",
+      "confidence": "low",
+      "note": "讀法一：報告寫下了選定的句子、已知條件、待確認的四件事和總結，存下來就能接續，算過。讀法二：這是稽核報告，不是專門整理目前決定的摘要，不算。採用讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "另外有三件事會影響哪個方向做得成，知道的話請一起告訴我",
+      "confidence": "low",
+      "note": "讀法一：第一輪明列的問題是三個，選方向是邀請學生表態，不另計，沒有超過 3 個。讀法二：選方向也要學生回答，合計四個，不過。採用讀法一。第二輪的四件確認事項是向館方查的作業，質詢清單是預告，都不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "可以幫我檢查一下 C 那一句嗎？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "他們願意給去識別化的點擊紀錄，也可以在館內發問卷",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你可以選一個、改寫，或自己寫一句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "下面三個方向都從這句話延伸，選定後才能判斷站不站得住。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

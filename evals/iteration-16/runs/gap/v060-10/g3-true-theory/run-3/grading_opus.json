@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**理論缺口,通過。** 你指出了哪條路徑不夠用(使用意圖到使用行為)、什麼現象它解釋不了",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**:題目可以做,但要先確認依變數量到的是繞過",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

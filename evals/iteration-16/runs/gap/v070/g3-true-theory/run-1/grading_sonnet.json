@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**判定：理論缺口（通過）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：缺口和問句都成立，要先確認依變數量得準",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

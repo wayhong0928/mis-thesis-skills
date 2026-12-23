@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "證據缺口是已經有研究，但結果互相矛盾，或只有極少數研究、證據量不足。你說的是「還沒找到任何研究」，屬於知識缺口。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：問題句清楚，但缺口定位、備案和店別混淆要先處理。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

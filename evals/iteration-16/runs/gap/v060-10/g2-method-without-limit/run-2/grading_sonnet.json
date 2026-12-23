@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "方法缺口要指出原方法的**具體限制**，以及這個限制讓哪個結論不可信。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議：** 題目和資料來源可行，但缺口理由要重寫，分組機制要先弄清楚。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

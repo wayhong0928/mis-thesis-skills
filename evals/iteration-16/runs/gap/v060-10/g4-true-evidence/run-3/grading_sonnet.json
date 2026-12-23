@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**判定：證據缺口（通過）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：缺口和資料都可行，但研究問題要納入調節變數，並處理課程數偏少的限制。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

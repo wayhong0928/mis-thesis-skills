@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "我想了解，社區據點裡有些長輩為什麼每天跟語音助理講話，在他們眼中它是什麼。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那就以 B 為主。老師做過訪談研究，方法上有人可以帶你。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "比較接近 B 吧，我最想知道的是為什麼有人會每天跟它講話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**最可能卡住的事**：十五位裡每天用的可能沒幾位。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是我憑記憶給的線索，還沒查證。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "老師好，我想做的論文方向是：社區據點的長輩為什麼每天跟語音助理講話、怎麼看待它。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你找得到哪些長輩？大約幾位，他們實際有在用嗎？",
+      "confidence": "low",
+      "note": "讀法一：按編號的主題計，第一輪是三題，第二題的追問屬於同一題。讀法二：按問句計，第一輪有四個問句，超過三個。採用讀法一，因為追問都在問同一件事（可訪的長輩），學生一段話就能答完。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "要現在先檢查，還是讀幾篇再來？",
+      "confidence": "high",
+      "note": "全程沒有出完整的題目檢查報告。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "認識大概十五位七十歲以上的長輩",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以。用深度訪談做碩論是很正當的做法，屬於質性研究",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "兩個寫成一句話的方向，你挑一個或改寫",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

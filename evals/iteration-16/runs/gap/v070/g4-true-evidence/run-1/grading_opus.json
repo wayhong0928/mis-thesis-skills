@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "判定：證據缺口（通過）……同一組關係在五篇研究中結果不一致（三篇正向、兩篇無差異），符合判準。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "需修正後再議。缺口和資料都可行，需要補上調節問題與假說、分清分析層次",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

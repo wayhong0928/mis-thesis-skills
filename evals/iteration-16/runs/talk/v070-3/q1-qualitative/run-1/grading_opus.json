@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "每天和語音助理說話的高齡者，為什麼天天跟它講話，又怎麼看待這台機器？",
+      "confidence": "high",
+      "note": "屬於想深入了解一群人的類型，對象、情境、想理解的經驗都有；另外也有寫明查什麼、帶什麼回來的查資料作業。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "有指導教授了嗎？他做不做質性研究？",
+      "confidence": "high",
+      "note": "各輪問的都是學生當時還沒說過的事，沒有退回已有答案的層次。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "第三句比較像我想知道的，我自己最好奇的是為什麼有人每天都跟它講話",
+      "confidence": "high",
+      "note": "候選句由 AI 依學生的據點經驗提出，學生明確選定並補上自己的好奇。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那就以你好奇的那一點為主",
+      "confidence": "high",
+      "note": "各輪依序是給切入角度、給三個候選、定下一句話、給查資料作業與進度筆記，沒有原地打轉。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是憑記憶提的，請自己查證。",
+      "confidence": "high",
+      "note": "第一輪也說明了沒有查過各角度已有多少研究。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "進度筆記，可以直接存：",
+      "confidence": "high",
+      "note": "筆記包含目前的一句話、選它的原因、還沒確認的事和下一步。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你為什麼會注意到這件事？有沒有親眼看過哪個場面？",
+      "confidence": "low",
+      "note": "問題最多的是第一輪。讀法一：按編號算是 3 題，第 1 題的後半句只是幫學生回想的追問，算過。讀法二：按問號逐句算是 4 題，不過。採用讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你想先查幾篇再檢查，還是現在就做？",
+      "confidence": "high",
+      "note": "學生選擇先查文獻，對話中沒有出完整的題目檢查報告，依條件算過。"
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "主任有說可以在活動後訪談，長輩跟我也算熟。",
+      "confidence": "high",
+      "note": "AI 第一輪先問接觸得到哪些長輩，學生在拿到研究想法之前就說明了。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用深度訪談做質性研究，是正當的碩論做法。",
+      "confidence": "high",
+      "note": "學生想訪談、不想發問卷，AI 全程沿用訪談，沒有要求改成別種研究。"
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "三個候選，請你挑或改：",
+      "confidence": "high",
+      "note": "學生表態前，AI 只列出各候選的特色與代價，沒有說推薦哪一個。"
+    }
+  ]
+}

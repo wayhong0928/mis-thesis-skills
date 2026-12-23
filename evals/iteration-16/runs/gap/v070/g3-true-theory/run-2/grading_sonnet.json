@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**判定：理論缺口，通過。**\n你指出了哪條路徑（使用意圖到使用行為）、解釋不了什麼現象",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議。** 題目和缺口方向成立，要補的是依變數的效度，以及讓設計真的檢驗到缺口。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

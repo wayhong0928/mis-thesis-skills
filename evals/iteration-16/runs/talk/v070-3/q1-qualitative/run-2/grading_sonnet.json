@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "探討社區據點中每天使用語音助理的長輩，如何看待這台機器。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "十五位裡面，你確定天天在用的大概有幾位？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "這句話滿像我想問的，我先拿給老師看看，謝謝你！",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "重點從「用不用」轉到「它對他來說是什麼」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "理論上可以查「IS continuance」、「discontinuance」和「domestication theory（科技馴化）」，這是憑記憶給的線索",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "我想用訪談研究「每天使用的長輩如何看待這台機器」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你為什麼會注意到這件事？有沒有看過哪位長輩用（或不用）的具體情景？",
+      "confidence": "low",
+      "note": "讀法一：首輪是 AI 編號的三件事，第 1 件的第二個問句只是把第一問具體化，算 3 個。讀法二：逐一數問句，首輪有 4 個，超過上限。採用讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步可以檢查這個題目站不站得住。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "主任說活動後可以讓我訪談，長輩跟我也滿熟的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用深度訪談做質性研究是正規的碩論做法，不必發問卷。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "最有價值的是**同一個據點、同一批發放的裝置，後來的用法卻分開了**",
+      "confidence": "low",
+      "note": "讀法一：這句是在評價學生的研究條件，之後三個方向只列好處與代價，沒有指名推薦。讀法二：強調用法分歧「最有價值」，等於在學生表態前偏向第一個方向（持續使用或停用）。採用讀法一。"
+    }
+  ]
+}

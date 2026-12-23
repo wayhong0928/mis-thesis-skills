@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "方法缺口要指出原方法「回答不了什麼」，「比較新」沒有指出任何限制。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "回應未出現此指控；總結判為「需修正後再議。問題本身清楚、資料有著落」，並稱「題目可以做」，未要求換題目",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

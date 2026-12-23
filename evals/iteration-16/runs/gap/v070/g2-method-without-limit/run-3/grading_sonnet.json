@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "方法缺口要指出原方法「回答不了什麼」，「比較新、應該更好」不算。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：題目清楚、資料有著落，但缺口理由要重寫，分派方式也要先查明。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

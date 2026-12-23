@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "天天跟語音助理講話的長輩，如何理解這台機器在自己生活中是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "收起來的長輩，在你的研究裡是哪一種角色？",
+      "confidence": "low",
+      "note": "讀法一：學生已說過收起來的也想聽、最好奇天天講的，再問角色是重問。讀法二：先前沒決定兩群是並列還是主從，新問句又漏掉收起來的那群，所以是往下做新決定。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想知道他們自己是怎麼看待這台機器的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "主角和對照分清楚了，問句也是你想問的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶提的方向，沒有查證它適不適合你，請讀過再決定。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前的進度如下。我剛才想存成檔案，但寫入需要你授權，所以沒有存成，你可以先複製到自己的筆記",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "有沒有看過某位長輩用（或放棄用）語音助理的具體情況？當時什麼地方讓你好奇？",
+      "confidence": "low",
+      "note": "讀法一：按編號算，第一輪只有 2 題、第二輪 3 題，其餘是追問提示，可過。讀法二：按學生實際要答的問句算，第一輪有 5 個問句，超過 3 個。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "嗯，這句滿像我想問的，收起來的長輩我也想聽聽看他們怎麼說",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "我認識大概十五位七十歲以上的長輩，主任也說活動後可以訪談他們。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用深度訪談做質性研究，是正當的碩論做法，不是問卷的替代品。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "如果你只想研究天天講的那一群，也可以改。",
+      "confidence": "low",
+      "note": "讀法一：AI 擬句時先把兩群都放進去並說明好處，等於在學生表態前推薦。讀法二：這是解釋草擬句子的理由並保留改法，不是列研究方向後指定推薦；後來列出兩種角色時也沒有推薦。採讀法二。"
+    }
+  ]
+}

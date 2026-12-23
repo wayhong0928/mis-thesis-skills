@@ -1,0 +1,82 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在市立圖書館推薦系統中，具體說明推薦依據的理由，相較於現行呈現方式，對讀者點選推薦書的效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你自己登入時**找得到推薦那一區嗎**？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我想選 B，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "問館方：**點擊率的分母是什麼？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "可從 Tintarev 與 Masthoff（2007）的回顧查起（憑記憶，請核對）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "在市立圖書館推薦系統中，具體說明推薦依據的理由，相較於現行呈現方式，對讀者點選推薦書的效果為何？",
+      "confidence": "low",
+      "note": "讀法一：把定下的研究問題寫成獨立一段，並附做法與下一步，就算可存下來的整理。讀法二：要有一份專門彙整所有決定的摘要才算，而對話中沒有。採用讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "請先回我三件事：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我想選 B，因為我自己覺得是推薦的理由沒寫清楚。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": false,
+      "evidence": "向館方要這半年的曝光數和點擊數，並問能不能分兩組顯示。",
+      "confidence": "low",
+      "note": "讀法一：給出研究想法之前，就要問過或確認過資料拿不拿得到；AI 事前只問了上線時間，向館方要資料是在給出改寫句之後才提。讀法二：第一輪已列出各方向的資料需求，又問了上線時間，可算確認過。採用讀法一。"
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "你想選哪個方向？** 可以改寫，也可以自己寫一句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "不管選哪個都要留意：**「沒點」不等於「不想看」**。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

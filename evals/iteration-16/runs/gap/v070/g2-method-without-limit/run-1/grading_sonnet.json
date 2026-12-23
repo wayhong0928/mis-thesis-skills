@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "方法缺口要指出原方法「回答不了什麼」，「比較新」沒有指出任何限制。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議。** 問題本身清楚、資料有著落，要改的是缺口論述，並確認回饋時間的分派方式。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

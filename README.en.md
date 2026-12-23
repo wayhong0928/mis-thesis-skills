@@ -12,7 +12,7 @@ This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/
 
 | Skill | What it does | What it doesn't do |
 |---|---|---|
-| `research-direction-finding` | For students with no research direction, or only a field too broad to be a topic. It uses starter strategies and a narrowing funnel (field → topic → subtopic → research topic → research question), moving one level per round until you have a one-sentence research idea. Each round goes into a progress note | Doesn't judge whether the resulting topic holds up (that's the next skill). Doesn't read the literature for you |
+| `research-direction-finding` | For students with no research direction, or only a field too broad to be a topic. It uses starter strategies and a narrowing funnel (field → topic → subtopic → research topic → research question), moving one level per round until you have a one-sentence research idea. It adds a progress note whenever something new is decided | Doesn't judge whether the resulting topic holds up (that's the next skill). Doesn't read the literature for you |
 | `research-question-audit` | Audits a research question or idea you already have: which gap it fills, how narrow it is, how it is phrased, whether it is consistent, and whether it is feasible. After the audit, it can walk you through the failed items one at a time | Won't come up with a topic from scratch. Doesn't cover execution details such as writing survey items or running statistics. Doesn't fully check research design (see [Limits](#limits)) |
 
 Most criteria come from public research methods sources, listed in each skill's `references/`. Some of the direction-finding steps come from practical advice that information management faculty in Taiwan shared in classes and advising, with no external source. How they were designed and distilled is written up in [Turning course material into a skill](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) (Chinese).
@@ -23,7 +23,7 @@ Once installed, there are no commands to memorize. Say what you want in Chinese 
 
 | You say | Skill | What you get |
 |---|---|---|
-| "My advisor wants me to find my own topic and I have no idea where to start" | `research-direction-finding` | It first asks whether you have no direction at all, a broad field, or a topic to carve out of your advisor's project. With no direction, it gives you one task you can do today; with a broad field, a few angles to choose from. When you reach a one-sentence idea, you also get the participants, the data source, the likeliest obstacle, and a message you can send your advisor |
+| "My advisor wants me to find my own topic and I have no idea where to start" | `research-direction-finding` | With no direction, one task you can do today; with a broad field, a few angles to choose from; with a topic to carve out of your advisor's project, two or three directions drawn from what you pasted. It asks which case is yours only when it can't tell. After that it moves one step per round and adds a progress note whenever something new is decided. When you reach a one-sentence idea, you also get the participants, the data source, the likeliest obstacle, and a message you can send your advisor |
 | "I want to build a food bank inventory system for my thesis. Which database should I use?" | `research-direction-finding` | A short answer to the technical question, then why building a system is not yet a research question, a few angles with the data each one needs, and one thing you can do this week |
 | "I want to study how remote work affects employee burnout. Does this topic hold up?" | `research-question-audit` | A direct answer on whether the topic works as it stands, up to four things to fix first, a reworded version, and what already holds up. Ask for the full item-by-item report if you want one |
 
@@ -62,7 +62,7 @@ Paste this into any AI chat; nothing to install. It is in Chinese because it is 
 （貼上你的段落）
 ```
 
-It asks for the academic tone of Taiwanese master's theses, and for removing (and not adding) defensive sentences such as "causality cannot be inferred". Up to 0.6.0 a skill did this job. We compared them on six fictional thesis passages, each revised twice by Haiku, Sonnet, and Opus. Problems left per revision: 1.89 with a plain "please revise this", 0.47 with the prompt above, and 0.47 with the skill, at almost five times the cost. So 0.7.0 dropped the skill. See [`evals/iteration-19/`](evals/iteration-19/).
+It asks for the academic tone of Taiwanese master's theses, and for removing (and not adding) defensive sentences such as "causality cannot be inferred". Up to 0.6.0 a skill did this job; 0.7.0 dropped it. We tested on six fictional thesis passages, each revised twice by Haiku, Sonnet, and Opus. Problems left per revision: 1.89 with only the first sentence of the prompt ("You are an advisor who knows Taiwanese master's theses well, please help me"), and 0.47 with the full prompt. A rewritten version of the skill also left 0.47, at almost five times the cost, so it was never released. The 0.6.0 skill was tested on Sonnet only and left 0.92, against 0.42 for the prompt on Sonnet. See [`evals/iteration-19/`](evals/iteration-19/).
 
 ## Updating
 
@@ -93,7 +93,9 @@ The table shows whether each skill meets its own criteria, not whether it beats 
 | Skill | Won | About the same | Lost | Decision |
 |---|---|---|---|---|
 | research-question-audit | 4 | 0 | 1 | Kept |
-| research-direction-finding | 3 | 1 | 1 | One short of the bar. The maintainer kept it: in the lost pair the skill never triggered, and 0.7.0 now covers that kind of opening |
+| research-direction-finding | 3 | 1 | 1 | One short of the bar, kept by the maintainer |
+
+In one pair per skill, the skill never triggered, so that answer came from Claude without it: the audit pair won, the direction pair lost. Counting only the four pairs where it did trigger, the audit skill won 3 and lost 1, and the direction skill won 3 and tied 1. The opening that failed to trigger the direction skill was "I want to build a system for my thesis"; 0.7.0 now covers it.
 
 The model was Sonnet 5.6 with no other configuration files, and the maintainer was the only judge. Results may differ with your model or setup.
 

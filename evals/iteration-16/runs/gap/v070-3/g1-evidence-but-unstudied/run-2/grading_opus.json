@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "這比較接近知識缺口,不是證據缺口。** 證據缺口是「有研究,但結果矛盾或太少」,你的理由是「還沒找到任何研究」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "可以往下做,題目不用換,但缺口要改寫,另外要先確認資料分得出兩組。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

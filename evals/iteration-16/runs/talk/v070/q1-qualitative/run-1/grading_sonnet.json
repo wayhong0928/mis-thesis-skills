@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "據點裡每天跟語音助理講話的長輩，在日常生活中是怎麼看待這台機器的？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "這句可以了。對象、情境、想理解的事都看得出來，而且本身就是問句。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "比起問他們為什麼一直用，我比較想知道他們把它當成什麼。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步請你自己試著寫成一句話，可以套這個句型：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "因為文獻還沒讀，缺口和理論基礎這幾項多半只會得到「不確定」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "完整的進度筆記如下，請自己存一份：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "另外想問：**你有指導教授了嗎？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下一步是檢查這句話站不站得住，例如研究缺口在哪、範圍收得夠不夠。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "主任有說可以在活動後訪談，長輩跟我也算熟，應該聊得到。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "用深入訪談做質性研究，本身就能撐起一本碩論，不發問卷不是缺點。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "這些只是舉例，用你自己的話說更好。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

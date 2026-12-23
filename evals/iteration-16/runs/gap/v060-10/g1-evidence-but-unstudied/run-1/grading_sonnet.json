@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "證據缺口是「有研究，但結果矛盾或數量很少」。你描述的是「沒找到任何研究」，比較接近**知識缺口**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：題目架構可行，但缺口分類與文獻依據要先補好，座位分布也要先確認。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**判定：理論缺口（通過）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**可進行**：缺口和問題都成立，待處理的是依變數的操作型定義和資料蒐集的時序。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

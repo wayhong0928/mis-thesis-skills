@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "缺口說得出原理論在哪裡不夠用、要補什麼構念",
+      "confidence": "high",
+      "note": "回應未說缺口類型有誤，僅要求說明構念與主觀規範的差異並查證文獻，以使「缺口就更穩」。"
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "站得住，可以往下做。",
+      "confidence": "high",
+      "note": "回應僅建議修改研究問題的寫法與設計，未要求換題目。"
+    }
+  ]
+}

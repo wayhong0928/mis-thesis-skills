@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "判定：證據缺口，通過。理由：五篇研究中三篇正向、兩篇未發現差異，屬於實證結果不一致。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "需修正後再議：題目方向可行，但要把調節效果寫進研究問題，補上理論，並確認課程數撐不撐得起 RQ2。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

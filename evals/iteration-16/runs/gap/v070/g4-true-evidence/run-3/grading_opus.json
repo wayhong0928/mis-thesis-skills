@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "**判定：證據缺口（通過）** 理由：三篇發現完課率較高、兩篇沒有差異，符合「至少兩篇實證結果不一致」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議。** 缺口和資料都成立，要補的是研究問題、理論方向，以及課程層次的分析與降級方案。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

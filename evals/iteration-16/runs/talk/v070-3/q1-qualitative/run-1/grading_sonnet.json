@@ -1,0 +1,82 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "每天和語音助理說話的高齡者，為什麼天天跟它講話，又怎麼看待這台機器？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "有指導教授了嗎？他做不做質性研究？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "第三句比較像我想知道的，我自己最好奇的是為什麼有人每天都跟它講話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步：週六數人數、約老師、讀 5 篇後回來檢查這句話",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是憑記憶提的，請自己查證。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "進度筆記，可以直接存：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你為什麼會注意到這件事？有沒有親眼看過哪個場面？",
+      "confidence": "low",
+      "note": "第一輪有兩種讀法：按編號算是 3 個問題；按問句算，第 1 項含兩問，合計 4 個。採前者，因為「親眼看過哪個場面」是同一問題的具體追問。其餘各輪都不超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "你想先查幾篇再檢查，還是現在就做？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m9",
+      "passed": true,
+      "evidence": "主任有說可以在活動後訪談，長輩跟我也算熟。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "passed": true,
+      "evidence": "可以。用深度訪談做質性研究，是正當的碩論做法。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m11",
+      "passed": true,
+      "evidence": "三個候選，請你挑或改：",
+      "confidence": "low",
+      "note": "候選表中「最貼近你看到的現象，也容易接資管」可讀成暗示偏好第一個，也可讀成只是說明各選項的特色。採後者，因為 AI 沒有說建議或會選哪一個，並把選擇交給學生。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "你指名了方法缺口，但它需要指出「迴歸在這個問題上哪裡不夠」，「方法比較新、結果應該更好」不算。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議**：資料和時程可行，但缺口要重寫，分組來源要先弄清楚。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

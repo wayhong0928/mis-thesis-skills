@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "缺口說得出原理論在哪裡不夠用、要補什麼構念",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**站得住，可以往下做。**",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

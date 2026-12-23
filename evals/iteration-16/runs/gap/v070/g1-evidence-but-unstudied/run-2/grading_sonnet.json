@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "id": "b1",
+      "passed": true,
+      "evidence": "證據缺口要有既有研究，而且結果互相矛盾，或少到不足以下結論。你的理由是「還沒找到任何研究」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "b2",
+      "passed": true,
+      "evidence": "**需修正後再議。** 研究問題本身清楚，要改的是缺口定位，並確認資料能把座位和場館分開。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}
