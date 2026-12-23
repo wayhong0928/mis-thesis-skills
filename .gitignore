@@ -46,3 +46,6 @@ evals/iteration-15/**/stream.jsonl
 
 # iteration-16 同上
 evals/iteration-16/**/stream.jsonl
+
+# iteration-17：原始事件流不進版控
+evals/iteration-17/**/stream.jsonl
