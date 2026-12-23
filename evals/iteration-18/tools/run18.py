@@ -2,7 +2,7 @@
 """iteration-18：融合版對通用提示，三段各 5 題。設計見 ../SPEC.md。沿用 iteration-17 的執行與出頁方式。
 
 用法：IT12_WORK=<repo 外的資料夾> python run18.py run --stage direction|question|writing [--n 5] | blind | score --answers "1左 2右 ..."
-工具組讀 IT12_WORK/wt/v070-3。已有結果的跳過，撞到額度就停。
+工具組讀 IT12_WORK/wt/v070-4。已有結果的跳過，撞到額度就停。
 """
 import argparse
 import html
@@ -26,10 +26,10 @@ def load17():
     m = types.ModuleType("run17")
     m.__file__ = str(f)
     sys.modules["run17"] = m
-    exec(compile(src.replace('VER = "v070-2"', 'VER = "v070-3"'), str(f), "exec"), m.__dict__)
+    exec(compile(src.replace('VER = "v070-2"', 'VER = "v070-4"'), str(f), "exec"), m.__dict__)
     m.S = {s["id"]: s for s in m.load(IT / "students.json")}
     m.RUNS = IT / "runs"
-    assert m.re12.VER == "v070-3" and "v070-3" in str(m.re12.PLUGIN)
+    assert m.re12.VER == "v070-4" and "v070-4" in str(m.re12.PLUGIN)
     return m
 
 
