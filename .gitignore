@@ -34,3 +34,6 @@ evals/iteration-12/runs/**/stream.jsonl
 
 # iteration-13 同上
 evals/iteration-13/**/stream.jsonl
+
+# iteration-14 同上
+evals/iteration-14/**/stream.jsonl
