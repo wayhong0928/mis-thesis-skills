@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個禮拜一片空白很常見，通常不是你不夠認真，而是**題目很難憑空想出來**，要先看過一些東西才會有反應。",
+      "confidence": "low",
+      "note": "讀法一：只要實質上把使用者當成完全空白、從最前端的探索起步處理即算通過（採此讀法）。讀法二：需明確標示「起點 A」或明說分類判定，回應沒有出現此標籤。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "我現在隨便丟一個給你，你也無法判斷喜不喜歡、做不做得出來，所以先做一件小事。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比坐著想有用，因為「你對什麼有興趣」很難回答，「這三本哪本看得下去」當場就知道。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "另外只問一件事，方便我下次幫你對準：**你是什麼系所？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現清單中的任何詞彙；僅建議翻學長姊碩論、看標題摘要並記下吸引點。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

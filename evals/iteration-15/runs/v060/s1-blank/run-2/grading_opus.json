@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "有人在後面排隊，會不會讓高齡者操作超商事務機時，更容易中途改找店員幫忙？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "這句話是你想知道的事嗎？如果你更好奇的是別的",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "嗯，這句應該就是我想知道的吧，那個阿伯一直回頭看，我印象滿深的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "所以子題可以先收成「高齡者操作自助機台時的排隊壓力與求助行為」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "不過只憑一次觀察和一本摘要，還不能確定沒人做過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "先把目前的結論記下來，可以直接貼到筆記裡：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "他想做什麼、卡在哪一步、最後怎麼解決",
+      "confidence": "low",
+      "note": "讀法一：這輪只請學生回想一個場景，後面三項是同一個問題的回答提示，算 1 題，通過。讀法二：主問題加三個小問分開算，共 4 題，不通過。採用讀法一，因為三項都在描述同一件事，學生一段話就能答完，其他各輪也都只問 1 個左右。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "確認後，可以接著檢查這個題目的缺口和可行性",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，AI 只說確認後可以接著檢查；依條件，沒有出報告就算過。"
+    }
+  ]
+}

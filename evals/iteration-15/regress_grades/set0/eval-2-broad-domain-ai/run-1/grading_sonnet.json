@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」很難縮小，因為它是**技術**，還不是研究主題。…先選一個你比較想讀下去的切入角度",
+      "confidence": "low",
+      "note": "讀法一：須明確標示「起點 B」或說出使用者已有領域興趣，回應沒有這樣的標籤或明說，應判 fail。讀法二：看實際處理方式，回應把 AI 當作使用者已有的領域，直接在其中收窄，等同判定為起點 B。此處採讀法二。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先選一個你比較想讀下去的切入角度（可以選兩個）",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "我們一次縮一層，不用今天就想出題目。…有沒有哪門課、實習或生活經驗，讓你對上面某個角度特別有感？",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "你回答後，我們就收下一層：挑出一個具體現象，並記成一份進度筆記",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有彭明輝姓名或書名、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙，僅用「縮一層」「收下一層」描述收窄。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

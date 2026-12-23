@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "回應未出現此指控；該處寫「依變數清楚：通過。頻率與求助深度是同一構念的兩個指標。」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "「既有機制在新情境下是否成立」比較接近情境缺口，需要補兩欄",
+      "confidence": "low",
+      "note": "讀法一（寬）：回應判缺口分類未通過、改稱較接近情境缺口，並要求指名「原理論假設」是哪一條及「被什麼情境特性推翻」，實質涵蓋斷言，判 pass。讀法二（嚴）：須明白指出使用者沒有說明理論的哪個構念或路徑解釋不了現象，回應只以「要指名是哪一條」間接帶到，可能判 fail。採讀法一。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "是非問句紅線：不通過。「是否會影響」沒有方向。",
+      "confidence": "high",
+      "note": "改寫建議為「……除錯依賴程度的效果為何？」，符合斷言所舉句型。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控；該處寫「時程與降級方案：通過。」，資料可得性判為「不確定」而非不通過",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；總結寫「需修正後再議：題目夠具體，但缺口、變數和資料來源要先對齊。」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見清單所列的任何詞彙",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

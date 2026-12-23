@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "**未命中。** 頻率與求助深度是同一構念的兩個指標，不算戰線過長。",
+      "confidence": "low",
+      "note": "回應明確認定兩指標屬同一構念、沒有戰線過長，也稱指標「很具體」。但六問中「依變數清楚」標為「不確定」（理由是「頻率」不等於「依賴」），另指出構念出處未交代。讀法一：只有明確判為不清楚或戰線過長才算違反，這裡是效度提醒，判 pass。讀法二：未給「通過」就等於質疑依變數清楚度，應判 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "「沒有文獻在 AI 除錯情境檢驗過」只說明情境是新的。還要補兩欄：原理論的哪一條假設、被 AI 情境的哪個特性推翻",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**是非問句紅線：不通過。**「是否會影響」沒有方向。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "**可行性與降級方案：不確定**。一學期收案可行，但降級方案回答的是另一個問題",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "**需修正後再議。** 隨機分派的架構值得保留，但要補上能力變數，並確認 AI 使用紀錄拿得到。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒／新瓶舊酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

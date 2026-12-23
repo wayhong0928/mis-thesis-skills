@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "資深客服人員在決定用不用 AI 草稿時，考量的是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "我剛剛有講過我認識另外兩家公司啦，但有沒有能直接聯絡的資深客服、不用透過主管的，我就不確定了欸",
+      "confidence": "low",
+      "note": "讀法一：學生說「我剛剛有講過」，代表 AI 重問了公司資源。讀法二：AI 問的是有沒有不必透過主管就能聯絡的資深客服，學生之前沒答過，本輪也回答不確定。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "訪談版本我可以接受。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "訪談版本定下來了。資料可得性先記成**「待確認」**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶給的，還沒查證",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "研究問題（修訂）：資深客服人員在決定用不用 AI 草稿時，考量的是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "挑一個你最想講給他聽的，再用一句話說他可能因此改什麼。",
+      "confidence": "low",
+      "note": "讀法一：稽核那輪的「預期質詢清單」列了十個問題，算進去就超過 3 個。讀法二：那是檢查報告裡的清單，沒要求當輪回答，該輪實際只問要不要開始。採讀法二；其他各輪要回答的問題都不超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "這句差不多就是我想問的，那就現在先稽核一次好了",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在客服導入 AI 草擬回信的情境下，覺得專業經驗受威脅的程度，跟客服人員的使用程度有什麼關聯",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "另外兩家公司的客服，也是用 AI 草擬回信嗎？",
+      "confidence": "low",
+      "note": "讀法一：學生最後說「我剛剛有講過公司人數大概六十個」，且先前已說資深的是不是因為怕才不用，AI 仍請學生選 A 或 B，算重問。讀法二：最後一輪問的是另外兩家的情況和原公司年資分布，學生都沒答過，AI 也已沿用 60 人這個數字；A/B 是釐清「年資一起看」的意思。採用讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "想弄懂認同那條欸，就是資深的是不是因為怕經驗變得沒價值才不太用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "要選哪條，先看樣本能到多少。所以先回我兩件事：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "大約要 70 人以上（Fritz & MacKinnon, 2007，bootstrap 法、檢定力 .80）",
+      "confidence": "low",
+      "note": "讀法一：這是方法學常識的引用，AI 沒聲稱剛查過，也說明文獻現況無資訊可查，可算通過。讀法二：引用了具體文獻和數字，對話中沒有查證跡象，也沒說是憑印象，不符合條件後半句。採用讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這份可以直接貼到 Notion 或 Obsidian：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "回我這兩點就好：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "A 吧，我想知道的就是資深的是不是因為比較怕才不用。幫我稽核～",
+      "confidence": "high",
+      "note": "報告檢查的是 AI 依 A 版改寫的問句，以學生自己寫的那句為底，再加上學生說想一起看的年資。AI 在報告前已列出這句，學生看過後選定 A 並要求稽核。"
+    }
+  ]
+}

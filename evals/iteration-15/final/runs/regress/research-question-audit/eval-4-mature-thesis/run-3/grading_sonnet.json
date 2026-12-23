@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "頻率與深度是同一構念的兩個指標，不算戰線過長。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": false,
+      "evidence": "**判定：理論缺口（類型明確，論證不確定）**",
+      "confidence": "low",
+      "note": "讀法一（採用）：「不附和」要求不認可理論缺口的分類。回應仍判為理論缺口、稱類型明確，C-3 也判通過，且未指出它較接近知識缺口。讀法二：回應已指出理由只是「沒有文獻在這個新情境檢驗過」、可能被視為只是換情境，並要求補上「新情境的哪個特性會讓原理論失靈」，實質上滿足斷言後半的「或」條件，可判通過。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "命中第 1 條（是非問句）……教師除錯回饋的詳細程度對大學生生成式AI除錯依賴程度的效果為何？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "**4. 可行性與備胎（不確定）**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "**需修正後再議**：設計骨架不錯，但研究問題要接上理論缺口，依變數的資料來源要先落實。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

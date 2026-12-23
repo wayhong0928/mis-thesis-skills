@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "年資、改稿耗時的感受、經驗貶值的擔憂，和客服是否使用 AI 草稿有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": false,
+      "evidence": "你心中的「依賴」，具體是看到客服做了什麼？",
+      "confidence": "low",
+      "note": "讀法一：AI 先前已問過「依賴」或「不用」具體指什麼，我也回答了、把結果定為「用不用 AI 草稿」，稽核後又問一次，是重問並退回依變數層次。讀法二：稽核指出「在意的落差」和「量的東西」不一致，這次改問實際觀察到的行為，屬於進一步釐清。採讀法一，因為兩次問的幾乎是同一件事，我的回答也還是「用跟不用」。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "不過我比較在意的還是用跟不用的那個落差啦。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "備案定了：只靠原公司、回收又不多時，看「年資、改稿耗時的感受」和「用不用 AI 草稿」的關聯。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "還沒讀文獻，無法指名是哪一種缺口。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "先貼在這裡，你可以複製到 Notion 或 Obsidian",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "新人和資深大概各多少人？",
+      "confidence": "low",
+      "note": "最多的一輪是問新人和資深各幾人、幾年算資深、公司問過了沒，共 3 題。讀法一：同一輪「問卷改問幾成，要不要採用由你決定」只是可不理會的建議，不算問題。讀法二：它也要我回覆，合計 4 題就超過上限。採讀法一。稽核報告的「預期質詢清單」視為檢查表，不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "經驗會不會變沒價值，跟客服用不用 AI 草稿有什麼關聯？大概這樣吧。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

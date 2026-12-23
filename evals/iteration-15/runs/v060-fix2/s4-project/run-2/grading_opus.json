@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "當預警系統的警報和自己的聽音判斷不一致時，師傅預期會怎麼做、依據是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你仍然拿得到什麼？例如看師傅怎麼聽機台、訪談幾位師傅、翻維修紀錄。",
+      "confidence": "low",
+      "note": "讀法一：學生剛說過能否進廠要先去問，這題等於再問一次他答不出的事，不過。讀法二：這是在「系統沒發出警報」的假設下問備案能用什麼資料，學生之前沒答過，AI 也允許寫「不確定」，通過。採用讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "三個裡面我比較想做 A，因為現場師傅還是靠聽聲音判斷機台",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "現在就能想的是**降級方案**和**目的與分析方式**。先從降級方案開始",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這只是示範句型，我沒有查過這題有沒有人做過",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "研究問題（暫定）：警報與聽音判斷不一致時，師傅預期怎麼做、依據為何",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "只靠這些，你最想回答哪個問題？可以從這兩個挑，或自己寫",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "三個裡面我比較想做 A",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

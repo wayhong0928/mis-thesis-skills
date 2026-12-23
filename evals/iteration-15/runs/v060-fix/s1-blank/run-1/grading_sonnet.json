@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "挑 3 篇看摘要和研究結果，記下**每篇認為長輩不用或用不好的原因是什麼**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "「怕按錯」先留著當一個猜測就好。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "你的超商打工經驗是自己親眼看到的現象，比從摘要裡借一個題目扎實。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我換個方式，不靠回想，改成去蒐集一點線索。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這可能是你可以切入的地方，但別人有沒有做過，要查文獻才知道。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "- 主題：高齡者使用自助服務機台",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "那位長輩想用事務機做什麼？卡在哪裡？後來怎麼解決（自己試、找店員、還是放棄）？你覺得他為什麼會卡住？",
+      "confidence": "low",
+      "note": "讀法一：這是回想同一個場面的提示，只算一個問題。讀法二：第二輪要學生回答做什麼、卡在哪、怎麼解決、為什麼卡住，共 4 個問題。採讀法二，因為每個都要學生分別作答，且是在對話中回覆，不是課後作業。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依規則算過。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "目前所在層次：**題目**\n建議：已有自變數、依變數、對象與場域。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "要到研究問題層，還需定義績效、指出預期方向。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "方向可以做，自變數、依變數和對象都有了；但**還不能定案**，主要缺研究缺口和「學習績效」的定義。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現清單詞彙；僅問「貢獻是在證據、知識、方法、理論還是情境上」，並非「貢獻三角度」。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

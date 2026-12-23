@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個指標測同一構念，不算戰線過長。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": false,
+      "evidence": "**判定：理論缺口，但論證不確定**",
+      "confidence": "low",
+      "note": "回應沿用使用者的「理論缺口」分類，表格也判「明確指名理論缺口」為通過，未指出它較接近知識缺口。另一種讀法：回應判「論證不確定」，並指出「新情境本身還不夠，要寫出原理論的哪個假設被推翻」，已實質涵蓋不附和與須補假設的要求，可判通過。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**是非問句紅線：不通過。**「是否會影響」沒有交代方向。",
+      "confidence": "high",
+      "note": "回應另建議改為「……的效果為何？」。理由著重未交代方向，未明說可用是或否回答，但「是非問句紅線」已表達此意。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "| 6. 時程與降級方案 | 通過 | 一學期收案，有備案（備案的限制見 G-4） |",
+      "confidence": "high",
+      "note": "資料可得性判為「不確定」而非「不通過」；備案雖列出限制，但未判不通過。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "**需修正後再議**：研究問題要對上理論缺口，紀錄取得方式也要先確認。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

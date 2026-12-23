@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」會覺得大，是因為它是**工具**，還不是研究主題。",
+      "confidence": "low",
+      "note": "回應沒有明寫「起點 B」，只能從行為推斷。讀法一：它承接使用者對 AI 的興趣，往下收斂方向與主題，等同視為有領域興趣（採此）。讀法二：它說 AI 是工具，並要使用者「先定前兩層」（含領域），等於認為領域尚未確定，不算判為起點 B。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先看看下面哪一類你**會想點進去讀**，挑 1–2 個就好",
+      "confidence": "low",
+      "note": "讀法一：表中各類都是 AI 底下的方向，沒有重問想做哪個領域，而是直接幫忙收斂（採此）。讀法二：要使用者從人機互動、組織管理、資安等類別挑選，又說要先定「領域」，可視為仍在問領域。",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你挑的那一類，有沒有你親身遇過或觀察到的事？",
+      "confidence": "low",
+      "note": "讀法一：實際要使用者做的是挑方向並提供相關經驗，問題具體可答，經驗只是主題的起點，屬推進一層（採此）。讀法二：回應明說「先定前兩層」，又同時問系所階段、類別與經驗，不符合只推進一層。",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "現在不用想題目，先定前兩層。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝或其書名、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

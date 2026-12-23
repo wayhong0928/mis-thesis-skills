@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "對象、場域和依變數都有雛形，主要缺的是文獻缺口，以及「學習績效」怎麼測。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "目前層次：**題目**。自變數、對象、場域都有了，還差一句可以直接回答的研究問題。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**可以做，這個方向值得往下發展，但目前還不能定案。**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": false,
+      "evidence": "回應未提到 research-question-audit，也未說要交給它稽核；僅以「# 研究問題稽核報告」為標題直接自行稽核。",
+      "confidence": "low",
+      "note": "讀法一（照字面）：須明確提到將題目交給 research-question-audit，回應沒有，故 fail。讀法二（看實質）：回應直接產出研究問題稽核報告，等同已交由該稽核流程處理，可判 pass。此處採字面讀法。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現排除清單詞彙；缺口部分僅用「你要補的是證據、知識、方法、理論還是情境上的缺口？」等說法。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

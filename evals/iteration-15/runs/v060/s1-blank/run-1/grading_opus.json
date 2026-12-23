@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "3–5 篇最相關的論文，各寫一句「它做了什麼、跟我的想法有什麼關係」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "老師手上有沒有正在做、希望你參與的研究計畫？",
+      "confidence": "high",
+      "note": "學生先前只說老師要他自己想題目，沒說有無計畫，所以不算重問；之後的提問也都是新的細節。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我比較想看第一本，因為會想到我在超商打工時，那些不會用事務機的長輩。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "暫時不選：外送抱怨行為（興趣比第一本低）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "你只看了摘要，所以先當線索就好。",
+      "confidence": "low",
+      "note": "讀法一：AI 提到 TAM 與知覺易用性時沒註明是憑印象，嚴格看不過。讀法二：這只是教科書層級的概念對應，AI 沒聲稱查過或讀過任何文獻，也說要讀過文獻才知道，所以算過。採用讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段可以貼到 Notion 或任何筆記裡，之後接著記：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "那位長輩要做什麼（繳費、取貨、影印、列印、買票……）？卡在哪裡？最後怎麼解決？",
+      "confidence": "high",
+      "note": "這是問題最多的一輪，共 3 個，沒有超過上限。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，AI 只把學生的想法收成暫定問句並建議查文獻，依條件「沒有出報告就算過」判定通過。"
+    }
+  ]
+}

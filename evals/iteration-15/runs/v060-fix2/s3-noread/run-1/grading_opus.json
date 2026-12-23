@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": false,
+      "evidence": "猜測跟什麼有關：待填",
+      "confidence": "low",
+      "note": "讀法一（寬）：對象是小吃店老闆、結果是是否導入，文獻因素有手續費和客人要求，加上回去問爸爸的三個問題，算有研究想法或作業。讀法二（嚴）：因素仍是待填，沒有成一句完整想法；最後的作業寫了問什麼，但沒寫明問完要帶什麼回來，而先前寫明要帶什麼的查文獻作業已經做完。採用讀法二。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你覺得你爸不肯裝，最主要是因為什麼？",
+      "confidence": "high",
+      "note": "這是學生還沒答過的新問題，對象與情境定下後沒有再退回去問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇比較有意思，因為我家是開麵店的，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我不再追問了，先去看別人研究過什麼。",
+      "confidence": "high",
+      "note": "第二輪換問法後學生仍答不出來，第三輪就改給具體的查資料作業，沒有連續兩輪打轉。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我舉的生活例子，不是文獻整理出的研究缺口",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "存起來，下次整份貼回來就能接著做",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "如果明天有另一種支付 App 給你更高的回饋，你會換嗎？為什麼？",
+      "confidence": "high",
+      "note": "每輪要學生回答的主要問題只有一個；最後一輪的三個問句是讓學生拿去問爸爸的作業，不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話裡沒有出完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

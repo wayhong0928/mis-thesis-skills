@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在超商使用事務機的情境下，怕按錯丟臉和 65 歲以上長輩的逃避使用有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "**2. 你猜長輩不敢用，主要跟什麼有關？** 憑直覺挑一個，或自己寫：",
+      "confidence": "low",
+      "note": "讀法一：學生先前已提過超商事務機和「怕按錯丟臉」，再問場景與原因算重問。讀法二：學生先前只是引述摘要、聯想到超商，還沒選定場景，也沒說那是自己的猜測，所以這是請學生做新的決定。採用讀法二，判過。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "超商事務機好了，因為那是我自己看過的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步是把它寫成**題目**。一句話裡要看得出三件事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "「怕按錯丟臉」仍是猜測，尚未查文獻、未做可行性檢查",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "可以先存進筆記：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "選一個，再多講一兩句當時的情形（他要辦什麼事、卡在哪、旁邊有沒有人排隊）。",
+      "confidence": "low",
+      "note": "讀法一：選狀況加上括號內三個細節，共四個問題，超過上限。讀法二：只有兩個要求，選一個狀況、再描述當時情形，括號內是描述的提示。採用讀法二，判過；其他各輪都不超過 3 個問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "我可以直接幫你看這句話，只是「研究缺口」那一項會暫時無法判斷。",
+      "confidence": "high",
+      "note": "對話中只提議檢查，沒有出完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

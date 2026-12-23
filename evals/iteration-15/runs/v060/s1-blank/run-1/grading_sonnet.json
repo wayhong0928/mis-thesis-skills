@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "高齡者在超商事務機繳費時，為什麼會放棄自己操作、改找店員？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "「跟什麼有關」不用硬猜，接下來該看別人研究過哪些因素。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "阿伯不是沒試，而是**按了很久、後面有人排隊，最後改找你幫忙**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**要查的問題**：高齡者使用自助服務科技時，哪些因素跟使用、放棄或改找真人有關？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "大致對應文獻裡的「知覺易用性」（常見於科技接受模型 TAM），以及焦慮、怕出糗這類心理因素。",
+      "confidence": "low",
+      "note": "讀法一：這句提到文獻卻沒說是憑印象，應判不過。讀法二：TAM 與知覺易用性是領域常識，沒有指稱特定論文，也沒有宣稱查過或讀過。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "- 暫定想法：高齡者在超商事務機繳費時，為什麼會放棄自己操作、改找店員？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "那位長輩要做什麼（繳費、取貨、影印、列印、買票……）？卡在哪裡？最後怎麼解決？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件直接算過。AI 只整理了暫定主題與暫定想法的句子，不是檢查報告。"
+    }
+  ]
+}

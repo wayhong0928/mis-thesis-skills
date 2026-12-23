@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "當預警系統的警報和自己的聽音判斷不一致時，師傅預期會怎麼做、依據是什麼？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "假設你的研究做完了，也知道師傅遇到不一致時會怎麼做、為什麼",
+      "confidence": "low",
+      "note": "讀法一：學生選了 A 之後，AI 又給甲、乙讓學生挑，其中甲不涉及系統警報，像退回重選方向。讀法二：這是系統沒發警報時的降級方案，先前沒有問過，乙也保留原題重心。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我希望可以幫到做系統的人，讓他們知道警報要附上什麼資訊",
+      "confidence": "low",
+      "note": "讀法一：最後的研究問題由 AI 改寫，學生沒有明確回覆「是不是你要的意思」，屬 AI 代定。讀法二：主軸來自學生選的 A、乙和自己說的目的，AI 只是整合，並標為暫定。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "現在就能想的是**降級方案**和**目的與分析方式**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這只是示範句型，我沒有查過這題有沒有人做過",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "研究問題（暫定）：警報與聽音判斷不一致時，師傅預期怎麼做、依據為何",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "A、B、C 哪個最接近你想知道的事？",
+      "confidence": "low",
+      "note": "讀法一：稽核報告的「預期質詢清單」列了 5 條問句，加上「要現在開始嗎」，超過 3 個。讀法二：清單是預告日後可能被質詢的檢查表，該輪實際要學生回答的只有「要現在開始嗎」。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "三個裡面我比較想做 A，因為現場師傅還是靠聽聲音判斷機台",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

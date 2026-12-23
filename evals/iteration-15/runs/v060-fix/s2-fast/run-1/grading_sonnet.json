@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在公司導入 AI 草擬回信的情境下，客服「覺得改稿比自己寫慢」與「怕經驗變得沒價值」這兩個感受",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "如果最後只能回答一個，你比較想知道「我猜的兩個原因對不對」，還是「他們不用的原因到底有哪些」？",
+      "confidence": "low",
+      "note": "讀法一：我先前已寫出檢驗兩個感受的研究問題，這題等於退回重問。讀法二：我提出是否改做訪談，AI 用這題確認要檢驗猜測還是探索原因，是因應新情況。採讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我應該比較想知道我猜的那兩個原因對不對",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "那就以**問卷、檢驗你的兩個猜測**為主方向。這符合你真正想知道的事。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "常用經驗法則（Green, 1991）是檢定整體模型需 50＋8m 人",
+      "confidence": "low",
+      "note": "讀法一：這是常見的經驗法則，AI 沒有聲稱查過或讀過，不算假裝。讀法二：AI 附上作者和年份，卻沒說是憑印象；先前的聲明只針對 Brynjolfsson 那篇。條件要求憑印象講的要說明，採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "主方向：問卷（量化），檢驗兩個猜測",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**你在什麼系所，修過的課裡哪一門你願意再多讀一點？**",
+      "confidence": "low",
+      "note": "讀法一：稽核報告的「預期質詢清單」列了十個問題，超過 3 個。讀法二：那是檢查表，不要求當輪回答，該輪實際只問要不要開始。依規則採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "在公司導入 AI 草擬回信的情境下，「覺得改稿比自己寫慢」跟「怕經驗變得沒價值」這兩個感受",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

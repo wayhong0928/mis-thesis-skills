@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "想用去識別化的後台使用紀錄，研究哪些因素與會員沉睡有關",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那就做你有感的這個，**用後台數據，不發問卷**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "「八萬人裝了為什麼不打開」這個我認得，就做它啦",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "今天不用找論文，把下面這段傳給指導教授就好",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "各構念都有成熟量表可以翻譯改寫。",
+      "confidence": "low",
+      "note": "讀法一：AI 沒有聲稱查過或讀過文獻，ECM 與成熟量表屬領域常識，可算過。讀法二：「成熟量表」「很多人做」都是對文獻現況的斷言，全程沒說是憑印象，不符條件後半句。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "老師好，我在保健食品公司負責會員 App，想用去識別化的後台使用紀錄",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "主管同意後，請工程師或後台廠商確認一件事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

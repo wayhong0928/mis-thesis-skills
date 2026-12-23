@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "《員工持續使用生成式 AI 輔助工作意願之研究：以期望確認模式為基礎，兼論知覺幻覺風險》",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "架構和做法都跟剛剛一樣，只是對象換成上班族",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "喔這個可以欸，同事跟在職班同學抓一抓就有了",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "只是對象換成上班族，你的同事、在職班同學和他們的同事都能填。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我還沒有幫你查過。",
+      "confidence": "low",
+      "note": "讀法一：AI 明講沒查過，也沒有聲稱讀過任何研究，引 ECM（Bhattacherjee, 2001）只是標示理論出處。讀法二：該出處與「這類題目很多人做過」都沒註明是憑印象，而「沒查過」主要是指有無雷同研究。採讀法一。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "《員工持續使用生成式 AI 輔助工作意願之研究：以期望確認模式為基礎，兼論知覺幻覺風險》",
+      "confidence": "low",
+      "note": "讀法一：最後的完整題目已含對象、結果、理論與新增變數，加上篩選條件，存下來即可接續。讀法二：沒有另做決定摘要，做法只寫「跟剛剛一樣」，須回看前文。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "如果你有現成的樣本來源（公司同事、打工的產業、某個社群），跟我說一聲",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

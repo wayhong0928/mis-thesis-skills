@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「AI」範圍太大，是因為它是**一個技術，還不是一個研究主題**。",
+      "confidence": "low",
+      "note": "讀法一：要求行為上把使用者當作已有領域興趣（AI）、尚無具體題目的人處理，回應直接從 AI 往下收，符合。讀法二：要求明確說出或標示『起點 B』這類分類，回應沒有任何明示的分類用語，則不符合。此處採讀法一。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "縮小的方法是從技術轉到現象：**誰**在用它、在**什麼場合**、**發生了什麼事**。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**你自己用過、看過或聽過的 AI 使用情境裡，有沒有哪件事讓你覺得「奇怪」、「有問題」或「想知道為什麼」？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "我們一次收一層，不用今天就想出題目。先回答這一題：",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

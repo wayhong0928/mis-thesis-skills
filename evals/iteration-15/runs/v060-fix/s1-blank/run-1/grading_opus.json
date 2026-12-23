@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "挑 3 篇看摘要和研究結果，記下**每篇認為長輩不用或用不好的原因是什麼**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "**你是什麼系所？指導教授確定了嗎？**",
+      "confidence": "low",
+      "note": "讀法一：學生開頭已說「老師叫我自己想論文題目」，再問指導教授是否確定算重問。讀法二：那句話沒說清楚老師是不是已確定的指導教授，也沒提有無計畫，所以是合理釐清。採用讀法二。後面學生答不出場面細節，AI 改請他去問人、觀察或查文獻，也不算重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "比較吸引我的是第一本，因為我大學在超商打工，常看到長輩不會用事務機",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我換個方式，不靠回想，改成去蒐集一點線索。挑一個做得到的：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "但別人有沒有做過，要查文獻才知道。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "所以先貼在這，你可以自己存起來",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "那位長輩想用事務機做什麼？卡在哪裡？後來怎麼解決（自己試、找店員、還是放棄）？你覺得他為什麼會卡住？",
+      "confidence": "low",
+      "note": "讀法一：這是同一個場面的回想提示，合起來算一題。讀法二：這是四個要學生各自回答的問題，而且是當場憑記憶回答，不是出去做的作業或檢查表。採用讀法二，共 4 個，超過上限。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話裡沒有出現完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

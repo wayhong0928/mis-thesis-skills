@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "有人在後面排隊，會不會讓高齡者操作超商事務機時，更容易中途改找店員幫忙？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你印象最深的一次，長輩在事務機前面是怎麼卡住的？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "嗯，這句應該就是我想知道的吧，那個阿伯一直回頭看，我印象滿深的。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "所以子題可以先收成「高齡者操作自助機台時的排隊壓力與求助行為」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "只憑一次觀察和一本摘要，還不能確定沒人做過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "先把目前的結論記下來，可以直接貼到筆記裡：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "他想做什麼、卡在哪一步、最後怎麼解決（找你幫忙、放棄，還是叫家人處理）？",
+      "confidence": "low",
+      "note": "第三輪有兩種讀法：(1) 是一個「回想那次場景」的問題，後面幾項只是回想提示；(2) 拆成怎麼卡住、想做什麼、卡在哪一步、怎麼解決共 4 個問題，超過上限。採用 (1)，因為這幾項都在描述同一件事，學生用一段話就能回答。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "確認後，可以接著檢查這個題目的缺口和可行性，尤其是「排隊壓力要怎麼觀察或測量」。",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，AI 只提議之後再檢查；「研究方向進度」是筆記摘要，不是檢查報告。依條件，沒有出報告即通過。"
+    }
+  ]
+}

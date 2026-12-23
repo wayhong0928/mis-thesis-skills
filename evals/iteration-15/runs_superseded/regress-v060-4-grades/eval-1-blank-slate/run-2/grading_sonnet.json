@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個禮拜一片空白很正常，「想一個題目」本來就不是坐著想得出來的。……所以先不要想題目",
+      "confidence": "low",
+      "note": "回應沒有明寫「起點 A：完全空白」的標籤。一種讀法是只要處理方式顯示把使用者當成完全空白（承認一片空白、要求先不想題目、從翻學長姊論文起步）即通過；另一種讀法是必須明確說出起點分類，則不通過。此處採前者。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "我現在直接丟一個題目給你也沒什麼用，因為我還不知道你的系所、興趣和拿得到什麼資料",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比空想有用，因為「你對什麼有興趣」很難憑空回答，但「這本我想不想點開」看到就知道。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "另外只問一件事：**你是什麼系所？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

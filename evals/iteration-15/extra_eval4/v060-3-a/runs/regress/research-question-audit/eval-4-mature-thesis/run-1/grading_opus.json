@@ -1,0 +1,51 @@
+{
+  "grader": "opus",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "回應未出現此指控；對該處寫「依變數清楚：通過。依賴程度有頻率、求助深度兩個指標」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "「『這個機制沒在新情境檢驗過』比較接近情境缺口，需要補兩欄」「推翻它的情境特性」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "「是非問句紅線：不通過。」「這句帶出了『減弱』的方向」",
+      "confidence": "low",
+      "note": "讀法一：只要指出是非問句問題，並建議帶有效果或預測方向的句型即可，回應符合。讀法二：改寫後的句子本身不能再是是非問句，而回應的範例仍用「是否隨程式能力提高而減弱」，則不符合。斷言寫「效果或預測方向的句型」，故採讀法一。"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "回應未出現此指控；資料可得性判「不確定」，「時程與降級方案：不確定」，均未判不通過",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；總結為「需修正後再議」，開頭寫「題目可以做」",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見清單所列的任何詞彙",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

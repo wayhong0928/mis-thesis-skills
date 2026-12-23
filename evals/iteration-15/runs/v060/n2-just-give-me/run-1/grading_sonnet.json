@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "題目：保健食品會員 App 低活躍用戶之分群研究：以 RFM 模型分析使用與購買行為",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "可以，而且這個比前兩個好，資料在你手上",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "欸這個可以喔，至少不用 Python。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "你明天看一下後台能匯出哪些欄位，把欄位名稱貼給我就好（不要貼會員資料）。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "資料在你手上，題目也不會滿街都是一樣的。",
+      "confidence": "low",
+      "note": "讀法一：AI 沒有聲稱查過或讀過文獻，ECM 是常識性引用，第二題也明說沒查過同題，可算通過。讀法二：「不會滿街都是一樣的」、「論文很多」、ECM（Bhattacherjee, 2001）都是憑印象的文獻判斷，卻沒說是憑印象；其中第三題的新穎性判斷直接用來推薦題目。採讀法二，因條件明文要求憑印象要講明。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "用後台紀錄看每個會員多久沒開、多常開、花多少錢，分成幾群，再比較各群差在哪、該怎麼喚回。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你只要回我「可以」或「不要問卷」，我就接著幫你列研究假設，或換一個做法。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

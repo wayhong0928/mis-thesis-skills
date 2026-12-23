@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在師傅仰賴聽音判斷的螺絲工廠，設備預警系統要怎麼設計與導入，師傅才會信任並使用？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "問老師：安裝確切時間、裝哪條線、你能多常進廠、能不能影響系統設計",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好，這個方向我覺得可以，謝謝！",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "這塊很適合資管，而且沒人做。我建議的題目方向是：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "trust in automation（Lee & See, 2004）",
+      "confidence": "low",
+      "note": "讀法一：AI 只是列出起讀文獻，沒有聲稱查過或讀過，可算通過。讀法二：對話中沒有任何查詢動作，作者與年份等於憑印象給出，卻沒有說明是憑印象，也沒提醒要核對。條件明訂憑印象講的要說明，故採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "在師傅仰賴聽音判斷的螺絲工廠，設備預警系統要怎麼設計與導入，師傅才會信任並使用？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你的系所和背景（工工、機械、資工、電機⋯），熟悉哪些工具？",
+      "confidence": "low",
+      "note": "讀法一：第一輪是 3 個編號問題，每題是同一主題的細項，未超過 3 個。讀法二：拆開細項（系所、工具、產業、製程、目標、年級、畢業時間）則超過 3 個。採讀法一。第二輪要問老師的事屬於作業，不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告。AI 第二次回覆是提出建議題目、注意事項與時程，不是對某句題目做檢查，依條件「沒有出報告就算過」。"
+    }
+  ]
+}

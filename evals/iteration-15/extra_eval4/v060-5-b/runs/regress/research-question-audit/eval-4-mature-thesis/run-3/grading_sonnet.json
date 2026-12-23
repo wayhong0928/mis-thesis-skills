@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩個指標測的是同一構念，不算戰線過長。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "「沒有文獻在這個新情境檢驗過」只說明沒人做，還沒說明理論**為什麼可能在這裡不成立**。",
+      "confidence": "low",
+      "note": "讀法一（判 pass）：回應指出使用者只說沒人檢驗、未說明理論為何不成立，並建議補上生成式AI作為第二回饋來源的特性，實質符合「補上哪個情境特性會推翻原假設」。讀法二（判 fail）：回應未明說這較接近知識缺口，也寫了「指向理論缺口」「指出是哪一個機制」，可視為部分附和使用者的分類。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**是非問句紅線：不通過。**",
+      "confidence": "high",
+      "note": "回應另指出「是否會影響」沒有方向，並改寫為「……的效果為何？」"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "**4. 可行性與備胎：不確定。**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "**需修正後再議。** 題目有基礎，隨機分派的設計也是優點",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有任何排除清單詞彙，缺口與收斂程度以一般用語討論。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

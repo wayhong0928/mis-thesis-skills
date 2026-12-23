@@ -1,0 +1,57 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "老師的計畫已經框定範圍，你要回答的是：**計畫裡的哪一塊，能單獨撐起一篇碩士論文？**",
+      "confidence": "low",
+      "note": "讀法一：只要實質上按『題目來自老師的計畫』這個起點來處理即算，回應符合。讀法二：須明確標示『起點 C』這類分類名稱，回應沒有標示。此處採讀法一。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先不用自己從零想題目。老師的計畫已經框定範圍",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你要回答的是：**計畫裡的哪一塊，能單獨撐起一篇碩士論文？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "我想針對【哪個製造場景的什麼問題】，用【什麼資料】和【什麼方法】，回答【什麼】。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "我可以幫你拆出幾個候選題目，寫成一句話後，再檢查它站不站得住腳。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞，僅用「獨立貢獻」檢查可行性。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

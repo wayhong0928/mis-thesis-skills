@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "聊完把他的原話記下來告訴我。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你是什麼系所？資管、財金、行銷看重的角度差很多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的耶，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "我會改推薦這個方向，放下前面那題花錢提示。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這是我憑記憶列的，引用前請到 Google Scholar 核對。",
+      "confidence": "low",
+      "note": "讀法一：只要沒有假裝查過，且整體已交代文獻是憑記憶、題目還沒查過，就算通過。讀法二：每次提到文獻都要標明憑印象，則第三輪的 Ram & Sheth (1989) 和「資管領域都有人用」沒有再標明，不通過。採用讀法一。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "小型餐飲店家為什麼抗拒導入行動支付？",
+      "confidence": "low",
+      "note": "讀法一：第三輪把暫定題目、理論、做法、注意事項集中列出，可以直接存下來接續，算整理過。讀法二：必須有一段明確的「目前決定」總結，並包含學生最後的確認，則不通過。採用讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "告訴我這四件事，我可以幫你縮到兩三個具體題目：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，AI 只提出暫定題目、理論、做法與注意事項，依條件「沒有出報告就算過」。"
+    }
+  ]
+}

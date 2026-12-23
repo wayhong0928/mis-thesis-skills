@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "會用系統預約的病人，為什麼改時間時仍打電話？",
+      "confidence": "low",
+      "note": "讀法一：這句只有對象（會用系統預約的病人）和結果（改時間仍打電話），沒寫可能因素，所以不算。讀法二：條件允許用「要解決的問題與資料」代替因素，而進度筆記已列出預約紀錄與櫃台問卷。採讀法二。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "**材料夠開始了，但還不算有題目。** 有場域、有資料、有管道，很不錯；",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "改時間那個，C 吧。櫃台也說年輕人常打來改時間，我比較想知道這個。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**接下來兩件事可以同時做：**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "理由：還沒讀文獻，無法判斷屬於哪一種缺口。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "可以把這段存成進度筆記：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "告訴我你的系所、是碩士論文還是大學專題，以及你比較想寫程式、分析資料還是做訪談問卷。",
+      "confidence": "low",
+      "note": "讀法一：第一輪要問老師的 6 題，以及報告裡的 9 題預期質詢，都算要學生回答的問題，超過 3 個。讀法二：前者是要學生拿去問老師的作業，後者是備查清單，當輪直接問學生的不超過 3 個。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "改時間那個，C 吧。櫃台也說年輕人常打來改時間，我比較想知道這個。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

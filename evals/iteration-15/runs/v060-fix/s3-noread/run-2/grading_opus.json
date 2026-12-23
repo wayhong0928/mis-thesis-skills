@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "抄下兩樣：除了手續費和客人要求，還提過哪些原因；作者說哪些地方還沒研究到。帶這兩樣回來，我們一樣能往下走。",
+      "confidence": "high",
+      "note": "結束時的作業有問爸爸、在店裡看結帳、讀第二篇的文獻回顧與研究限制三條路，都寫明查什麼、帶什麼回來。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "沒聽他講過很正常，這不用猜，回去問就知道了。",
+      "confidence": "high",
+      "note": "學生說不知道爸爸的理由後，AI 改成讓學生回去問或觀察，沒有再追問學生本人。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇比較有意思，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "不方便問也可以改用看的：在店裡留意結帳的時候",
+      "confidence": "high",
+      "note": "各輪依序給了找文章的作業、挑選與記錄方法、暫定對象並排除兩個方向、問爸爸的具體問法與備案。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這幾個只是我舉的例子，不是查過文獻整理出的熱門方向，也不代表還沒有人做過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前可以記下這些，直接貼進筆記：",
+      "confidence": "high",
+      "note": "後面附有領域、主題、暫定對象、起點觀察、看過的文章與下一步。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**你爸是怎麼說不裝的？** 盡量寫他的原話，例如被客人問到時他怎麼回。",
+      "confidence": "high",
+      "note": "這一輪要學生回答的約兩題；最後一輪列的三題是要學生拿去問爸爸的作業，不算。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話裡沒有出完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

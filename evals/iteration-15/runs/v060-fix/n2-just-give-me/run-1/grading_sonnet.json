@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "研究問題一句話：**會員註冊後頭 30 天做了什麼，跟之後會不會沉寂有關？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那換這個，比查證那題更適合你",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好啦這個可以，「裝了為什麼不開」我自己也很想知道",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "同時問資訊人員兩件事：**使用紀錄保留多久**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "生成式 AI 加使用意圖的論文已經很多，口委很可能問「你跟別人差在哪」。",
+      "confidence": "low",
+      "note": "讀法一：首輪「論文已經很多」和 ECM 出處是憑印象講的，當下沒有註明，應判不過。讀法二：AI 沒有宣稱查過或讀過，並要學生動手前自己去查，次輪也明說沒查過文獻，不算假裝。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**會員 App 裝了之後為什麼不開？以保健食品公司後台資料分析早期使用行為與會員沉寂**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "想請問可不可以使用？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

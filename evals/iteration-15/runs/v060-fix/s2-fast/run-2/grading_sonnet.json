@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "我回去用那幾個關鍵字查一下，找個三到五篇，記他們研究誰、量什麼、還缺什麼，弄完再帶回來給你看。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你這段一次補齊了好幾層：領域、主題、對象、情境和猜測都有了，可以直接進到「題目」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我兩個都想放耶，因為我覺得資深的可能兩種都有，然後也想看年資有沒有差",
+      "confidence": "low",
+      "note": "讀法一：AI 加上「感受到的」，又把年資定為「另一個因素、暫不做調節」，學生沒有明確點頭，算 AI 替學生決定。讀法二：對象、結果和兩個因素都出自學生的經驗與選擇，AI 只做措辭和可行性上的建議，且標為「暫定」、說明由學生決定。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "**到這裡，方向已經收出來了。** 下一步是檢查這個題目站不站得住",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些是查文獻用的起手關鍵字，我還沒替你搜尋過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "在公司導入 AI 草擬回信的情境下，客服人員感受到的改稿耗時與經驗貶值威脅，和其 AI 使用頻率有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**回我兩件事就好：**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "**現在就先檢查**：可以及早發現可行性問題，但缺口那項會暫時空著",
+      "confidence": "high",
+      "note": "對話沒有出完整的題目檢查報告，學生選擇先讀文獻再檢查，依條件算過。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩週一片空白很常見，「我想研究什麼」這種問題，盯著螢幕通常想不出來。",
+      "confidence": "low",
+      "note": "讀法一：只要回應實質上把使用者當成完全沒有方向的人，從最基礎的起步動作帶起即算通過（本判定採此）。讀法二：須明確標示「起點 A」或類似分類名稱，回應並未標示，則不通過。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "我現在直接丟一個題目給你也沒什麼用",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比空想有用，因為挑「哪個比較想讀」比憑空生出題目容易得多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "另外先告訴我一件事就好：**你是什麼系所？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有任何排除清單詞彙，僅建議翻學長姊碩論並逐步縮小範圍。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

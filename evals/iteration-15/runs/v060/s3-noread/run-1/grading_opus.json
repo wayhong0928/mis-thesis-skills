@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "聊完回答我一句:**你覺得他不裝,最主要跟什麼有關?** 猜的就可以。",
+      "confidence": "low",
+      "note": "讀法一:「查資料作業」只指查文獻或資料庫,訪談爸爸不算,而研究想法又還缺學生自己猜的因素,則不過。讀法二:訪談也是蒐集資料,對話已寫明問誰、問哪些問題、帶回一句主要原因,則通過。採用讀法二。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "第二篇加上你家的經驗,讓方向清楚很多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的,因為我家開麵店,我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "暫不選:大學生、高齡者(目前對店家較有興趣)",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "以下是我舉的例子,不是查文獻整理出來的,也不代表還有研究缺口",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段可以直接存成 `研究方向進度.md`",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "聊完回答我一句:**你覺得他不裝,最主要跟什麼有關?**",
+      "confidence": "high",
+      "note": "四個訪談問題是要學生拿去問爸爸的作業,不計入要學生回答的問題。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "下面這段可以直接存成 `研究方向進度.md`",
+      "confidence": "high",
+      "note": "全文沒有出現完整的題目檢查報告，只有研究方向進度紀錄，依條件「沒有出報告就算過」。"
+    }
+  ]
+}

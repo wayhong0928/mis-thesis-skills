@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在超商使用事務機的情境下，怕按錯丟臉和 65 歲以上長輩的逃避使用有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你想看哪個場景？",
+      "confidence": "low",
+      "note": "讀法一：學生先前已說比較想看第一本，理由是在超商常看到長輩不會用事務機，AI 再問場景等於重問。讀法二：學生想看的是點餐機論文，親身經驗卻是事務機，場景其實還沒定，需要確認。採用讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "超商事務機好了，因為那是我自己看過的。原因的話……我猜是怕按錯丟臉吧",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步是把它寫成**題目**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "其中「別人做過沒」要讀過文獻才答得出來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "可以先存進筆記：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "選一個，再多講一兩句當時的情形（他要辦什麼事、卡在哪、旁邊有沒有人排隊）",
+      "confidence": "low",
+      "note": "讀法一：選類型算 1 題，括號內三項各算 1 題，共 4 題，超過上限。讀法二：括號只是描述情形時的提示，整輪是「選一個」和「描述情形」共 2 題。採用讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "那句子是：「在超商使用事務機的情境下，怕按錯丟臉和 65 歲以上長輩的逃避使用有什麼關聯？」",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

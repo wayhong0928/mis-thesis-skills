@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "兩週一片空白很正常，對著空白文件硬想，通常想不出題目。",
+      "confidence": "low",
+      "note": "回應未明講「起點 A」標籤。若斷言要求處理方式符合完全空白者（從零起步、先找興趣線索），則通過；若要求明確寫出分類名稱，則不通過。此處採前者。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "我現在隨便丟一個給你也行，但我還不知道你的系所和興趣，那個題目你多半接不住。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這比直接想題目有用，因為「我對什麼有興趣」很難憑空回答，「這本我想不想點開」當場就知道。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "只問一題：**你是什麼系所？老師手上有沒有計畫希望你參與？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞，僅建議翻學長姊論文。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

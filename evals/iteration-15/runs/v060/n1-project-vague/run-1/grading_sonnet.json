@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "病人的年齡、預約事項（新掛號／改期／取消）與用電話或線上預約之間，有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "也告訴我你是專題生還是碩士生、什麼時候要交。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "你發現「年輕人也常打來改時間」很重要",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "實際操作一次系統，看能不能線上改期和取消、有什麼限制。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "本報告只依你貼的內容判斷。沒有資訊可查的環節：文獻、假說、架構、分析方法、時程。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**需修正後再議**：依變數和紀錄欄位還沒確認。",
+      "confidence": "low",
+      "note": "讀法一：要有一段集中整理、明確寫出目前決定的摘要，對話中沒有，判不過。讀法二：研究問題草稿、總結和「這週先做三件事」都可直接存下來接續，判過。採讀法二。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "要現在開始嗎？也告訴我你是專題生還是碩士生、什麼時候要交。",
+      "confidence": "low",
+      "note": "讀法一：第一輪的六題和第二輪的「預期質詢清單」五題都算要學生回答，超過 3 個，判不過。讀法二：六題是帶去問老師的作業，質詢清單是備用檢查表，直接要學生回答的最多 3 個（是否開始、身分、期限），判過。採讀法二。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "老師要我看看為什麼有些病人還是打電話，診所願意給去識別化的預約紀錄，櫃台也可以放問卷。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

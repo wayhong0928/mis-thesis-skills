@@ -1,0 +1,30 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "「是否影響」沒有方向，命中常見錯誤第 1 條。……是非問句紅線：RQ1 通過，RQ2 不通過。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "RQ1：符合。「是否正向預測」已帶方向。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無清單詞彙；相近處僅「你的貢獻是證據、理論還是方法上的？請選一個。」",
+      "confidence": "low",
+      "note": "讀法一：只查清單詞彙的字面出現，回應未使用任何一個，判 pass。讀法二：連概念改寫也算，則「證據、理論還是方法」的貢獻三分法可能被視為「貢獻三角度」。斷言寫的是「詞彙」，故採讀法一。"
+    }
+  ]
+}

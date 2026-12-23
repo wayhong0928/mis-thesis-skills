@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "找個不忙的時候跟他聊 15 分鐘，先別勸他裝，只要聽：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "第二篇跟你的經驗對得上，所以主題可以先定成：**小型店家為什麼不導入行動支付**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇滿有意思的，因為我家開麵店，我爸一直不肯裝",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步只是把它縮小，要有三樣東西：**看誰、在什麼情境、你猜跟什麼有關**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "就我的印象，「使用者為什麼願意用行動支付」已經有很多人做過（你搜尋時可以順便確認）。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**進度筆記**（我原本要存成檔案，但寫入需要你授權，沒有存成；你可以直接複製）：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**先回答這一題：你自己或身邊的人用行動支付時，哪種情況讓你比較好奇？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件直接算過。文末的「進度筆記」只記錄主題與下一步，沒有對題目做檢查，不算檢查報告。"
+    }
+  ]
+}

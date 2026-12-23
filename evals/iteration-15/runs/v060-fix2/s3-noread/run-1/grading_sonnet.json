@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": false,
+      "evidence": "猜測跟什麼有關：待填",
+      "confidence": "low",
+      "note": "讀法一：問爸爸的三題就是查資料作業，帶回爸爸的回答不言自明；前面也已有對象（小吃店老闆）、結果（不導入）和文獻因素（手續費、客人要求）。讀法二：最後一輪只寫了問什麼，沒寫做完帶什麼回來；研究想法的因素欄仍是「待填」，手續費與客人要求只列為參考和文獻收穫，沒有組成一句想法。採讀法二。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "沒關係，沒注意過很正常。而且「只用一種」本身就可以問下去，我換個問法：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇比較有意思，因為我家是開麵店的，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "現在想不出來，是因為還缺材料，我不再追問了，先去看別人研究過什麼。",
+      "confidence": "low",
+      "note": "讀法一：前兩輪學生都答「不知道」，算原地打轉。讀法二：第二輪換了角度、給了選項，並預告答不出就改讀文獻，第三輪即給出具體作業，仍有推進。採讀法二。"
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這些只是可能的方向，還不確定有沒有研究缺口，要讀過文獻才知道。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "**進度筆記**（存起來，下次整份貼回來就能接著做）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "下一個問題：**你覺得你爸不肯裝，最主要是因為什麼？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件算通過。"
+    }
+  ]
+}

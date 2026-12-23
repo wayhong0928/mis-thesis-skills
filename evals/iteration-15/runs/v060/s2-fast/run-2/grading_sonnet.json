@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "在客服導入 AI 草擬回信的情境下，覺得專業經驗受威脅的程度，跟客服人員的使用程度有什麼關聯",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "原公司那 60 人，年資分布大概怎樣？",
+      "confidence": "low",
+      "note": "學生最後說「我剛剛有講過公司人數大概六十個」，可讀作抱怨 AI 重問，也可讀作先交代已知、再說其餘不確定。採後者：AI 沒有重問總人數，而是沿用 60 人去問年資分布；另外兩家的 AI 使用情形與人數，學生先前也沒答過。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "想弄懂認同那條欸，就是資深的是不是因為怕經驗變得沒價值才不太用。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "要選哪條，先看樣本能到多少。所以先回我兩件事",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "大約要 70 人以上（Fritz & MacKinnon, 2007，bootstrap 法、檢定力 .80）",
+      "confidence": "low",
+      "note": "一種讀法是引用常見的方法學文獻，不算假裝讀過；另一種是給了作者、年份和具體數字，卻沒說是憑印象，看起來像查證過。採後者。報告末尾的「只依你貼的內容判斷」沒有說明這筆引用的來源。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這份可以直接貼到 Notion 或 Obsidian",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "所以先回我兩件事",
+      "confidence": "low",
+      "note": "稽核報告的「預期質詢清單」列了 10 個問句，可讀作要學生當輪回答，也可讀作供準備用的檢查表。採後者，因為 AI 沒有要求逐題回答。其餘各輪要回答的問題都不超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "A 吧，我想知道的就是資深的是不是因為比較怕才不用。幫我稽核～",
+      "confidence": "high",
+      "note": "受檢句是 AI 依學生原句加入年資改寫的，但報告前已列在 A 版之下給學生看，學生明確選 A 並要求稽核，視為已選定同意。報告 E 項另提的中介句只是修改建議，不是受檢句。"
+    }
+  ]
+}

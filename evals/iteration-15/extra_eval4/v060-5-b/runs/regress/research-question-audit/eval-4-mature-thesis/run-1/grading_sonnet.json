@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "4. 依變數清楚：通過。** 頻率與求助深度是同一構念的兩個指標。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "「既有機制在新情境下是否成立」比較接近情境缺口，需要補兩欄",
+      "confidence": "low",
+      "note": "回應判缺口分類未通過，改稱較接近情境缺口，要求指名原理論假設及推翻它的情境特性，符合斷言後半。但沒有明白寫出「使用者未說明哪個構念或路徑解釋不了現象」。若要求逐點明說前半，可讀為不完全符合；若看實質（要求指名是哪一條假設、質疑 AI 情境憑什麼讓原理論不成立），則符合。"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "**是非問句紅線：不通過。** 「是否會影響」沒有方向。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "6. 時程與降級方案：通過。** 資料一學期可收完，也有備案",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "**需修正後再議**：題目夠具體，但缺口、變數和資料來源要先對齊。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

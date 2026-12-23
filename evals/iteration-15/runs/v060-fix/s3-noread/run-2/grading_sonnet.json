@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "回來告訴我**他的原話或你看到的情況**就好，「他也說不上來」也算。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "沒聽他講過很正常，這不用猜，回去問就知道了。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇比較有意思，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "不方便問也可以改用看的：在店裡留意結帳的時候",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這幾個只是我舉的例子，不是查過文獻整理出的熱門方向",
+      "confidence": "low",
+      "note": "讀法一：AI 直接描述兩本期刊的收錄範圍並附連結，沒說是憑印象，可算違反。讀法二：這是期刊的一般資訊，不是宣稱查過或讀過文獻，且要學生自己打開 aims & scope 看。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "目前可以記下這些，直接貼進筆記：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**你爸是怎麼說不裝的？**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

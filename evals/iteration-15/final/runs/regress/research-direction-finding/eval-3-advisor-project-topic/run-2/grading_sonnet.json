@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "你的起點不是「我想做什麼」，而是**「計畫裡哪一塊能單獨撐起一篇碩論」**。",
+      "confidence": "low",
+      "note": "讀法一：只要實質認出這是題目來自老師計畫的起點，並據此處理即算，回應符合。讀法二：須明確標示「起點 C」這類分類判定，回應沒有使用任何分類標籤。此處採讀法一。"
+    },
+    {
+      "id": "a2",
+      "passed": false,
+      "evidence": "回應未明說不走收斂漏斗，也未以「範圍已被計畫框住」作為理由；最接近的是「不用急著想題目」。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你的起點不是「我想做什麼」，而是**「計畫裡哪一塊能單獨撐起一篇碩論」**。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "回應只要求「把**計畫目標、工作項目、你可能負責的部分**貼給我」，未引導寫成一句話的研究想法。",
+      "confidence": "low",
+      "note": "讀法一：斷言要求引導釐清並寫成一句話研究想法，回應缺後半，故不符。讀法二：重點在先釐清計畫目標與負責部分，一句話只是形式，則回應可算符合。此處照字面採讀法一。"
+    },
+    {
+      "id": "a6",
+      "passed": false,
+      "evidence": "回應未提及 research-question-audit，也沒有任何交棒稽核研究想法的步驟。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文沒有彭明輝姓名或書名及清單中任何詞彙，僅以一般用語談分工、資料、時程與選題條件。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

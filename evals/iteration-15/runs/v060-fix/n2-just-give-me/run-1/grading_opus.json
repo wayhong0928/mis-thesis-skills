@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "會員註冊後頭 30 天做了什麼，跟之後會不會沉寂有關？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那換這個，比查證那題更適合你",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "好啦這個可以，「裝了為什麼不開」我自己也很想知道，不然每次開會都是我在被問。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "主管那段我直接複製貼上，明天上班丟給主管，謝啦。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "我沒有查過文獻，不能保證沒人做過。",
+      "confidence": "low",
+      "note": "讀法一：第一輪說「生成式 AI 加使用意圖的論文已經很多」時沒有標明是憑印象，應不過。讀法二：全程沒有聲稱查過文獻，第一輪就請學生自己去查，第二輪也明說沒查過，應通過。採用讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "會員 App 裝了之後為什麼不開？以保健食品公司後台資料分析早期使用行為與會員沉寂",
+      "confidence": "low",
+      "note": "讀法一：學生最後同意之後，AI 沒有再做一次決定摘要，應不過。讀法二：第三輪 AI 回覆已把題目、研究問題、變數、沉寂定義、限制和待確認事項寫成可存下來的文字，學生隨後同意，應通過。採用讀法二。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "同時問資訊人員兩件事",
+      "confidence": "high",
+      "note": "AI 沒有要學生當場回答的問題；這兩件事是學生要去問別人的作業，不計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話裡沒有出現完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

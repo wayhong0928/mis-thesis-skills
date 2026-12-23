@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "研究想法：已經會用線上系統的病人，為什麼改時間時還是打電話？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "材料夠了，可以開始收題目：有實際上線的系統、有預約紀錄、能發問卷",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "A 吧，改時間那個，跟櫃台講的比較有關。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "好，先查這兩件事再往下是對的順序。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "這類題目可能已有不少研究，要先查文獻",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "# 研究方向進度（2026-12-23）",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "**先去問老師**，這些資訊沒有人能替你猜：",
+      "confidence": "low",
+      "note": "讀法一：第一輪的 5 題是要學生拿去問老師的作業，不算要學生回答；要學生回答的只有興趣、技術、身分，最多 3 個。讀法二：5 題也要學生回答，加上後面的提問就超過 3 個。採讀法一。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "定下這句話之後，再用 `research-question-audit` 檢查它站不站得住。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

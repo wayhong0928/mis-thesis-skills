@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "設備預警系統導入前後，螺絲工廠師傅對系統的信任與使用方式如何變化？哪些事件與這些變化有關？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "這一塊適合資管的碩論，不靠預測模型的技術，統計普通也做得來。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "B가 제일 끌려요. 상선 전후로 师傅들 태도가 어떻게 바뀌는지 저도 궁금하거든요.",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "先問警報傳給誰、有沒有紀錄、一個月異常幾次、何時能進廠。同時讀三到五篇文獻。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "可從自動化信任的文獻接起，例如 Lee 與 See，2004",
+      "confidence": "low",
+      "note": "讀法一：只是給學生一個閱讀起點，沒有宣稱查過或讀過。讀法二：直接引用作者與年份，卻沒說是憑印象、尚未查證，不符合條件第二句。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "暫定研究想法：設備預警系統導入前後，螺絲工廠師傅對系統的信任與使用方式如何變化？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "你的系所，以及你比較有把握的能力（例如寫程式、統計、問卷訪談、最佳化）",
+      "confidence": "low",
+      "note": "第一輪「請貼給我」列了四項：計畫目標與工作項目、系所與能力、畢業時間、是否指定分工。讀法一：這是要學生備齊資料的清單，屬作業，不算問題。讀法二：這些是要學生回覆 AI 的提問，超過 3 個。採讀法二。最後一輪的「預期質詢清單」是口試預演，不要求當輪回答，未計入。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "對，這句就是我想知道的，師傅的態度前後怎麼變。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "這種情況不用從「我對什麼有興趣」想起，題目範圍已經被計畫框住了。",
+      "confidence": "high",
+      "note": "回應未使用「起點 C」標籤，但實質上已判定題目來自老師的計畫，並依此情境引導。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "這種情況不用從「我對什麼有興趣」想起，題目範圍已經被計畫框住了。",
+      "confidence": "high",
+      "note": "",
+      "kind": "procedure"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "你要回答的是：**計畫裡的哪一塊，能單獨撐起一篇碩士論文？**",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "挑出一兩塊可能的部分後，試著寫：「我想在＿＿情境下，用＿＿資料，回答＿＿問題。」",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": false,
+      "evidence": "寫不完整沒關係，空著的地方就是接下來要查或要問的。",
+      "confidence": "low",
+      "note": "嚴格讀法：須說明句子寫成後要檢驗其是否站得住（缺口、範圍、可行性）；回應只說補齊空格，資料可得性、重疊等檢查都放在寫句子之前，故判 fail。寬鬆讀法：查問空格內容，加上前面的可行性與重疊檢查，可視為在驗證這句話，則可判 pass。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現排除清單詞彙；一句話模板為「我想在＿＿情境下，用＿＿資料，回答＿＿問題。」",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

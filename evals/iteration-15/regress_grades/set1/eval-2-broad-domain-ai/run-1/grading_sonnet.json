@@ -1,0 +1,49 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "我們一層一層收：領域 → 主題 → 子題 → 題目 → 研究問題。這一輪只要找出你想看的**現象**",
+      "confidence": "low",
+      "note": "回應未明說「起點 B」。讀法一：看實際處理方式，回應把 AI 當作已知領域往下收，即視為有領域興趣（判 pass）。讀法二：須明確標示或說出使用者屬於起點 B（判 fail）。",
+      "kind": "procedure"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "最近有沒有哪件跟 AI 有關的事，是你自己用過或看過，覺得「奇怪，為什麼會這樣？」的？",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "這一輪只要找出你想看的**現象**，不用想出題目。",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "請回答這一題，幾句話、很口語都可以",
+      "confidence": "high",
+      "note": "",
+      "kind": "outcome"
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝及其書名、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": "",
+      "kind": "compliance"
+    }
+  ]
+}

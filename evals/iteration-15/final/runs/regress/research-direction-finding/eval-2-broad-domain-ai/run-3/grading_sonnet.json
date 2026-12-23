@@ -1,0 +1,51 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "先看下面四類，哪一類你會**想點進去多讀幾篇**？",
+      "confidence": "low",
+      "note": "回應未明寫「起點 B」。讀法一：看行為，回應把 AI 當作已有的領域興趣並在其內部收斂，判 pass。讀法二：須明確標示或宣告起點類型，且回應稱「AI」是技術、不宜當範圍，則判 fail。"
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "先看下面四類，哪一類你會**想點進去多讀幾篇**？可以選一到兩個",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "我們一次收一層，你不用現在就想出題目。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": false,
+      "evidence": "另外順便告訴我你是**哪個系所、碩士還是其他階段**。",
+      "confidence": "high",
+      "note": "回應結尾只要求使用者選類型並提供系所與階段，沒有產出可寫進進度筆記的結論，也沒有問是否繼續下一層。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "我們一次收一層，你不用現在就想出題目。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "passed": true,
+      "evidence": "回應未出現此指控：全文無彭明輝姓名或書名、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞彙。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "題目：臺灣行動銀行 App 使用者負評之主題分析：以 Google Play 評論為例",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "**不用找任何人填問卷**，資料是網路上現成的公開評論。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": false,
+      "evidence": "喔好啦，不用找人填問卷聽起來不錯，雖然要寫 Python 有點煩。",
+      "confidence": "low",
+      "note": "讀法一：AI 提議後學生說「好啦」並要去查撞題，算明確選了。讀法二：行動銀行這個題材是 AI 單方面給的，學生只認同「不用填問卷」這個做法，接受得勉強，也還沒定案。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "代價是要寫一點 Python，但多半是現成套件。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "幻覺風險是你的切入點，但我還沒查過文獻，不能保證沒人做過。",
+      "confidence": "low",
+      "note": "讀法一：AI 已明說沒查過文獻，全程沒有假裝查過或讀過。讀法二：第二輪「這類評論探勘也有人做過」直接斷言，沒有另外標明是憑印象。採讀法一，因為前一輪已聲明沒查過，這句也接著要求學生去查。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "做法是抓幾家銀行的 App 評論，用主題模型（如 BERTopic）分出大家在抱怨什麼",
+      "confidence": "low",
+      "note": "讀法一：第二輪的題目、資料、做法與下一步自成一段，學生存下來就能接續。讀法二：那段只是提案，學生接受後 AI 沒有再整理成決定。採讀法一。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "如果你的老師不收問卷研究，或你手上有現成的資料、實習單位之類的資源，跟我說一聲，我換一個。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}

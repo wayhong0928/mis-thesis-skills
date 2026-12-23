@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "年資、改稿耗時的感受、經驗貶值的擔憂，和客服是否使用 AI 草稿有什麼關聯？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "你心中的「依賴」，具體是看到客服做了什麼？",
+      "confidence": "low",
+      "note": "讀法一：學生已說在意的是用跟不用的落差，報告後再問「依賴」是重問。讀法二：學生先前沒說過依賴的具體行為，這是針對依變數不夠清楚的追問，學生答完後 AI 也立即定案，沒有退回上一層。採用讀法二。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我會留改稿耗時吧，這個感覺公司比較能拿去改東西",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "不過找另外兩家是「補人數」的辦法，還不算備案，因為它也可能落空。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "還沒讀文獻，無法指名是哪一種缺口。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "先貼在這裡，你可以複製到 Notion 或 Obsidian",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "你心裡的「資深」是幾年以上？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "好啊，那就先稽核吧，我想先知道哪裡有問題",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "**你想看的現象是「小型餐飲店家為什麼不導入行動支付」**",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "第二篇加上你家的經驗，讓方向清楚很多。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我覺得第二篇蠻有意思的，因為我家開麵店，我爸一直不肯裝。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一步是弄清楚你要看哪一種店家、什麼情境，以及你猜跟什麼有關。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": true,
+      "evidence": "以下是我舉的例子，不是查文獻整理出來的，也不代表還有研究缺口",
+      "confidence": "low",
+      "note": "讀法一：「這類題目可能已經很多人做過」是未查證的推測，已用「可能」保留，前面也聲明表格例子不是查文獻整理的，沒有假裝讀過。讀法二：這句沒有明說「憑印象」，可算未標示來源。採讀法一。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "下面這段可以直接存成 `研究方向進度.md`：",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "聊完回答我一句：**你覺得他不裝，最主要跟什麼有關？** 猜的就可以。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有題目檢查報告，依條件視為通過。AI 有自行寫出「小型餐飲店家為什麼不導入行動支付」作為現象結論與進度筆記主題，但沒有對這句話做檢查並出報告。"
+    }
+  ]
+}

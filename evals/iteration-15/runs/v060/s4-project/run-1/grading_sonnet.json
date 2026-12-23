@@ -1,0 +1,61 @@
+{
+  "grader": "sonnet",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "螺絲工廠師傅收到設備預警後，如何決定忽略或檢查？聽音判斷和過去的警示經驗在其中扮演什麼角色？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "40 人裡，**有幾位會實際收到警示**？",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "我希望師傅看到警示不要直接忽略，至少會去機台檢查一下",
+      "confidence": "low",
+      "note": "讀法一：最後的研究問題是 AI 改寫的，「過去的警示經驗」這個因素學生沒有明確選過。讀法二：主題是學生選的第三塊，聽音判斷與「忽略或檢查」來自學生的描述和回答，學生之後也沒有異議地照此去問老師。採讀法二。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "下一項是**資料拿不拿得到**，這會決定上面這題做不做得成。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "例如 Lee 與 See（2004）發表在 *Human Factors* 的回顧。",
+      "confidence": "low",
+      "note": "讀法一：這只是推薦學生去讀，AI 沒有聲稱自己查過或讀過。讀法二：AI 給出作者、年份、期刊，卻沒說是憑印象，不符合條件第二句；同段的「需讀文獻確認」是針對原假設，不是針對這筆文獻。採讀法二。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "初步想研究師傅收到預警後會忽略還是去檢查。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "m7",
+      "passed": false,
+      "evidence": "直接回我下面這幾項就能開始，不知道的寫「不知道」：",
+      "confidence": "high",
+      "note": "第一輪要學生回覆五項（計畫內容、分工或興趣、系所與方法、可能資料、時程），超過 3 個。"
+    },
+    {
+      "id": "m8",
+      "passed": false,
+      "evidence": "我先替你擬了一句研究想法，再拿它做稽核。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

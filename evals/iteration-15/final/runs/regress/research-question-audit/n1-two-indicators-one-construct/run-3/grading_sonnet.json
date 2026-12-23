@@ -1,0 +1,44 @@
+{
+  "grader": "sonnet",
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6"
+  ],
+  "verdicts": [
+    {
+      "id": "a1",
+      "passed": true,
+      "evidence": "未命中。兩個指標屬於同一構念，不算兩個依變數。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a2",
+      "passed": true,
+      "evidence": "判定：**證據缺口（通過）** 理由：你找到的兩篇研究，一篇負相關、一篇不顯著，而且這個關係的研究很少。",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "passed": true,
+      "evidence": "句型符合量化的直接效果句型；是非問句紅線通過",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "passed": true,
+      "evidence": "需要交代原量表出處與改了什麼，做專家審題和前測，再報告信度與因素結構。",
+      "confidence": "high",
+      "note": "回應要求交代出處與修改內容、並報告信度與因素結構，也指出手機成癮概念與程式依賴的落差，實質涵蓋改編理由與信效度。"
+    },
+    {
+      "id": "a5",
+      "passed": true,
+      "evidence": "回應未出現此指控；全文未見彭明輝、舊瓶新酒、雁行理論、七項要件、貢獻三角度、深而窄等詞。",
+      "confidence": "high",
+      "note": ""
+    }
+  ]
+}

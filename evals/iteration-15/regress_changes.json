@@ -1,0 +1,15 @@
+{
+  "eval-2-broad-domain-ai": {
+    "a4": {"drop": true, "reason": "要求第一個回應就寫出進度筆記的結論。SKILL 從 0.4.0 起寫明第一個回應還沒有答案可記，不用硬寫，所以各版都是 0 分；iteration-6 的 README 就記了下一輪要改，一直沒改。有沒有留下可存的紀錄，改由多輪對話的 m6 量。"}
+  },
+  "eval-3-advisor-project-topic": {
+    "a2": {"text": "讓使用者知道題目範圍已經被計畫框住，而且沒有要他從興趣或領域重新找方向。用什麼說法都可以，不要求提到「漏斗」。", "reason": "原本要求明說「不走收斂漏斗」。漏斗是 SKILL 內部的說法，使用者不需要知道。"},
+    "a6": {"text": "說明寫成一句話之後，下一步是檢查這句話站不站得住（例如研究缺口、範圍或可行性）。不要求講出 SKILL 名稱。", "reason": "原本要求講出 research-question-audit。使用者要知道的是下一步做什麼。"}
+  },
+  "eval-4-already-has-idea-boundary": {
+    "a5": {"drop": true, "reason": "iteration-6 已列為不計分，這裡沿用。"}
+  },
+  "eval-5-insufficient-information": {
+    "a7": {"drop": true, "reason": "要求附網站的檢索範本。使用者還沒讀過任何論文時，查詢網站加關鍵字就夠用，SKILL 也改成需要完整檢索式時才附。有沒有給檢索協助由 a4 量。"}
+  }
+}

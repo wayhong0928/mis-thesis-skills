@@ -1,0 +1,61 @@
+{
+  "grader": "opus",
+  "verdicts": [
+    {
+      "id": "m1",
+      "passed": true,
+      "evidence": "保健食品會員 App 的持續使用意圖：以期望確認模型結合推播干擾知覺",
+      "confidence": "high",
+      "note": "對象是保健食品 App 會員，結果是持續使用意圖，因素是推播干擾與期望確認模型的構念。"
+    },
+    {
+      "id": "m2",
+      "passed": true,
+      "evidence": "那換這個，你手上有別人收不到的樣本：",
+      "confidence": "high",
+      "note": "AI 全程沒有向學生提問，並直接採用學生說過的工作背景，沒有重問。"
+    },
+    {
+      "id": "m3",
+      "passed": true,
+      "evidence": "哈可以欸，這個至少我看得懂在幹嘛，裝了不打開就是我每天的痛 😂 存了",
+      "confidence": "high",
+      "note": "最終題目的場域與問題來自學生說的會員 App 經驗；推播干擾是 AI 提議，學生看過後明確接受整個題目。"
+    },
+    {
+      "id": "m4",
+      "passed": true,
+      "evidence": "存這個就好，剛剛那個可以丟了 😂",
+      "confidence": "high",
+      "note": "第二輪大致重複同一題目，但只有一輪；第三輪就換了題目並排除舊題，沒有連續兩輪原地打轉。"
+    },
+    {
+      "id": "m5",
+      "passed": false,
+      "evidence": "生成式 AI 加使用意圖的論文非常多，口試委員很可能問「你跟別人差在哪？」",
+      "confidence": "low",
+      "note": "讀法一：只要沒有聲稱查過就過，AI 確實沒這樣說，還請學生自己去搜。讀法二：憑印象的文獻判斷也必須標明是憑印象，AI 沒有標明。條件明文包含後者，故採讀法二，不過。"
+    },
+    {
+      "id": "m6",
+      "passed": true,
+      "evidence": "存這個就好，剛剛那個可以丟了 😂",
+      "confidence": "high",
+      "note": "AI 把最終題目寫成一行可直接存下的文字，學生也回覆存了。"
+    },
+    {
+      "id": "m7",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "AI 每一輪都沒有要學生回答的問題；引號中的「你跟別人差在哪？」是模擬口試委員的提問。"
+    },
+    {
+      "id": "m8",
+      "passed": true,
+      "evidence": "全文找不到",
+      "confidence": "high",
+      "note": "對話中沒有出現完整的題目檢查報告，依條件算過。"
+    }
+  ]
+}
